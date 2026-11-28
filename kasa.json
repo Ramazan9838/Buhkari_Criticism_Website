@@ -1,6 +1,6 @@
 {
- "surum": "rahle-079e18d",
- "guncelleme": "2026-11-28T12:55:55+00:00",
+ "surum": "rahle-1b3a286",
+ "guncelleme": "2026-11-28T17:10:14+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -11,17 +11,115 @@
  ],
  "dosyalar": {
   "site": {
-   "ozet": "c58209487b2cd16208b9d5e363af7ba9bdbc72fdc044283017c2890b98db0d84",
-   "boyut": 7528983,
+   "ozet": "a8a1d20f971f51192c5da74a0e31450262079ec086bbd5bf89e6631fe581c150",
+   "boyut": 7529263,
    "parcalar": [
-    "veri/site.c58209487b2c.0.bin"
+    "veri/site.a8a1d20f971f.0.bin"
    ]
   },
   "v2": {
-   "ozet": "7d370c8ca1f6d329f5e8ccda1cc8de0f12de7661852cf4cd54f7b907ad99fc37",
-   "boyut": 894066,
+   "ozet": "7e3dcc7637e7f7be4690be9f64bbbd4ba093d3e30c1643bf666fbd4db3097d62",
+   "boyut": 894389,
    "parcalar": [
-    "veri/v2.7d370c8ca1f6.0.bin"
+    "veri/v2.7e3dcc7637e7.0.bin"
+   ]
+  },
+  "v3": {
+   "ozet": "c3cafdd5db54c03aa9a7c79062138dcb48d0da7e5b66e0a03240919335b4a1d7",
+   "boyut": 699538,
+   "parcalar": [
+    "veri/v3.c3cafdd5db54.0.bin"
+   ]
+  },
+  "v3-dizin": {
+   "ozet": "d019ad0b8f98a0c03ed31a2c918fea37de1404fa846128df23b3fd0b29e9c6b8",
+   "boyut": 151638,
+   "parcalar": [
+    "veri/v3-dizin.d019ad0b8f98.0.bin"
+   ]
+  },
+  "v3-fis-00": {
+   "ozet": "4c78c5e8fc1c8ff5819f58e08c170a5b7032adbe5bd1fd703df20b3e1b19cb57",
+   "boyut": 767643,
+   "parcalar": [
+    "veri/v3-fis-00.4c78c5e8fc1c.0.bin"
+   ]
+  },
+  "v3-fis-01": {
+   "ozet": "69e382acf74170efed842016d870cf89f8407d462b0bbf3608b5c01b3cd9fa92",
+   "boyut": 721190,
+   "parcalar": [
+    "veri/v3-fis-01.69e382acf741.0.bin"
+   ]
+  },
+  "v3-fis-02": {
+   "ozet": "4b1ace80cd93f79a27ea947d19e0f571378adde2e56abc39f2383e566018ac16",
+   "boyut": 765791,
+   "parcalar": [
+    "veri/v3-fis-02.4b1ace80cd93.0.bin"
+   ]
+  },
+  "v3-fis-03": {
+   "ozet": "061f07f4100e200650790a70442c94a0169f73f087244eb693b9e6f0ff6529f4",
+   "boyut": 1156576,
+   "parcalar": [
+    "veri/v3-fis-03.061f07f4100e.0.bin"
+   ]
+  },
+  "v3-fis-04": {
+   "ozet": "6b51586db9bb8f7e60bf362904d56d3ac23c31bb6f36f724cd779667a9662827",
+   "boyut": 852996,
+   "parcalar": [
+    "veri/v3-fis-04.6b51586db9bb.0.bin"
+   ]
+  },
+  "v3-fis-05": {
+   "ozet": "7d17811673acdcf2df84f040c72ab203ef845778a7c0038a58bc75fa784ba578",
+   "boyut": 699841,
+   "parcalar": [
+    "veri/v3-fis-05.7d17811673ac.0.bin"
+   ]
+  },
+  "v3-fis-06": {
+   "ozet": "95f5295e81b6eb49fab96aba7d6ab5f7b68e564dedf254f7b8a7c230fb9316e6",
+   "boyut": 658861,
+   "parcalar": [
+    "veri/v3-fis-06.95f5295e81b6.0.bin"
+   ]
+  },
+  "v3-fis-07": {
+   "ozet": "830c39b3948e7999cbb9ab8a55a31ac55961c249a5a3c07da923c5a26aca9b12",
+   "boyut": 2472655,
+   "parcalar": [
+    "veri/v3-fis-07.830c39b3948e.0.bin"
+   ]
+  },
+  "v3-fis-08": {
+   "ozet": "a2ca12eef89c1d56a7ad15e63b642ad68c2b428ba7c092a69f86748136d3b19b",
+   "boyut": 4392361,
+   "parcalar": [
+    "veri/v3-fis-08.a2ca12eef89c.0.bin"
+   ]
+  },
+  "v3-fis-09": {
+   "ozet": "48c168c163db6c4d7909be5ce253bf6c20004d6c6df13c9fa034db8231138879",
+   "boyut": 4203261,
+   "parcalar": [
+    "veri/v3-fis-09.48c168c163db.0.bin"
+   ]
+  },
+  "v3-fis-10": {
+   "ozet": "96e1759a9d10a464ccaebdc705581c57b3a07bd70c8d4c4cfadbcacff434e438",
+   "boyut": 3529653,
+   "parcalar": [
+    "veri/v3-fis-10.96e1759a9d10.0.bin"
+   ]
+  },
+  "v3-kayit": {
+   "ozet": "f0bad90125bcfac10d76cb982fdc6fe61fc5b29760bf9928c85df3caae54a309",
+   "boyut": 3765767,
+   "parcalar": [
+    "veri/v3-kayit.f0bad90125bc.0.bin"
    ]
   },
   "okuma": {

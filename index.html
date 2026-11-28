@@ -101,11 +101,11 @@ button:disabled { opacity: .6; cursor: progress; }
 (function () {
   'use strict';
   var OTURUM = 'rahle.yayin.oturum', OTURUM_AD = 'rahle.yayin.kullanici';
-  // Sürüm (v1 tam site | v2 sade arayüz). Bu sekmede açık olan sürüm sessionStorage'da tutulur (yenilemede aynısı açılır).
+  // Sürüm (v1 tam site | v2 sade arayüz | v3 çalışma arayüzü). Bu sekmede açık olan sürüm sessionStorage'da tutulur (yenilemede aynısı açılır).
   // Girişte açılacak sürüm "açılış sürümü" ayarıdır: bütün cihazlarda aynı olsun diye ortak kayıt dalında ayar/acilis.json
   // dosyasında durur (v1'in eşitlediği kayit/ klasörünün dışında); son bilinen değer bu tarayıcıda önbellektedir. Varsayılan v1.
   var SURUM = 'rahle.yayin.surum', ACILIS = 'rahle.yayin.acilis', ACILIS_YOL = 'ayar/acilis.json';
-  var gecerli = function (s) { return s === 'v2' ? 'v2' : 'v1'; };
+  var gecerli = function (s) { return s === 'v2' || s === 'v3' ? s : 'v1'; };
   function surumAl() { var s = null; try { s = sessionStorage.getItem(SURUM); } catch (e) {} return s ? gecerli(s) : null; }
   function surumYaz(s) { s = gecerli(s); try { sessionStorage.setItem(SURUM, s); } catch (e) {} return s; }
   function acilisOnbellek() { var s = null; try { s = localStorage.getItem(ACILIS); } catch (e) {} return gecerli(s); }
@@ -498,18 +498,19 @@ button:disabled { opacity: .6; cursor: progress; }
   // Bu sayfa yalnız şifre çözer ve siteyi açar; uygulama kodunun tamamı şifreli sitenin içindedir.
 
   function siteAc() {
-    // Sürüm: bu sekmede açık olan; yoksa açılış sürümü (ortak kayıt). v2 yalnız kasada 'v2' dosyası varsa açılır.
+    // Sürüm: bu sekmede açık olan; yoksa açılış sürümü (ortak kayıt). v2 ve v3 yalnız kasada kendi dosyaları varsa açılır.
     durum('Site açılıyor…');
     var ad;
     return bagYukle().then(function () { var s = surumAl(); return s || acilisOku(); }).then(function (s) {
-      ad = surumYaz(s) === 'v2' && kasa && kasa.dosyalar && kasa.dosyalar.v2 ? 'v2' : 'site';
+      var istenen = surumYaz(s);
+      ad = (istenen === 'v2' || istenen === 'v3') && kasa && kasa.dosyalar && kasa.dosyalar[istenen] ? istenen : 'site';
       if (ad === 'site') surumYaz('v1');
-      if (ad === 'v2') durum('Rahle v2 açılıyor…');
+      if (ad !== 'site') durum('Rahle ' + ad + ' açılıyor…');
       return Promise.all([dosyaAc(ad, function (n, t) { if (t > 1) durum('Site indiriliyor… ' + n + '/' + t); })]);
     }).then(function (x) {
       var metin = x[0];
       // Eski #/oku yer imleri artık yeni ana sayfa olan Hadise göre'ye gider.
-      var ilkRota = ad === 'v2' ? (location.hash || '') : location.hash === '#/oku' ? '#/oku/hadis' : (location.hash || '');
+      var ilkRota = ad !== 'site' ? (location.hash || '') : location.hash === '#/oku' ? '#/oku/hadis' : (location.hash || '');
       if (location.hash === '#/oku') try { history.replaceState(history.state, '', ilkRota); } catch (e) {}
       var url = URL.createObjectURL(new Blob([metin], { type: 'text/html;charset=utf-8' }));
       var f = $('site');
