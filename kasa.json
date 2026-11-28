@@ -1,6 +1,6 @@
 {
- "surum": "rahle-b97466b",
- "guncelleme": "2026-11-28T17:42:52+00:00",
+ "surum": "rahle-88822a7",
+ "guncelleme": "2026-11-28T18:16:28+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "c3cafdd5db54c03aa9a7c79062138dcb48d0da7e5b66e0a03240919335b4a1d7",
-   "boyut": 699538,
+   "ozet": "e718c7223f2d01740b1b3381acc657f276e0772ba3cb834cc5f26dc16c2bf798",
+   "boyut": 741998,
    "parcalar": [
-    "veri/v3.c3cafdd5db54.0.bin"
+    "veri/v3.e718c7223f2d.0.bin"
    ]
   },
   "v3-dizin": {
