@@ -1,6 +1,6 @@
 {
- "surum": "rahle-fc54f4e",
- "guncelleme": "2026-11-29T21:02:59+00:00",
+ "surum": "rahle-cf7b78d",
+ "guncelleme": "2026-11-29T21:10:30+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "116e8292827ddb381473693316813f61442713f7530f555cf10b114781698fc8",
-   "boyut": 862121,
+   "ozet": "fbf3a7402fdd26180943de76a859f7b027aae07fd56100d1b733921f10ea87b8",
+   "boyut": 863363,
    "parcalar": [
-    "veri/v3.116e8292827d.0.bin"
+    "veri/v3.fbf3a7402fdd.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -123,10 +123,10 @@
    ]
   },
   "v3-istat-ayrinti": {
-   "ozet": "20f18c1d01df734378b7cfa31cb1ba34cf3711b2bb5edd48e5f3f5bcf68aa1e2",
-   "boyut": 28762,
+   "ozet": "a7a6685b1e5bdebac247a403427d069c7561e47ea4c4af9ecaf9a4874c7953a0",
+   "boyut": 53962,
    "parcalar": [
-    "veri/v3-istat-ayrinti.20f18c1d01df.0.bin"
+    "veri/v3-istat-ayrinti.a7a6685b1e5b.0.bin"
    ]
   },
   "v3-kayit": {
