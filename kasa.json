@@ -1,6 +1,6 @@
 {
- "surum": "rahle-45e9e03",
- "guncelleme": "2026-11-29T15:21:46+00:00",
+ "surum": "rahle-7b89c4a",
+ "guncelleme": "2026-11-29T15:45:10+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "ec925842c1f0f7fae40ce6fd9ad71d03850ed5419b5f530f34b8853802e983fb",
-   "boyut": 829346,
+   "ozet": "fa5fc098694a74ccb8ff471acd59a9510e04390b6fb031ec5faa4c55a74806d6",
+   "boyut": 835174,
    "parcalar": [
-    "veri/v3.ec925842c1f0.0.bin"
+    "veri/v3.fa5fc098694a.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -1411,10 +1411,10 @@
    ]
   },
   "salatmasasi-belge-MUHATAP_DOKUMU": {
-   "ozet": "63639aa7ade7e7b0bdc613fe7a15cb445b2f459da8d0cf507b4e6b925670a3f5",
-   "boyut": 59111,
+   "ozet": "4126d7a21af49244fee7b9487b5162cdacf3e32618f5c3b594c44fa7f59fef7b",
+   "boyut": 59267,
    "parcalar": [
-    "veri/salatmasasi-belge-MUHATAP_DOKUMU.63639aa7ade7.0.bin"
+    "veri/salatmasasi-belge-MUHATAP_DOKUMU.4126d7a21af4.0.bin"
    ]
   },
   "salatmasasi-belge-ODAK_ISLENMEYEN": {
@@ -1481,10 +1481,10 @@
    ]
   },
   "salatmasasi-belge-SAYIM_SOZLUGU": {
-   "ozet": "a2f5e1ffc189ab5cae3ea312bc54c00d6c656b91ce2bf81a6245a3866427a4bf",
-   "boyut": 12458,
+   "ozet": "82c92f24d1f6f75f09c5b1868910c8d8f34ce68dedb124db362a1a163d801c91",
+   "boyut": 13312,
    "parcalar": [
-    "veri/salatmasasi-belge-SAYIM_SOZLUGU.a2f5e1ffc189.0.bin"
+    "veri/salatmasasi-belge-SAYIM_SOZLUGU.82c92f24d1f6.0.bin"
    ]
   },
   "salatmasasi-belge-SOZLUK_EKI": {
@@ -1495,17 +1495,17 @@
    ]
   },
   "salatmasasi-belge-TENKIT_KONU_DOKUMU": {
-   "ozet": "e9a8f088f239045d07b081fffc85705017652301cc3834403b5049732bbd40b1",
-   "boyut": 19986,
+   "ozet": "5150d38afb8f231907db6f3ff0e11d604986969174c7a70ad0a14c10d24fbbbb",
+   "boyut": 19990,
    "parcalar": [
-    "veri/salatmasasi-belge-TENKIT_KONU_DOKUMU.e9a8f088f239.0.bin"
+    "veri/salatmasasi-belge-TENKIT_KONU_DOKUMU.5150d38afb8f.0.bin"
    ]
   },
   "salatmasasi-belge-TENKIT_LAFIZ_DOKUMU": {
-   "ozet": "dce7b21407f7884911f8233a2f85ad87e7a83a2f0b8054c64793198398665282",
-   "boyut": 49672,
+   "ozet": "a6854c17922316a641b12c782b53197d34668e665eab281af72fda533cb08177",
+   "boyut": 49689,
    "parcalar": [
-    "veri/salatmasasi-belge-TENKIT_LAFIZ_DOKUMU.dce7b21407f7.0.bin"
+    "veri/salatmasasi-belge-TENKIT_LAFIZ_DOKUMU.a6854c179223.0.bin"
    ]
   },
   "salatmasasi-belge-TEZ_MADDESI_ADAYLARI": {
@@ -1558,10 +1558,10 @@
    ]
   },
   "salatmasasi": {
-   "ozet": "e734efd6e99e4d2f935aa35f1a7cac6e0b8686fc40fc08d38be532f340ad4f4d",
+   "ozet": "67232a862c0931ab45491a8631e3948962181ec30ac8f681e4f4910fd63e0935",
    "boyut": 46303,
    "parcalar": [
-    "veri/salatmasasi.e734efd6e99e.0.bin"
+    "veri/salatmasasi.67232a862c09.0.bin"
    ]
   },
   "aktarim-P_A": {
