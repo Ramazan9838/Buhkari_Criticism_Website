@@ -1,6 +1,6 @@
 {
- "surum": "rahle-5284421",
- "guncelleme": "2026-11-29T04:16:47+00:00",
+ "surum": "rahle-85a0b1a",
+ "guncelleme": "2026-11-29T05:22:58+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "f79b447b7acdef4db4cc8d36b0f4d99dbe11d1bcf7f744a0485fa16ed2fdec22",
-   "boyut": 778199,
+   "ozet": "60c3d779f43b8cbae83a7b98e35123cc1ad66a2a77ca23ba5e19f23e8f47e860",
+   "boyut": 778312,
    "parcalar": [
-    "veri/v3.f79b447b7acd.0.bin"
+    "veri/v3.60c3d779f43b.0.bin"
    ]
   },
   "v3-dizin": {
@@ -116,10 +116,10 @@
    ]
   },
   "v3-kayit": {
-   "ozet": "d77d529050da71ebc3844e24cc694e64de655db3da1398c9bfcc4a92dc766ba1",
-   "boyut": 3774259,
+   "ozet": "8a64165a0bd9fb2a593824916a9840465f95b153fe384e1b92e78d27810a72f3",
+   "boyut": 3774206,
    "parcalar": [
-    "veri/v3-kayit.d77d529050da.0.bin"
+    "veri/v3-kayit.8a64165a0bd9.0.bin"
    ]
   },
   "okuma": {
@@ -1509,10 +1509,10 @@
    ]
   },
   "salatmasasi-belge-TIK_RAPORU": {
-   "ozet": "4c02bb378ca004620d772362790b06cf331030dcf9926dd4c836f140129286e7",
-   "boyut": 81085,
+   "ozet": "8246532cc423fe31caf96b745aedc285eabc1ea087065035090605a908daa52c",
+   "boyut": 127882,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU.4c02bb378ca0.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU.8246532cc423.0.bin"
    ]
   },
   "salatmasasi-belge-UST_MESELE_ONERILERI": {
@@ -1544,10 +1544,10 @@
    ]
   },
   "salatmasasi": {
-   "ozet": "fc548b9396e71a2966287c3ad9516e90460b907c813f03414959f9f6896400ec",
-   "boyut": 46302,
+   "ozet": "c83942d6fdb3c05607c9ac606ab0691beaf6f3599f6ee7c822722d26a754f5ee",
+   "boyut": 46303,
    "parcalar": [
-    "veri/salatmasasi.fc548b9396e7.0.bin"
+    "veri/salatmasasi.c83942d6fdb3.0.bin"
    ]
   },
   "aktarim-P_A": {
