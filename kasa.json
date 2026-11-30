@@ -1,6 +1,6 @@
 {
- "surum": "rahle-8ee4ddb",
- "guncelleme": "2026-11-30T12:30:16+00:00",
+ "surum": "rahle-a7e5d87",
+ "guncelleme": "2026-11-30T21:48:07+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -18,17 +18,17 @@
    ]
   },
   "v2": {
-   "ozet": "86f73935fb53853758306fe6a386e0ffef719aa66c8f299a1bffb2b21b7b4413",
-   "boyut": 913930,
+   "ozet": "0f621e93253d4dce9c91f40a6032be945d78639a1a8d5726dc86f8216d85c873",
+   "boyut": 922936,
    "parcalar": [
-    "veri/v2.86f73935fb53.0.bin"
+    "veri/v2.0f621e93253d.0.bin"
    ]
   },
   "v3": {
-   "ozet": "df09aac0549cf899f1c46d18629a9ee1f8768f8504e9a1d4199538202110cecd",
-   "boyut": 863364,
+   "ozet": "acd997d01abc0bb80694832d1ab4b1244d24a66b460c056e15bd9c17bdc6a8d3",
+   "boyut": 872406,
    "parcalar": [
-    "veri/v3.df09aac0549c.0.bin"
+    "veri/v3.acd997d01abc.0.bin"
    ]
   },
   "v3-arastirma": {
