@@ -1,6 +1,6 @@
 {
- "surum": "rahle-26d6694",
- "guncelleme": "2026-11-30T09:13:25+00:00",
+ "surum": "rahle-3accdaf",
+ "guncelleme": "2026-11-30T09:24:31+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -1530,10 +1530,10 @@
    ]
   },
   "salatmasasi-belge-TIK_RAPORU": {
-   "ozet": "ab9f2e5f74883e1ebd945ac7bb1de765251539bfb7256ae8f3e4930296505906",
-   "boyut": 170433,
+   "ozet": "4968478b39dca43a54e56a033d75fd2e730615790da32a22618ce93317cdfa5d",
+   "boyut": 170715,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU.ab9f2e5f7488.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU.4968478b39dc.0.bin"
    ]
   },
   "salatmasasi-belge-UST_MESELE_ONERILERI": {
@@ -1565,10 +1565,10 @@
    ]
   },
   "salatmasasi": {
-   "ozet": "abd0453f6a14a8c7c761657d6e8171a71a7417a708b50e3a4603485284504b1e",
+   "ozet": "6047df33c84cbdfde4ce39169c67f11084601743b22e7cd3a815abd8968bbf81",
    "boyut": 46303,
    "parcalar": [
-    "veri/salatmasasi.abd0453f6a14.0.bin"
+    "veri/salatmasasi.6047df33c84c.0.bin"
    ]
   },
   "aktarim-P_A": {
