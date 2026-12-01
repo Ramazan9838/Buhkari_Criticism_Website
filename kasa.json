@@ -1,6 +1,6 @@
 {
- "surum": "rahle-8d50a6c",
- "guncelleme": "2026-12-01T07:22:44+00:00",
+ "surum": "rahle-4da7910",
+ "guncelleme": "2026-12-01T07:43:43+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "259b8c536074deb68f069472047cb603ad019541c60bc350c589fbba7a920bdc",
-   "boyut": 1131644,
+   "ozet": "a2b11202ece662a9a7016223510a99050439c284268ff19bfe4d9df90290ecbf",
+   "boyut": 1137721,
    "parcalar": [
-    "veri/v3.259b8c536074.0.bin"
+    "veri/v3.a2b11202ece6.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -151,10 +151,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "6639b0dbb1ed42e754b749152bd47c36c9d8daa5989e38cbc98f7d7b6a3390f3",
-   "boyut": 4427,
+   "ozet": "16feedd8fdbdb349768808452dae50224277069945ff0914bf5a0b5e93808b24",
+   "boyut": 5078,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.6639b0dbb1ed.0.bin"
+    "veri/v3-salat-inceleme-dizin.16feedd8fdbd.0.bin"
    ]
   },
   "v3-salat-inceleme-karar-sicili-md": {
@@ -165,17 +165,24 @@
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
-   "ozet": "294931885bb91899a542cca734a515491b7bf2f786513b29a54dc15de440025a",
-   "boyut": 133854,
+   "ozet": "3014c6638898d17ce107ef59121a3fdf838d7dccc5da50a7283d0e290e238996",
+   "boyut": 136102,
    "parcalar": [
-    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.294931885bb9.0.bin"
+    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.3014c6638898.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-matbu-ve-yazma-taniklari-sonrasi-yoruma-kalanlar-md": {
+   "ozet": "d85a7f874a29e3eb42b979e668daa63ef83ef0262c035706d99b295f1ca94aa1",
+   "boyut": 21602,
+   "parcalar": [
+    "veri/v3-salat-inceleme-matbu-ve-yazma-taniklari-sonrasi-yoruma-kalanlar-md.d85a7f874a29.0.bin"
    ]
   },
   "v3-salat-inceleme-okuma-notlari-md": {
-   "ozet": "9babedc872ebe692f048bdcdfb2593dfd5bd1ac985e7aa9fa58cd326cba939f7",
-   "boyut": 55282,
+   "ozet": "8f77d0ce39030b727e5dfeb0c388ea30f6746f2eb9f67a650ce61a630007bd95",
+   "boyut": 60050,
    "parcalar": [
-    "veri/v3-salat-inceleme-okuma-notlari-md.9babedc872eb.0.bin"
+    "veri/v3-salat-inceleme-okuma-notlari-md.8f77d0ce3903.0.bin"
    ]
   },
   "v3-salat-inceleme-ayni-hadis-ve-sarih-paralelleri-sonrasi-yoruma-kalanlar-tsv": {
@@ -211,6 +218,13 @@
    "boyut": 2382834,
    "parcalar": [
     "veri/v3-salat-inceleme-kutuphane-ve-tez-sonrasi-yoruma-kalanlar-tsv.4a2b026a2b1d.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-matbu-ve-yazma-taniklari-sonrasi-yoruma-kalanlar-tsv": {
+   "ozet": "d60ff7bf2a990f73103ddc937253c67c471c1759bd90836aeea733ffc706286f",
+   "boyut": 112658,
+   "parcalar": [
+    "veri/v3-salat-inceleme-matbu-ve-yazma-taniklari-sonrasi-yoruma-kalanlar-tsv.d60ff7bf2a99.0.bin"
    ]
   },
   "v3-salat-inceleme-nesir-ve-dipnot-sonrasi-yoruma-kalanlar-tsv": {
@@ -281,6 +295,13 @@
    "boyut": 252398,
    "parcalar": [
     "veri/v3-salat-inceleme-kutuphane-ve-tez-taramasi-fislere-gore-dayanaklar-json.72157024b3ff.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-matbu-ve-yazma-taniklari-43-fis-tsv": {
+   "ozet": "28169d8788b5c66c3ac43655a148872d44b3d2adce5515fea365bd81ce215deb",
+   "boyut": 142166,
+   "parcalar": [
+    "veri/v3-salat-inceleme-matbu-ve-yazma-taniklari-43-fis-tsv.28169d8788b5.0.bin"
    ]
   },
   "v3-salat-inceleme-nesir-ve-dipnot-taniklari-secili-sayfalar-pdf": {
