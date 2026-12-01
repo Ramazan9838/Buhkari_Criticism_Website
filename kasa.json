@@ -1,6 +1,6 @@
 {
- "surum": "rahle-6c8bd34",
- "guncelleme": "2026-12-01T12:38:26+00:00",
+ "surum": "rahle-a7e04d3",
+ "guncelleme": "2026-12-01T13:23:59+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "a1780aff02e6ab0921bdcc49e57833a906e34fce0f68525dc7d0a4a2022ae9ee",
-   "boyut": 1305581,
+   "ozet": "dfcfccbe8babe3d93c7979661a4f74ac37c8e391dd1b34b25e2b3a95eb931bf8",
+   "boyut": 1462160,
    "parcalar": [
-    "veri/v3.a1780aff02e6.0.bin"
+    "veri/v3.dfcfccbe8bab.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -151,10 +151,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "d549d3c946994f0c42aa9d67fcda8df717fd9582ca70a88996f8a4f72aa838ae",
-   "boyut": 13622,
+   "ozet": "dc75d35d529502e08bf8f1fb74abb22cd2420ea242e931e23cf5c59eacb7d000",
+   "boyut": 14174,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.d549d3c94699.0.bin"
+    "veri/v3-salat-inceleme-dizin.dc75d35d5295.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -186,10 +186,10 @@
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
-   "ozet": "6edc3103933d875b34d4db68e1cdf487e3885b1d12ff83fdd42c9dc0ee4b8963",
-   "boyut": 167458,
+   "ozet": "33ffe969ee925ce1ad22f8bd2ce4138a9377fee87428805fee5485d36e309541",
+   "boyut": 168394,
    "parcalar": [
-    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.6edc3103933d.0.bin"
+    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.33ffe969ee92.0.bin"
    ]
   },
   "v3-salat-inceleme-komsu-fis-ve-kaynak-karsilastirmasi-sonrasi-yoruma-kalanlar-md": {
@@ -213,6 +213,13 @@
     "veri/v3-salat-inceleme-muhatap-ayrintisi-acik-kalanlar-md.e3f89e005064.0.bin"
    ]
   },
+  "v3-salat-inceleme-muhatap-butun-pasaj-acik-kalanlar-md": {
+   "ozet": "80e2c3908d27adbc113b803ea587a215b3cf9c16d0b2abf8d0ce9d7a7fc38a0a",
+   "boyut": 2758,
+   "parcalar": [
+    "veri/v3-salat-inceleme-muhatap-butun-pasaj-acik-kalanlar-md.80e2c3908d27.0.bin"
+   ]
+  },
   "v3-salat-inceleme-muhatap-hadis-ve-sarih-paralelleri-acik-kalanlar-md": {
    "ozet": "0e344f95a34736d1b69774d1b6ef0a2f1073b21865150c6a9c2a476beeb991a7",
    "boyut": 3906,
@@ -228,10 +235,10 @@
    ]
   },
   "v3-salat-inceleme-muhatap-kutuphane-ve-tez-acik-kalanlar-md": {
-   "ozet": "5695d88e26d3470335025f9f9007d27d6ffe2519087ca09bdc37a4bd762d8b5a",
-   "boyut": 5850,
+   "ozet": "4f2170f29159e6f68a028d3fc42c87b1683b237854aabe3dd29c87d185a3efff",
+   "boyut": 6346,
    "parcalar": [
-    "veri/v3-salat-inceleme-muhatap-kutuphane-ve-tez-acik-kalanlar-md.5695d88e26d3.0.bin"
+    "veri/v3-salat-inceleme-muhatap-kutuphane-ve-tez-acik-kalanlar-md.4f2170f29159.0.bin"
    ]
   },
   "v3-salat-inceleme-muhatap-nesir-ve-asil-kaynak-acik-kalanlar-md": {
@@ -256,10 +263,10 @@
    ]
   },
   "v3-salat-inceleme-okuma-notlari-md": {
-   "ozet": "99829b999ed97d2ff833c6d47e6a9674cd0e0e471f5f4e5234290020df1e8a23",
-   "boyut": 96054,
+   "ozet": "496fe1f202b53ccec61490421a3ca140be82b7e7b5af342b0affcff799a479ab",
+   "boyut": 96598,
    "parcalar": [
-    "veri/v3-salat-inceleme-okuma-notlari-md.99829b999ed9.0.bin"
+    "veri/v3-salat-inceleme-okuma-notlari-md.496fe1f202b5.0.bin"
    ]
   },
   "v3-salat-inceleme-tam-pasaj-ve-kaynak-karsilastirmasi-sonrasi-yoruma-kalanlar-md": {
@@ -337,6 +344,20 @@
    "boyut": 1225134,
    "parcalar": [
     "veri/v3-salat-inceleme-muhatap-ayrintisi-acik-kayitlar-tsv.2c5ba109188b.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-muhatap-butun-pasaj-600-kayit-tsv": {
+   "ozet": "655e1805b0991d5a1bd6580d9b98065cb2884348a9f580b60b3f9ac7818e46d1",
+   "boyut": 880138,
+   "parcalar": [
+    "veri/v3-salat-inceleme-muhatap-butun-pasaj-600-kayit-tsv.655e1805b099.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-muhatap-butun-pasaj-acik-kayitlar-tsv": {
+   "ozet": "27dfdce9955ad44098470c7dc788508958ccbb82517673c87d16c5810e694e5a",
+   "boyut": 360550,
+   "parcalar": [
+    "veri/v3-salat-inceleme-muhatap-butun-pasaj-acik-kayitlar-tsv.27dfdce9955a.0.bin"
    ]
   },
   "v3-salat-inceleme-muhatap-hadis-ve-sarih-paralelleri-658-kayit-tsv": {
