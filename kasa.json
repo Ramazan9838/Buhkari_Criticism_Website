@@ -1,6 +1,6 @@
 {
- "surum": "rahle-d613e84",
- "guncelleme": "2026-12-01T08:40:07+00:00",
+ "surum": "rahle-d62640e",
+ "guncelleme": "2026-12-01T08:57:49+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -11,10 +11,10 @@
  ],
  "dosyalar": {
   "site": {
-   "ozet": "90cd5bf8406d8364b7cbaa844fae11beb304486f34341eb043888ba4db21f9d6",
+   "ozet": "ed4009c3c8f071b289928cab6b9f4824d5d46f3b611de749d1a63fbc0bee1cf0",
    "boyut": 7529367,
    "parcalar": [
-    "veri/site.90cd5bf8406d.0.bin"
+    "veri/site.ed4009c3c8f0.0.bin"
    ]
   },
   "v2": {
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "134190efac8e842a8a7b90e245aae56b848e4bc42c7e353c482d47ce66e0422b",
-   "boyut": 1178038,
+   "ozet": "1ce51c45302b8fbad63431c7953cd66fa0b692ea0b9357756a80cdfe72dfe0b1",
+   "boyut": 1178400,
    "parcalar": [
-    "veri/v3.134190efac8e.0.bin"
+    "veri/v3.1ce51c45302b.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -46,80 +46,80 @@
    ]
   },
   "v3-fis-00": {
-   "ozet": "6f4b7109571c5cfe99063d2d82b40ad29ffd10edc560476e48a89ec010dbe506",
-   "boyut": 769071,
+   "ozet": "9197a339cba2fb298500b2d9097b65125ba987caa19c2146e5f030cce463e552",
+   "boyut": 769551,
    "parcalar": [
-    "veri/v3-fis-00.6f4b7109571c.0.bin"
+    "veri/v3-fis-00.9197a339cba2.0.bin"
    ]
   },
   "v3-fis-01": {
-   "ozet": "75339b8081ddfb93593a5158bb3450e097f22f025cd5fcffeebe0a127f2a773c",
-   "boyut": 722554,
+   "ozet": "917109ba6c68c810faf136a79a622825ba3fbe5b4b2ef719102409f69f37d9ae",
+   "boyut": 723667,
    "parcalar": [
-    "veri/v3-fis-01.75339b8081dd.0.bin"
+    "veri/v3-fis-01.917109ba6c68.0.bin"
    ]
   },
   "v3-fis-02": {
-   "ozet": "3b38945ba134eca564d55d5d3681d19caac6fcf5888fddc6c8b3c29866f7f3a4",
-   "boyut": 769778,
+   "ozet": "9d107f5bfaab2bb978086ac4b3c5918d575e367ff90ecf37393216e180217a17",
+   "boyut": 787356,
    "parcalar": [
-    "veri/v3-fis-02.3b38945ba134.0.bin"
+    "veri/v3-fis-02.9d107f5bfaab.0.bin"
    ]
   },
   "v3-fis-03": {
-   "ozet": "2655ad53c9a8ba1d6bf0f88924530e465e41a8e3e1b4f60d001e2a9fbde8305d",
-   "boyut": 1156569,
+   "ozet": "d67a3b28653a9e4450160efb0265c54faa7bb8ff153605ead5677d457eca7b24",
+   "boyut": 1161965,
    "parcalar": [
-    "veri/v3-fis-03.2655ad53c9a8.0.bin"
+    "veri/v3-fis-03.d67a3b28653a.0.bin"
    ]
   },
   "v3-fis-04": {
-   "ozet": "c0c15433e346cbb2118593a55a0f605bb93cb11a98d44419cd6ad920d535d372",
-   "boyut": 852992,
+   "ozet": "9c03503ee880db8b91f3c91d6d682a194b8f2141f76e180333836b1ada0cfbe9",
+   "boyut": 858726,
    "parcalar": [
-    "veri/v3-fis-04.c0c15433e346.0.bin"
+    "veri/v3-fis-04.9c03503ee880.0.bin"
    ]
   },
   "v3-fis-05": {
-   "ozet": "9c03734aaf7a89efeda0f5ce24e2522745c09fa64247cf52bcf3aea3149762ea",
-   "boyut": 701427,
+   "ozet": "05a53b02591f0e521a21f5988e6d144c7c6319335d9c40c3981e663d26dc9756",
+   "boyut": 707241,
    "parcalar": [
-    "veri/v3-fis-05.9c03734aaf7a.0.bin"
+    "veri/v3-fis-05.05a53b02591f.0.bin"
    ]
   },
   "v3-fis-06": {
-   "ozet": "9ba4a27cb852d2b86e80722685c01d27d6e7177984f89c86b935a6685cd08522",
-   "boyut": 660395,
+   "ozet": "e8ce312bd255dc6adac57f792ada57294cecaeca8f89c44032e20273c5c900cd",
+   "boyut": 661060,
    "parcalar": [
-    "veri/v3-fis-06.9ba4a27cb852.0.bin"
+    "veri/v3-fis-06.e8ce312bd255.0.bin"
    ]
   },
   "v3-fis-07": {
-   "ozet": "a19e30871903451fd23f575a3f64aa0a1360a2f7f072c2482b3c7f6d18e432f9",
-   "boyut": 2475662,
+   "ozet": "b773a79f0e61c57cdb5994d6d1a8c069951ecd64a9649d2b18b8b14212ba8261",
+   "boyut": 2884355,
    "parcalar": [
-    "veri/v3-fis-07.a19e30871903.0.bin"
+    "veri/v3-fis-07.b773a79f0e61.0.bin"
    ]
   },
   "v3-fis-08": {
-   "ozet": "4fbd267d21a7ef2cc8fee42011c937484a4e9645402b34b01d528b4f9b654aee",
-   "boyut": 4395790,
+   "ozet": "257c2e198484d98236c2be04f59f1f3082730acfebce03b70d11132e3ce85245",
+   "boyut": 5378383,
    "parcalar": [
-    "veri/v3-fis-08.4fbd267d21a7.0.bin"
+    "veri/v3-fis-08.257c2e198484.0.bin"
    ]
   },
   "v3-fis-09": {
-   "ozet": "2c534eadafaef55c0a4fa46557409695635f79586bd1c4066b09ac937dd762c3",
-   "boyut": 4203155,
+   "ozet": "f7dfa86ea78abfef4e6cdd7e89878056f8ff50b14eccf4fb702465153a878867",
+   "boyut": 5102789,
    "parcalar": [
-    "veri/v3-fis-09.2c534eadafae.0.bin"
+    "veri/v3-fis-09.f7dfa86ea78a.0.bin"
    ]
   },
   "v3-fis-10": {
-   "ozet": "426bf740cfca79f4d60dd32814ae504df7f0dcb7b1e7293838d4937dac04a035",
-   "boyut": 3529584,
+   "ozet": "fdc9bd59cc9a259c747c1008e2f33fa0541ec3c599099a4bf80deaf3ca776c07",
+   "boyut": 4309462,
    "parcalar": [
-    "veri/v3-fis-10.426bf740cfca.0.bin"
+    "veri/v3-fis-10.fdc9bd59cc9a.0.bin"
    ]
   },
   "v3-inceleme-taniklari": {
@@ -151,10 +151,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "d3eced313bd462b464ce4e1272a9ed8c459e4b8f0dbd9a5ee90d3a2f978d60d3",
+   "ozet": "5b44d1fb949ece83bbdb7d23d1e2c229bcc2e7ae053b86728dece0da2468febc",
    "boyut": 7340,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.d3eced313bd4.0.bin"
+    "veri/v3-salat-inceleme-dizin.5b44d1fb949e.0.bin"
    ]
   },
   "v3-salat-inceleme-ayni-pasaj-ve-asil-kaynak-sonrasi-yoruma-kalanlar-md": {
@@ -172,10 +172,10 @@
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
-   "ozet": "1cddab7519f34abd133bf770fa238dd386db50a25a132201e0214d3f2b6f054a",
-   "boyut": 149474,
+   "ozet": "37cb0fd216e8679e53e181c2dafd30df59f7067810a76fe8990ec65c346a4620",
+   "boyut": 152086,
    "parcalar": [
-    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.1cddab7519f3.0.bin"
+    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.37cb0fd216e8.0.bin"
    ]
   },
   "v3-salat-inceleme-komsu-fis-ve-kaynak-karsilastirmasi-sonrasi-yoruma-kalanlar-md": {
@@ -193,10 +193,10 @@
    ]
   },
   "v3-salat-inceleme-okuma-notlari-md": {
-   "ozet": "ea0300054d45f1fb6f09432bb412142f26dc30ba84cdadb2614bb30863da757d",
-   "boyut": 78786,
+   "ozet": "3fdbef1206a0c10f0f9184abc65d3b9b51d5c83de114b72609be5f39edb1f8da",
+   "boyut": 88606,
    "parcalar": [
-    "veri/v3-salat-inceleme-okuma-notlari-md.ea0300054d45.0.bin"
+    "veri/v3-salat-inceleme-okuma-notlari-md.3fdbef1206a0.0.bin"
    ]
   },
   "v3-salat-inceleme-tam-pasaj-ve-kaynak-karsilastirmasi-sonrasi-yoruma-kalanlar-md": {
