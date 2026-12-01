@@ -1,6 +1,6 @@
 {
- "surum": "rahle-82caa59",
- "guncelleme": "2026-12-01T09:48:31+00:00",
+ "surum": "rahle-97a7c28",
+ "guncelleme": "2026-12-01T10:03:43+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "b714ac0e36457d6a68575480b665a8a2aa4cce167582d9764550ea5fca6d6f83",
-   "boyut": 1187174,
+   "ozet": "13d7ce2cb4a6046a20aab3898109ec519cb390c4fe6b30cc7c3faf42ec0e140c",
+   "boyut": 1189621,
    "parcalar": [
-    "veri/v3.b714ac0e3645.0.bin"
+    "veri/v3.13d7ce2cb4a6.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -81,10 +81,10 @@
    ]
   },
   "v3-fis-05": {
-   "ozet": "f5c143cb8cb42f5dd7af9d1aa5134750b80d8f70e49abfe9fcabe369dfae8a55",
-   "boyut": 718057,
+   "ozet": "0a6a9b7fe9930109932afd740551a70e4875313361c509893f4b9f50479680c9",
+   "boyut": 718106,
    "parcalar": [
-    "veri/v3-fis-05.f5c143cb8cb4.0.bin"
+    "veri/v3-fis-05.0a6a9b7fe993.0.bin"
    ]
   },
   "v3-fis-06": {
@@ -95,38 +95,38 @@
    ]
   },
   "v3-fis-07": {
-   "ozet": "562ba4de6c6482cb04c672779622099b7c7615cc16e517ea4edacde4307751af",
-   "boyut": 2898586,
+   "ozet": "afed27579837ec5a92be220b746b8957c67a23c5a776524ec61c79e584ae3350",
+   "boyut": 2900962,
    "parcalar": [
-    "veri/v3-fis-07.562ba4de6c64.0.bin"
+    "veri/v3-fis-07.afed27579837.0.bin"
    ]
   },
   "v3-fis-08": {
-   "ozet": "2792e2cc236c8fd4d02b68f84dae77f01fe9b0524a94cb13722ac2f327f50024",
-   "boyut": 5410520,
+   "ozet": "3c73ad0087dbe5b66fab35e288877d695a3d626635f86bc52fac77a35c902b5e",
+   "boyut": 5417165,
    "parcalar": [
-    "veri/v3-fis-08.2792e2cc236c.0.bin"
+    "veri/v3-fis-08.3c73ad0087db.0.bin"
    ]
   },
   "v3-fis-09": {
-   "ozet": "2ffa74f82cc284da9137089f4b9b740c1d2d25c67576428439f97cafd300691e",
-   "boyut": 5131912,
+   "ozet": "e501e3ee5fbbcb074b25ef2e239acee8e6377f4dfd92604ba38625cb3703852d",
+   "boyut": 5138388,
    "parcalar": [
-    "veri/v3-fis-09.2ffa74f82cc2.0.bin"
+    "veri/v3-fis-09.e501e3ee5fbb.0.bin"
    ]
   },
   "v3-fis-10": {
-   "ozet": "467e70b5491c0cca7cf46de6825d444074c9c367451195ec38089b42ba3d069f",
-   "boyut": 4335189,
+   "ozet": "fe30bef15a0fab7d6e591a97a939007ad2bbf0c9721c7f61c11db2d8f7ee9222",
+   "boyut": 4341536,
    "parcalar": [
-    "veri/v3-fis-10.467e70b5491c.0.bin"
+    "veri/v3-fis-10.fe30bef15a0f.0.bin"
    ]
   },
   "v3-inceleme-taniklari": {
-   "ozet": "b95305b70b60b9dd2cb4838a7c5406062f7a8bf8d093b3110502f1cbf960b2a3",
-   "boyut": 43982,
+   "ozet": "9dba5a52d480b15e3fb394033508e3293c9deec1f38362cb952c377985ffff04",
+   "boyut": 45515,
    "parcalar": [
-    "veri/v3-inceleme-taniklari.b95305b70b60.0.bin"
+    "veri/v3-inceleme-taniklari.9dba5a52d480.0.bin"
    ]
   },
   "v3-istat-ayrinti": {
@@ -151,10 +151,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "4d0f47a24cab206caf22925da603f4da3443d3be066611a15e64203fc4677b95",
-   "boyut": 8679,
+   "ozet": "591e075e50102cd60f7b05d2ce06d6db0e778b8e73391ad8c807c6ae0b906ca0",
+   "boyut": 9349,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.4d0f47a24cab.0.bin"
+    "veri/v3-salat-inceleme-dizin.591e075e5010.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -165,10 +165,10 @@
    ]
   },
   "v3-salat-inceleme-asil-kaynak-ve-ortak-pasaj-incelemesi-sonrasi-acik-kalan-fisler-md": {
-   "ozet": "c6e9c2ea0008f0a440e548a4b876d2353c45fb14c92a35f170a2b8427b0284a8",
-   "boyut": 8650,
+   "ozet": "0063dba3079154d1057b166fe84b3f76be934300c9a71b8e7964a2b796bad0f8",
+   "boyut": 9146,
    "parcalar": [
-    "veri/v3-salat-inceleme-asil-kaynak-ve-ortak-pasaj-incelemesi-sonrasi-acik-kalan-fisler-md.c6e9c2ea0008.0.bin"
+    "veri/v3-salat-inceleme-asil-kaynak-ve-ortak-pasaj-incelemesi-sonrasi-acik-kalan-fisler-md.0063dba30791.0.bin"
    ]
   },
   "v3-salat-inceleme-ayni-pasaj-ve-asil-kaynak-sonrasi-yoruma-kalanlar-md": {
@@ -186,10 +186,10 @@
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
-   "ozet": "8d144c044ce1c93f5df6cd0e732b59904fc42db871d90b82ca86504faf0a3676",
-   "boyut": 155222,
+   "ozet": "f62a4871648f4a09eb3de878ec9854bb4dd03fcaa058e3f04a77a539da7bef3e",
+   "boyut": 156122,
    "parcalar": [
-    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.8d144c044ce1.0.bin"
+    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.f62a4871648f.0.bin"
    ]
   },
   "v3-salat-inceleme-komsu-fis-ve-kaynak-karsilastirmasi-sonrasi-yoruma-kalanlar-md": {
@@ -206,11 +206,18 @@
     "veri/v3-salat-inceleme-matbu-ve-yazma-taniklari-sonrasi-yoruma-kalanlar-md.d85a7f874a29.0.bin"
    ]
   },
-  "v3-salat-inceleme-okuma-notlari-md": {
-   "ozet": "fa7dd140f13677426356d3900ecbb0b4c161003a9a65b0382308b32e9701747b",
-   "boyut": 91242,
+  "v3-salat-inceleme-nesir-ve-paralel-nakil-incelemesi-sonrasi-acik-kalan-fisler-md": {
+   "ozet": "822be971eec5c928f14c9f148653663872c4a8e230c70d1b985e64361be44178",
+   "boyut": 6690,
    "parcalar": [
-    "veri/v3-salat-inceleme-okuma-notlari-md.fa7dd140f136.0.bin"
+    "veri/v3-salat-inceleme-nesir-ve-paralel-nakil-incelemesi-sonrasi-acik-kalan-fisler-md.822be971eec5.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-okuma-notlari-md": {
+   "ozet": "58286c6f9021df5e56d274481937ed602a21cfb8fc24615cca7f433609267b10",
+   "boyut": 92086,
+   "parcalar": [
+    "veri/v3-salat-inceleme-okuma-notlari-md.58286c6f9021.0.bin"
    ]
   },
   "v3-salat-inceleme-tam-pasaj-ve-kaynak-karsilastirmasi-sonrasi-yoruma-kalanlar-md": {
@@ -400,6 +407,20 @@
    "boyut": 1191022,
    "parcalar": [
     "veri/v3-salat-inceleme-nesir-ve-dipnot-taniklari-secili-sayfalar-pdf.993e361fbb40.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-nesir-ve-paralel-nakil-6-fis-tsv": {
+   "ozet": "93ed45f61a3c37024ca1813eaa91d435371fbf10b0e8e3b702a0f8b901f3aeb1",
+   "boyut": 11158,
+   "parcalar": [
+    "veri/v3-salat-inceleme-nesir-ve-paralel-nakil-6-fis-tsv.93ed45f61a3c.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-nesir-ve-paralel-nakil-kaynak-taniklari-tsv": {
+   "ozet": "db795e03e4879a510bab58111851e2bfce889127ec02c3c422e7d0dd5ad19a67",
+   "boyut": 17946,
+   "parcalar": [
+    "veri/v3-salat-inceleme-nesir-ve-paralel-nakil-kaynak-taniklari-tsv.db795e03e487.0.bin"
    ]
   },
   "v3-salat-inceleme-tam-pasaj-ve-kaynak-karsilastirmasi-22-fis-tsv": {
