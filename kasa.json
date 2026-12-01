@@ -1,6 +1,6 @@
 {
- "surum": "rahle-b44b569",
- "guncelleme": "2026-12-01T17:17:14+00:00",
+ "surum": "rahle-9911c56",
+ "guncelleme": "2026-12-01T18:43:17+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -11,10 +11,10 @@
  ],
  "dosyalar": {
   "site": {
-   "ozet": "a1992c146afa19711445e0724749822580dcc38e91c7d047c62e8fd59ca05f28",
+   "ozet": "e6f5b0f4f2890b2311df4a600aa3612e381b6cf05b30c18f2ef37af78a780d9e",
    "boyut": 7530274,
    "parcalar": [
-    "veri/site.a1992c146afa.0.bin"
+    "veri/site.e6f5b0f4f289.0.bin"
    ]
   },
   "v2": {
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "601bafe023481c29da7b1eaeeaa9fbac2444b0b042ea0ea0d4176de6e46b905a",
-   "boyut": 1826485,
+   "ozet": "86d43273025c667b242571a5c5ba5c77689b1663e70e452530416e92cc7f0519",
+   "boyut": 1828078,
    "parcalar": [
-    "veri/v3.601bafe02348.0.bin"
+    "veri/v3.86d43273025c.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -130,10 +130,10 @@
    ]
   },
   "v3-inceleme-taniklari": {
-   "ozet": "bf905f7d34cc7bdd2d915b0a16c977841adc2f169d0975e9bbbf467f6d1ab6c4",
-   "boyut": 77204,
+   "ozet": "0e91ca094372489b619eafde9ed48107303ff6a660cb40372580bfba02786c74",
+   "boyut": 80305,
    "parcalar": [
-    "veri/v3-inceleme-taniklari.bf905f7d34cc.0.bin"
+    "veri/v3-inceleme-taniklari.0e91ca094372.0.bin"
    ]
   },
   "v3-istat-ayrinti": {
@@ -158,10 +158,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "e4ca5ce878ed29031e3c234b6658e9f9ef682dd31299e0c2b8b98e80073a5783",
-   "boyut": 20169,
+   "ozet": "5a097cbb02b86105ea9c595abcc93592d7e28d07cac8d5440d752882dbc1de12",
+   "boyut": 21169,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.e4ca5ce878ed.0.bin"
+    "veri/v3-salat-inceleme-dizin.5a097cbb02b8.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -193,10 +193,10 @@
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
-   "ozet": "c44581a9f99718ca817a9a8650c9e603cc7d30eee34f6330d9da10793760fb8d",
-   "boyut": 176118,
+   "ozet": "d25e554377c4a9469d999ae43a710b1537c81d0d45314dbd01d194b3fa68b987",
+   "boyut": 176650,
    "parcalar": [
-    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.c44581a9f997.0.bin"
+    "veri/v3-salat-inceleme-kaynak-ve-inceleme-sicili-md.d25e554377c4.0.bin"
    ]
   },
   "v3-salat-inceleme-komsu-fis-ve-kaynak-karsilastirmasi-sonrasi-yoruma-kalanlar-md": {
@@ -227,11 +227,18 @@
     "veri/v3-salat-inceleme-muhatap-butun-pasaj-acik-kalanlar-md.1d4e15263554.0.bin"
    ]
   },
-  "v3-salat-inceleme-muhatap-ek-kaynak-md": {
-   "ozet": "396d70bff41fd895e0b798b96e4f53781df79463d93c9335b2a5bf7b2789b79a",
-   "boyut": 5678,
+  "v3-salat-inceleme-muhatap-durumu-232-fis-md": {
+   "ozet": "48fb9575ef2fb7a4bd63440c55ffc31c737f200df328962288da1b30aa10ab2b",
+   "boyut": 1882,
    "parcalar": [
-    "veri/v3-salat-inceleme-muhatap-ek-kaynak-md.396d70bff41f.0.bin"
+    "veri/v3-salat-inceleme-muhatap-durumu-232-fis-md.48fb9575ef2f.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-muhatap-ek-kaynak-md": {
+   "ozet": "eea1f847dd9b9bc7f69c7507a8cdcc5039e404c9f554e4b86d511597869946fe",
+   "boyut": 6890,
+   "parcalar": [
+    "veri/v3-salat-inceleme-muhatap-ek-kaynak-md.eea1f847dd9b.0.bin"
    ]
   },
   "v3-salat-inceleme-muhatap-fis-odagi-md": {
@@ -312,10 +319,17 @@
    ]
   },
   "v3-salat-inceleme-muhatap-yazma-karsilastirmasi-md": {
-   "ozet": "cd3a91f3e5b4511046eca3702aaa6a50b2701c486dea4bb207b824e945c8a9f0",
-   "boyut": 4022,
+   "ozet": "b47cb5cbe2a08addbe1502390b73c3c8ecda4383010732d7e7d8352c866b027c",
+   "boyut": 5042,
    "parcalar": [
-    "veri/v3-salat-inceleme-muhatap-yazma-karsilastirmasi-md.cd3a91f3e5b4.0.bin"
+    "veri/v3-salat-inceleme-muhatap-yazma-karsilastirmasi-md.b47cb5cbe2a0.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-muhatap-yazma-ve-nakil-karsilastirmasi-md": {
+   "ozet": "66f7c6219e1a9f9a78abea2a7749f47a3c513d8562b76c369c6a56aba5442c39",
+   "boyut": 4866,
+   "parcalar": [
+    "veri/v3-salat-inceleme-muhatap-yazma-ve-nakil-karsilastirmasi-md.66f7c6219e1a.0.bin"
    ]
   },
   "v3-salat-inceleme-muhatap-yazma-ve-tipkibasim-acik-kalanlar-md": {
@@ -340,10 +354,10 @@
    ]
   },
   "v3-salat-inceleme-okuma-notlari-md": {
-   "ozet": "4ce09d94f658d63ac27566abd256cf8fd7e1a7675fb0e5967aaf3364ee001d33",
-   "boyut": 103154,
+   "ozet": "211929bd48e481c19dfbb3376a4dadbbc0e1d156fbcc3ab27bf818829d4690bd",
+   "boyut": 104526,
    "parcalar": [
-    "veri/v3-salat-inceleme-okuma-notlari-md.4ce09d94f658.0.bin"
+    "veri/v3-salat-inceleme-okuma-notlari-md.211929bd48e4.0.bin"
    ]
   },
   "v3-salat-inceleme-tam-pasaj-ve-kaynak-karsilastirmasi-sonrasi-yoruma-kalanlar-md": {
@@ -445,10 +459,10 @@
    ]
   },
   "v3-salat-inceleme-muhatap-ek-kaynak-guncel-acik-kayitlar-tsv": {
-   "ozet": "c1483a6998432fa7623dbf2589a2cd7bbda9c1e206d1fcec4d0589d59d50f9a1",
-   "boyut": 321938,
+   "ozet": "03f514dadafbb8a5b6475276ef0594afcfcbc3b0b2673e4c9bd28a012d1e35ee",
+   "boyut": 32718,
    "parcalar": [
-    "veri/v3-salat-inceleme-muhatap-ek-kaynak-guncel-acik-kayitlar-tsv.c1483a699843.0.bin"
+    "veri/v3-salat-inceleme-muhatap-ek-kaynak-guncel-acik-kayitlar-tsv.03f514dadafb.0.bin"
    ]
   },
   "v3-salat-inceleme-muhatap-fis-odagi-50-kayit-tsv": {
@@ -535,6 +549,13 @@
     "veri/v3-salat-inceleme-muhatap-paralel-nakiller-243-fis-tsv.0db46a0773cc.0.bin"
    ]
   },
+  "v3-salat-inceleme-muhatap-pasajda-belirtilmeyenler-tsv": {
+   "ozet": "d45be1ba0b168de4957fb242fe245b0ba2ea1dde81af07e96da98825e32ef403",
+   "boyut": 402634,
+   "parcalar": [
+    "veri/v3-salat-inceleme-muhatap-pasajda-belirtilmeyenler-tsv.d45be1ba0b16.0.bin"
+   ]
+  },
   "v3-salat-inceleme-muhatap-son-tam-pasaj-268-fis-tsv": {
    "ozet": "1c8d07b82f3833ed9c16c05eb12fb5a7a6ee31f3d1729de728c5c1cdca799704",
    "boyut": 210282,
@@ -582,6 +603,13 @@
    "boyut": 43382,
    "parcalar": [
     "veri/v3-salat-inceleme-muhatap-yazma-karsilastirmasi-29-fis-tsv.ff1fb69a8efc.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-muhatap-yazma-ve-nakil-karsilastirmasi-232-fis-tsv": {
+   "ozet": "6a53bac4032d57382fa35eaf5db4204264842705770b4647cf13ebce1599540c",
+   "boyut": 364166,
+   "parcalar": [
+    "veri/v3-salat-inceleme-muhatap-yazma-ve-nakil-karsilastirmasi-232-fis-tsv.6a53bac4032d.0.bin"
    ]
   },
   "v3-salat-inceleme-muhatap-yazma-ve-tipkibasim-617-kayit-tsv": {
@@ -799,6 +827,13 @@
    "boyut": 29410,
    "parcalar": [
     "veri/v3-salat-inceleme-muhatap-yazma-karsilastirmasi-taniklar-tsv.54cc593e8e7e.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-muhatap-yazma-ve-nakil-karsilastirmasi-taniklar-tsv": {
+   "ozet": "94b5fae2e9525dcf9ec21158c05fb988f6a2742b451df727a6bc2484de513c6c",
+   "boyut": 13370,
+   "parcalar": [
+    "veri/v3-salat-inceleme-muhatap-yazma-ve-nakil-karsilastirmasi-taniklar-tsv.94b5fae2e952.0.bin"
    ]
   },
   "v3-salat-inceleme-muhatap-yazma-ve-tipkibasim-taniklar-tsv": {
