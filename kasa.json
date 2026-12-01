@@ -1,6 +1,6 @@
 {
- "surum": "rahle-513ca42",
- "guncelleme": "2026-12-01T14:35:19+00:00",
+ "surum": "rahle-392c2e3",
+ "guncelleme": "2026-12-01T14:49:04+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -11,10 +11,10 @@
  ],
  "dosyalar": {
   "site": {
-   "ozet": "ed4009c3c8f071b289928cab6b9f4824d5d46f3b611de749d1a63fbc0bee1cf0",
-   "boyut": 7529367,
+   "ozet": "a1992c146afa19711445e0724749822580dcc38e91c7d047c62e8fd59ca05f28",
+   "boyut": 7530274,
    "parcalar": [
-    "veri/site.ed4009c3c8f0.0.bin"
+    "veri/site.a1992c146afa.0.bin"
    ]
   },
   "v2": {
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "6393ee7dd18b8f03db22c659a45bf1eed7cc0870667de957652464ad61f97dfa",
-   "boyut": 1716730,
+   "ozet": "3a0ec1640ae06c401848dbfc5cdeb4b1ae4d836679343150add1ae0322e32087",
+   "boyut": 1719278,
    "parcalar": [
-    "veri/v3.6393ee7dd18b.0.bin"
+    "veri/v3.3a0ec1640ae0.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -120,6 +120,13 @@
    "boyut": 4341536,
    "parcalar": [
     "veri/v3-fis-10.fe30bef15a0f.0.bin"
+   ]
+  },
+  "v3-fis-taniklari": {
+   "ozet": "b263b7d218f8cb3e7200724a71676cc71e7aca5608b93d7fc019dd57797b7b19",
+   "boyut": 104524,
+   "parcalar": [
+    "veri/v3-fis-taniklari.b263b7d218f8.0.bin"
    ]
   },
   "v3-inceleme-taniklari": {
