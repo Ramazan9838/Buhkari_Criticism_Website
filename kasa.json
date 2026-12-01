@@ -1,6 +1,6 @@
 {
- "surum": "rahle-6337a98",
- "guncelleme": "2026-12-01T07:58:34+00:00",
+ "surum": "rahle-809961b",
+ "guncelleme": "2026-12-01T08:03:31+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -11,10 +11,10 @@
  ],
  "dosyalar": {
   "site": {
-   "ozet": "ed4009c3c8f071b289928cab6b9f4824d5d46f3b611de749d1a63fbc0bee1cf0",
+   "ozet": "90cd5bf8406d8364b7cbaa844fae11beb304486f34341eb043888ba4db21f9d6",
    "boyut": 7529367,
    "parcalar": [
-    "veri/site.ed4009c3c8f0.0.bin"
+    "veri/site.90cd5bf8406d.0.bin"
    ]
   },
   "v2": {
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "d0d7236356f906b8ab300c3b7e96b534cd0654bfc987d22f6046ebafc136b8e8",
-   "boyut": 1143955,
+   "ozet": "276fe3cafd692abf7309fba21bd962319e2d48b39e1616e10ede1abaa8ad00ea",
+   "boyut": 1152866,
    "parcalar": [
-    "veri/v3.d0d7236356f9.0.bin"
+    "veri/v3.276fe3cafd69.0.bin"
    ]
   },
   "v3-arastirma": {
