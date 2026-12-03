@@ -496,6 +496,15 @@ button:disabled { opacity: .6; cursor: progress; }
     yansit();
   }
 
+  // Açık sekmede adres çubuğundan gelen rotayı, yeni bir geçmiş girdisi eklemeden siteye ilet.
+  window.addEventListener('hashchange', function () {
+    try {
+      var ic = $('site').contentWindow.location;
+      if (ic.protocol !== 'blob:' || ic.hash === location.hash) return;
+      ic.replace(ic.href.split('#')[0] + (location.hash || '#'));
+    } catch (e) {}
+  });
+
   // Bu sayfa yalnız şifre çözer ve siteyi açar; uygulama kodunun tamamı şifreli sitenin içindedir.
 
   function siteAc() {
