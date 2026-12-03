@@ -1,6 +1,6 @@
 {
- "surum": "rahle-ccd2142",
- "guncelleme": "2026-12-03T09:08:43+00:00",
+ "surum": "rahle-a83348c",
+ "guncelleme": "2026-12-03T22:44:08+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "9a52786cf1ed72a7af082c16f1e43df85abe6f832c09c34a6a6fb3b0ebc1bdfc",
-   "boyut": 1947890,
+   "ozet": "21b9c743f6ae037eea6a4154da05755cff24f016960e4a547d1f7eba72fb3b21",
+   "boyut": 1955666,
    "parcalar": [
-    "veri/v3.9a52786cf1ed.0.bin"
+    "veri/v3.21b9c743f6ae.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -39,10 +39,10 @@
    ]
   },
   "v3-dizin": {
-   "ozet": "7ab1792ff05f58ff68b59b21d9a35174c74fd3a2728fd399ba706cc3e9e2a78d",
-   "boyut": 154354,
+   "ozet": "a1ea453f237924e088dec02183742e8aba08c7363efd40e13d123f329aa92e2b",
+   "boyut": 154915,
    "parcalar": [
-    "veri/v3-dizin.7ab1792ff05f.0.bin"
+    "veri/v3-dizin.a1ea453f2379.0.bin"
    ]
   },
   "v3-fis-00": {
@@ -53,24 +53,24 @@
    ]
   },
   "v3-fis-01": {
-   "ozet": "ffc206e4e0f50daece9719c98669ec7bed100310057d5675522a4ac9b398d236",
-   "boyut": 727096,
+   "ozet": "a201ef94152114495c351b4dce971230d7c757a5dd1d3d65ea987713c204d556",
+   "boyut": 727281,
    "parcalar": [
-    "veri/v3-fis-01.ffc206e4e0f5.0.bin"
+    "veri/v3-fis-01.a201ef941521.0.bin"
    ]
   },
   "v3-fis-02": {
-   "ozet": "f747ebbfb066f6fd2842ecd0e32d357998c02c149de6fca26ed2a3ce2682dbd9",
-   "boyut": 787706,
+   "ozet": "42af3837591b9718e88495a7a293e0cf4031e5d1986f792471505734544e4ba6",
+   "boyut": 788207,
    "parcalar": [
-    "veri/v3-fis-02.f747ebbfb066.0.bin"
+    "veri/v3-fis-02.42af3837591b.0.bin"
    ]
   },
   "v3-fis-03": {
-   "ozet": "c03d3f99a96ecbe5fff1b89810e496956fa8d850723097a8f5305e5bb93b4b77",
-   "boyut": 1169742,
+   "ozet": "4c5014f98bb07d42d266a074bd2df5eed4b1b5e1c44ecf0458bccd762e73632a",
+   "boyut": 1170055,
    "parcalar": [
-    "veri/v3-fis-03.c03d3f99a96e.0.bin"
+    "veri/v3-fis-03.4c5014f98bb0.0.bin"
    ]
   },
   "v3-fis-04": {
@@ -109,10 +109,10 @@
    ]
   },
   "v3-fis-09": {
-   "ozet": "e501e3ee5fbbcb074b25ef2e239acee8e6377f4dfd92604ba38625cb3703852d",
-   "boyut": 5138388,
+   "ozet": "a700181911d26173d4a445965a3607535bbff278da65aa8a9d858bc1abb3567f",
+   "boyut": 5138507,
    "parcalar": [
-    "veri/v3-fis-09.e501e3ee5fbb.0.bin"
+    "veri/v3-fis-09.a700181911d2.0.bin"
    ]
   },
   "v3-fis-10": {
@@ -137,31 +137,31 @@
    ]
   },
   "v3-fis-yol-1": {
-   "ozet": "f22d6d768c5e5aeaf072f930d8b85b4e33c67e68cf9bfeb8636dea27973620db",
-   "boyut": 127722,
+   "ozet": "72766d767c637ea953d67d6edee96f3138c514cafc01e55b083895c1db854cc8",
+   "boyut": 127718,
    "parcalar": [
-    "veri/v3-fis-yol-1.f22d6d768c5e.0.bin"
+    "veri/v3-fis-yol-1.72766d767c63.0.bin"
    ]
   },
   "v3-fis-yol-2": {
-   "ozet": "3a24b284745f58e02e9f2a8488bc4d852c8dc6b3858da720e6b64c3cba2ed050",
-   "boyut": 131696,
+   "ozet": "b0ca24ec675b0d45a53d2e8a0e24a774af08319999242f2cf638749629e18e5f",
+   "boyut": 131707,
    "parcalar": [
-    "veri/v3-fis-yol-2.3a24b284745f.0.bin"
+    "veri/v3-fis-yol-2.b0ca24ec675b.0.bin"
    ]
   },
   "v3-fis-yol-3": {
-   "ozet": "85fe7bb700a9df509a15749ffb58a8e3dd948916b7e8294a6f8da649de1463c6",
-   "boyut": 129285,
+   "ozet": "a6ec01b0ca2cbb234996a4d562fb2a998b3972a898d86ebbded25ec8412fe4ad",
+   "boyut": 129325,
    "parcalar": [
-    "veri/v3-fis-yol-3.85fe7bb700a9.0.bin"
+    "veri/v3-fis-yol-3.a6ec01b0ca2c.0.bin"
    ]
   },
   "v3-fis-yol-4": {
-   "ozet": "af8abddc8d048d9f4aa3360b794ddcd2aebb695b5fe8be5de32775e45d3ab1c4",
-   "boyut": 143700,
+   "ozet": "dcfc543aa45bf74f7705299aedec42ed511c3af386b575d37d0de671ba3f3515",
+   "boyut": 143704,
    "parcalar": [
-    "veri/v3-fis-yol-4.af8abddc8d04.0.bin"
+    "veri/v3-fis-yol-4.dcfc543aa45b.0.bin"
    ]
   },
   "v3-fis-yol-5": {
@@ -193,24 +193,24 @@
    ]
   },
   "v3-harita": {
-   "ozet": "ce72cc5bc19e5aedce6de125c0c85983a39baa4c0587c6c2422220248d4734a2",
-   "boyut": 8668,
+   "ozet": "388df38211e777933b82b49757ead470d8ef553d3d02cf314ac58eb3297be608",
+   "boyut": 8673,
    "parcalar": [
-    "veri/v3-harita.ce72cc5bc19e.0.bin"
+    "veri/v3-harita.388df38211e7.0.bin"
    ]
   },
   "v3-inceleme-taniklari": {
-   "ozet": "b798acd7a8ee2d30c9d48fe6c438c209859718aa7bce259b62f186f1b1341501",
-   "boyut": 86389,
+   "ozet": "d6694b6042384aef17e68951713ee0702d0f48f230cb152a3d89a4eeff5138f9",
+   "boyut": 312237,
    "parcalar": [
-    "veri/v3-inceleme-taniklari.b798acd7a8ee.0.bin"
+    "veri/v3-inceleme-taniklari.d6694b604238.0.bin"
    ]
   },
   "v3-istat-ayrinti": {
-   "ozet": "f7540ecbe8a64d0287754a1e37eb755f4614cc4191302c112160a0ec978eef29",
-   "boyut": 89011,
+   "ozet": "38e276ade56064d84342ed5f98a1786fbb267a2f417556c7bdf0fcc7c4ab8e65",
+   "boyut": 89033,
    "parcalar": [
-    "veri/v3-istat-ayrinti.f7540ecbe8a6.0.bin"
+    "veri/v3-istat-ayrinti.38e276ade560.0.bin"
    ]
   },
   "v3-kayit": {
@@ -221,10 +221,10 @@
    ]
   },
   "v3-tablo16-lafizlar": {
-   "ozet": "6064665561dda1adba3986f6898e4fe65388a8258b26d29d46c4a8b09a24c9ab",
-   "boyut": 326210,
+   "ozet": "f41b92e016446bbfe49b5c64a6b999b03bee50c4c4fc63d2e668e5829a185b57",
+   "boyut": 326058,
    "parcalar": [
-    "veri/v3-tablo16-lafizlar.6064665561dd.0.bin"
+    "veri/v3-tablo16-lafizlar.f41b92e01644.0.bin"
    ]
   },
   "v3-tanik-sayfa-alukah-ayni": {
@@ -403,10 +403,10 @@
    ]
   },
   "v3-tenkit-agaci": {
-   "ozet": "ca2f53fec13feb419c8aed7380bc9de411e4d3ed9bc015dc1cd9a87d609b8de7",
-   "boyut": 68047,
+   "ozet": "cc2da7d0f067b9c54bdfcd1a1898582f4f290e98147aeeecf7578d3119cdeefe",
+   "boyut": 68004,
    "parcalar": [
-    "veri/v3-tenkit-agaci.ca2f53fec13f.0.bin"
+    "veri/v3-tenkit-agaci.cc2da7d0f067.0.bin"
    ]
   },
   "v3-yontem": {
@@ -417,10 +417,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "ed4d220086c764ecafde04afbecefdf48a992c8ec38d82f84167853c2383667d",
-   "boyut": 21347,
+   "ozet": "63c465b971be1caa351139c3ee9e516e4e49afa37db69815c21b9470dcf4bd5d",
+   "boyut": 30620,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.ed4d220086c7.0.bin"
+    "veri/v3-salat-inceleme-dizin.63c465b971be.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -452,10 +452,10 @@
    ]
   },
   "v3-salat-inceleme-karar-sicili-md": {
-   "ozet": "8ab56fc824cec233ce6b5aad6bb68b1f72ca72ba4c9309a9e0090fcaa9fcd2b3",
-   "boyut": 2146,
+   "ozet": "901529fa85f123f073d745052004c40b61f6f2740a987da0b12e5166cc8e1e28",
+   "boyut": 22174,
    "parcalar": [
-    "veri/v3-salat-inceleme-karar-sicili-md.8ab56fc824ce.0.bin"
+    "veri/v3-salat-inceleme-karar-sicili-md.901529fa85f1.0.bin"
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
@@ -631,6 +631,188 @@
    "boyut": 12306,
    "parcalar": [
     "veri/v3-salat-inceleme-tam-pasaj-ve-kaynak-karsilastirmasi-sonrasi-yoruma-kalanlar-md.8a9df57022e1.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-asil-kaynak-okumasi-md": {
+   "ozet": "40fdd7ade3bf1940b33ee26374d30e8a92d1d2d0431289553c48b0d131b0ea66",
+   "boyut": 5942,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-asil-kaynak-okumasi-md.40fdd7ade3bf.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-asil-kaynak-sonrasi-acik-kayitlar-md": {
+   "ozet": "d93d9fa9c6102fe9e3dde07c9a2a3f899983ba9b5329f8772a51f5278d2d6cfd",
+   "boyut": 285706,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-asil-kaynak-sonrasi-acik-kayitlar-md.d93d9fa9c610.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-asil-kaynak-izleme-sonrasi-acik-kayitlar-md": {
+   "ozet": "4d61b7408716c5e9fa1f6b3f191c626ed4adb3b47ca4ccb2664770b98da8e58b",
+   "boyut": 244126,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-asil-kaynak-izleme-sonrasi-acik-kayitlar-md.4d61b7408716.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-asil-serh-okumasi-sonrasi-acik-kayitlar-md": {
+   "ozet": "2916422a07f1db2d909cef47d872e097f9d83289b6aa34e794ab67dc9616ae32",
+   "boyut": 234238,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-asil-serh-okumasi-sonrasi-acik-kayitlar-md.2916422a07f1.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-asil-serhlerde-muhatap-izleri-md": {
+   "ozet": "ee4236ea37752d3546570f09ca3d15e2e858b6ee0b7d2f24c991f7a62fce0746",
+   "boyut": 4698,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-asil-serhlerde-muhatap-izleri-md.ee4236ea3775.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-dolayli-nispet-denetimi-sonrasi-acik-kayitlar-md": {
+   "ozet": "ef5b10bb6fba448f698ef20d616b3485a5f14ec658094a996ec2ea57dd19f7e6",
+   "boyut": 245254,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-dolayli-nispet-denetimi-sonrasi-acik-kayitlar-md.ef5b10bb6fba.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-dolayli-nispetlerin-kaynak-denetimi-md": {
+   "ozet": "b7bbafadcef49aff1c3c1c86df8620cdd0084d5a2b2a4475c5dfa6822e482058",
+   "boyut": 4942,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-dolayli-nispetlerin-kaynak-denetimi-md.b7bbafadcef4.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-ek-kaynak-okumasi-md": {
+   "ozet": "606d2af1e18aa52cd839d2021fe140fdfa9c450ff2d3d6791066d3375be4ff9a",
+   "boyut": 2510,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-ek-kaynak-okumasi-md.606d2af1e18a.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-ek-kaynak-sonrasi-acik-kayitlar-md": {
+   "ozet": "9b7ac53f81f2b36dafae562c76d57829718ee152ca96c54a043267a56897e6f8",
+   "boyut": 333902,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-ek-kaynak-sonrasi-acik-kayitlar-md.9b7ac53f81f2.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-genisletilmis-kaynak-okumasi-md": {
+   "ozet": "4caa6280f0c808ffdb72356d2ca88945e72fe96be7bb56c4b1dad669899d6fc0",
+   "boyut": 4234,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-genisletilmis-kaynak-okumasi-md.4caa6280f0c8.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-genisletilmis-okuma-sonrasi-acik-kayitlar-md": {
+   "ozet": "2a758244a0f8ec849b1ad815da4150e55095359b5aeff8cc8679740c6b278ae7",
+   "boyut": 262066,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-genisletilmis-okuma-sonrasi-acik-kayitlar-md.2a758244a0f8.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-kaynak-nispetlerinin-yeniden-sinanmasi-md": {
+   "ozet": "f685210774f5738ee61569fb1f536c8bf45d66f2e619df85e25580b669ec8b8b",
+   "boyut": 4086,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-kaynak-nispetlerinin-yeniden-sinanmasi-md.f685210774f5.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-nispetlerin-asil-kaynaklarda-izlenmesi-md": {
+   "ozet": "956d9e5f7692f604445ac11687a205b43623b688e5e0fa9ac789e1dd0df70097",
+   "boyut": 4378,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-nispetlerin-asil-kaynaklarda-izlenmesi-md.956d9e5f7692.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-tam-pasaj-okumasi-md": {
+   "ozet": "9edc212cedbc45a25ff314f42bbd8ad5ab9984a4c06d81d66122c1e8cb115706",
+   "boyut": 2546,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-tam-pasaj-okumasi-md.9edc212cedbc.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-tam-pasaj-sonrasi-acik-kayitlar-md": {
+   "ozet": "1b0cc52e59c7386a6b6a651703bbb5938583b9f57fe002f994127fbffa87dc53",
+   "boyut": 300214,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-tam-pasaj-sonrasi-acik-kayitlar-md.1b0cc52e59c7.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-yeni-kaynak-okumasi-md": {
+   "ozet": "4732f704e46ad167aa8a48c19b6a84fa92f4d4a5e50c3fc8f52c602e56da34a3",
+   "boyut": 4438,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-yeni-kaynak-okumasi-md.4732f704e46a.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-yeni-kaynak-sonrasi-acik-kayitlar-md": {
+   "ozet": "b12129b38f5a88d178dc48afd53ff63576e18452258757fd9ad7aa17966f0ca2",
+   "boyut": 301378,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-yeni-kaynak-sonrasi-acik-kayitlar-md.b12129b38f5a.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-yeni-tanik-okumasi-md": {
+   "ozet": "9c490457e90e6b4f0d006743f3038894869c81681516f1864b9f9bbaf3f1f4ad",
+   "boyut": 5182,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-yeni-tanik-okumasi-md.9c490457e90e.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-yeni-tanik-sonrasi-acik-kayitlar-md": {
+   "ozet": "35e9c7f2610d689e9fca0a88a35db4c1fd2a2b21397993786464ee2c830b6bbb",
+   "boyut": 289534,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-yeni-tanik-sonrasi-acik-kayitlar-md.35e9c7f2610d.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-yeniden-sinama-sonrasi-acik-kayitlar-md": {
+   "ozet": "ff7e1954115a04a341b604f181e83351cddd5165e71bf266fb0d13f7b59742d2",
+   "boyut": 252594,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-yeniden-sinama-sonrasi-acik-kayitlar-md.ff7e1954115a.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-ikinci-okuma-ve-acik-kayitlar-md": {
+   "ozet": "65eaffe06b800eb3f249312d86b1153ea3c97ba74c6c921b01885a339e7228d2",
+   "boyut": 14142,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-ikinci-okuma-ve-acik-kayitlar-md.65eaffe06b80.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-ilave-asil-kaynak-okumasi-md": {
+   "ozet": "0016a0657285700d2efcf451c56465aed56e60da559a23a8c40583db0299f25a",
+   "boyut": 6666,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-ilave-asil-kaynak-okumasi-md.0016a0657285.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-ilave-asil-kaynak-sonrasi-acik-kayitlar-md": {
+   "ozet": "5c990f77eaa6e559eb43a8d98d63af6f9a96658193876710ed001104600c96cb",
+   "boyut": 285842,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-ilave-asil-kaynak-sonrasi-acik-kayitlar-md.5c990f77eaa6.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-ilk-okuma-md": {
+   "ozet": "720e3f221d36251d89b23c84243fab0b9941ecce7df43d9fd7ec83ac92e682d9",
+   "boyut": 4898,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-ilk-okuma-md.720e3f221d36.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-serh-karsilastirmasi-sonrasi-acik-kayitlar-md": {
+   "ozet": "da1c58478e91e278be868ddfd3bd3c0c14c032628eccffedfb4cb27f9d251923",
+   "boyut": 232698,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-serh-karsilastirmasi-sonrasi-acik-kayitlar-md.da1c58478e91.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-serhlerde-acik-nispetlerin-incelenmesi-md": {
+   "ozet": "bcb127ec0629fd53ee21476a0d5e58ee08a93c59d3223754975720c8bde1b200",
+   "boyut": 3814,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-serhlerde-acik-nispetlerin-incelenmesi-md.bcb127ec0629.0.bin"
    ]
   },
   "v3-salat-inceleme-ayni-hadis-ve-sarih-paralelleri-sonrasi-yoruma-kalanlar-tsv": {
@@ -941,6 +1123,104 @@
     "veri/v3-salat-inceleme-yoruma-kalan-hedefler-tsv.dc9e6a5c5c93.0.bin"
    ]
   },
+  "v3-salat-inceleme-isimsiz-muhataplar-asil-kaynak-okumasi-tsv": {
+   "ozet": "6d0648f6f4f82c1ba6a191eb90e9bd39e1ae8c6735857c43648e35b321c70fae",
+   "boyut": 326946,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-asil-kaynak-okumasi-tsv.6d0648f6f4f8.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-asil-serhlerde-muhatap-izleri-tsv": {
+   "ozet": "35d3d9c1eacd5518b7ae96d73add927c31e4808137b56407daaf9f0e7a517698",
+   "boyut": 265490,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-asil-serhlerde-muhatap-izleri-tsv.35d3d9c1eacd.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-dolayli-nispetlerin-kaynak-denetimi-tsv": {
+   "ozet": "bc3bba63d65ac6e9ce65ace3e539aac1e913423d42b7d058e72021c1e33c8543",
+   "boyut": 287014,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-dolayli-nispetlerin-kaynak-denetimi-tsv.bc3bba63d65a.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-ek-kaynak-okumasi-tsv": {
+   "ozet": "10e76e28b61383d5fb9afffef3931bc0ba678fcb67278262685562c372c54497",
+   "boyut": 452090,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-ek-kaynak-okumasi-tsv.10e76e28b613.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-genisletilmis-kaynak-okumasi-tsv": {
+   "ozet": "2b20b126fea1e9ad63a859e8748eb14d51131f96e8e6f0c162f90efbad15c8f6",
+   "boyut": 293722,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-genisletilmis-kaynak-okumasi-tsv.2b20b126fea1.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-kaynak-nispetlerinin-yeniden-sinanmasi-tsv": {
+   "ozet": "8ec689bdf3cae067fca66ffac15b1ccebdffe112ac0e88bf9ae1425272987f57",
+   "boyut": 284474,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-kaynak-nispetlerinin-yeniden-sinanmasi-tsv.8ec689bdf3ca.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-nispetlerin-asil-kaynaklarda-izlenmesi-tsv": {
+   "ozet": "9e19846b4bd51b759b913d215193ce3f8edb911d9b1da92eb27a75446c664a7b",
+   "boyut": 278206,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-nispetlerin-asil-kaynaklarda-izlenmesi-tsv.9e19846b4bd5.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-tam-pasaj-okumasi-tsv": {
+   "ozet": "2b4ed1a4f33767b90e68baa796ddb248ed4a9f84699740f9351f4f97212e06a0",
+   "boyut": 769722,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-tam-pasaj-okumasi-tsv.2b4ed1a4f337.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-tam-pasaj-sonrasi-acik-kayitlar-tsv": {
+   "ozet": "a9c76634d8bfc751c573f3d92947f66375b1e4cb74aae33b4d4cb93792fa1db9",
+   "boyut": 356158,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-tam-pasaj-sonrasi-acik-kayitlar-tsv.a9c76634d8bf.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-tarama-cizelgesi-tsv": {
+   "ozet": "7acb251a5f978b64cd139e2f0f0e804b98b31fa145ee66caa4d5dc63926b8457",
+   "boyut": 390274,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-tarama-cizelgesi-tsv.7acb251a5f97.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-yeni-kaynak-okumasi-tsv": {
+   "ozet": "7ce737d1077a74c0d41086788e8bad4363fa374f499150790127c3debb13fc85",
+   "boyut": 374566,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-yeni-kaynak-okumasi-tsv.7ce737d1077a.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-yeni-tanik-okumasi-tsv": {
+   "ozet": "42e2f23468a243906a8ed4aac95d15d539ba9c18f8b2f1b2ed19f6bcfe0f90c1",
+   "boyut": 325898,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-yeni-tanik-okumasi-tsv.42e2f23468a2.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-ilave-asil-kaynak-okumasi-tsv": {
+   "ozet": "7f1a8e9ba24a232674797c0de5d30387233d38477405d405ca1cc52459544717",
+   "boyut": 328426,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-ilave-asil-kaynak-okumasi-tsv.7f1a8e9ba24a.0.bin"
+   ]
+  },
+  "v3-salat-inceleme-isimsiz-muhataplar-serhlerde-acik-nispetlerin-incelenmesi-tsv": {
+   "ozet": "103c3f2738140abf417291bec450e3aa1d8a56a6d7779900d3146b044c2e0ea0",
+   "boyut": 260522,
+   "parcalar": [
+    "veri/v3-salat-inceleme-isimsiz-muhataplar-serhlerde-acik-nispetlerin-incelenmesi-tsv.103c3f273814.0.bin"
+   ]
+  },
   "v3-salat-inceleme-sarih-nakilleri-sonrasi-yoruma-kalanlar-tsv": {
    "ozet": "597c10f7fc65e19aff5ab07f03b929ea2b3c722c565e426a8316557145e8b929",
    "boyut": 2109686,
@@ -1131,10 +1411,10 @@
    ]
   },
   "v3-salat-inceleme-nesir-ve-paralel-nakil-kaynak-taniklari-tsv": {
-   "ozet": "db795e03e4879a510bab58111851e2bfce889127ec02c3c422e7d0dd5ad19a67",
-   "boyut": 17946,
+   "ozet": "55debe6698b277918c08b35ee314187fa88b83db72d006b0592919235090a655",
+   "boyut": 66222,
    "parcalar": [
-    "veri/v3-salat-inceleme-nesir-ve-paralel-nakil-kaynak-taniklari-tsv.db795e03e487.0.bin"
+    "veri/v3-salat-inceleme-nesir-ve-paralel-nakil-kaynak-taniklari-tsv.55debe6698b2.0.bin"
    ]
   },
   "v3-salat-inceleme-tam-pasaj-ve-kaynak-karsilastirmasi-22-fis-tsv": {
@@ -1208,10 +1488,10 @@
    ]
   },
   "salatmasasi-veri-dizin": {
-   "ozet": "2370f9b4be3e95d67d4243277a051a2eacdfd94237aa3c1d98b0e256ee0d8aaf",
-   "boyut": 431139,
+   "ozet": "1c608d8b95f74c7fb1d4af7c05e45444320b8cc2f321504b4268a6d845976456",
+   "boyut": 431177,
    "parcalar": [
-    "veri/salatmasasi-veri-dizin.2370f9b4be3e.0.bin"
+    "veri/salatmasasi-veri-dizin.1c608d8b95f7.0.bin"
    ]
   },
   "salatmasasi-veri-hadis": {
@@ -1222,17 +1502,17 @@
    ]
   },
   "salatmasasi-veri-istat": {
-   "ozet": "2e162970fd7c18991070663683ee2ba72f3945fca110b6264a5b264c9d4c2e6a",
-   "boyut": 346161,
+   "ozet": "8dd904196976a490bd43b28153b6f052195bb54c090e8f04860b90bebf47ba5e",
+   "boyut": 345933,
    "parcalar": [
-    "veri/salatmasasi-veri-istat.2e162970fd7c.0.bin"
+    "veri/salatmasasi-veri-istat.8dd904196976.0.bin"
    ]
   },
   "salatmasasi-veri-istat_aday": {
-   "ozet": "314ff43417774be5032a95bb99dde6d5561c0446d6627f924f5ccc3e9ff4355e",
-   "boyut": 349365,
+   "ozet": "1f18bc31c21e538c3e6948b6ef3599e4aff5ff3c842fa3d96a56921be1792aa3",
+   "boyut": 349153,
    "parcalar": [
-    "veri/salatmasasi-veri-istat_aday.314ff4341777.0.bin"
+    "veri/salatmasasi-veri-istat_aday.1f18bc31c21e.0.bin"
    ]
   },
   "salatmasasi-veri-kavram": {
@@ -1243,10 +1523,10 @@
    ]
   },
   "salatmasasi-veri-kisi": {
-   "ozet": "66649ae69972efd75e126bf4dfe13b5094cde243748579dcd593ab7226531d54",
-   "boyut": 64363,
+   "ozet": "e35dddd4d36d0a01035d103660e71d744f499e0b089f60414492789d415b061c",
+   "boyut": 64320,
    "parcalar": [
-    "veri/salatmasasi-veri-kisi.66649ae69972.0.bin"
+    "veri/salatmasasi-veri-kisi.e35dddd4d36d.0.bin"
    ]
   },
   "salatmasasi-veri-odak": {
@@ -1285,10 +1565,10 @@
    ]
   },
   "salatmasasi-veri-p_004": {
-   "ozet": "79ab6378e775b7ae181e131dc8734892fa78ffa6a05930ebf740dc018fdae9ff",
-   "boyut": 308732,
+   "ozet": "d15ca5c568b049bf4dbbb25ec9cff779a4b3e2b14be1e2cf5ca6a1b36816680a",
+   "boyut": 308738,
    "parcalar": [
-    "veri/salatmasasi-veri-p_004.79ab6378e775.0.bin"
+    "veri/salatmasasi-veri-p_004.d15ca5c568b0.0.bin"
    ]
   },
   "salatmasasi-veri-p_005": {
@@ -1649,10 +1929,10 @@
    ]
   },
   "salatmasasi-veri-p_056": {
-   "ozet": "b5bcae0c94c8635ffde3006bcd20156ca43ee820e7c20bd674566f89871f7c31",
-   "boyut": 301084,
+   "ozet": "7532c42ca129398d6f0dd1cd0d5fd12b308584b1d3a308f915887dc458b4bfd8",
+   "boyut": 301109,
    "parcalar": [
-    "veri/salatmasasi-veri-p_056.b5bcae0c94c8.0.bin"
+    "veri/salatmasasi-veri-p_056.7532c42ca129.0.bin"
    ]
   },
   "salatmasasi-veri-p_057": {
@@ -1782,10 +2062,10 @@
    ]
   },
   "salatmasasi-veri-sarih": {
-   "ozet": "f0fb534577e3d43e953ccca5d16cb4c59df19790cb0e28e1f159bec7fb9a6f3a",
-   "boyut": 41765,
+   "ozet": "0da51dd00ec2ff6185868e5a1bb9593cf4c0ccf3ddaace8b6b0e384b5ff60da6",
+   "boyut": 41744,
    "parcalar": [
-    "veri/salatmasasi-veri-sarih.f0fb534577e3.0.bin"
+    "veri/salatmasasi-veri-sarih.0da51dd00ec2.0.bin"
    ]
   },
   "salatmasasi-veri-sdm": {
@@ -2559,24 +2839,24 @@
    ]
   },
   "salatmasasi-belge-TIK_RAPORU": {
-   "ozet": "c2d5f57ab28a68caeeae270c4ce3d33cc49236f19cdeaafcb84c9e359944a05e",
-   "boyut": 173324,
+   "ozet": "0d41b1bc5c2673c4b00d2853f06de52b72623725bfe4a6ca8c6b69a020b8db41",
+   "boyut": 180389,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU.c2d5f57ab28a.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU.0d41b1bc5c26.0.bin"
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_V2": {
-   "ozet": "043df08b4c2e5f35280f9e9d3661de043db34e44b2a443a22f60e426986c71ea",
-   "boyut": 44157,
+   "ozet": "34924c40398328ffbbfe79bdc63778617e676c0686d7bf45a48210cfb6814b47",
+   "boyut": 47516,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU_V2.043df08b4c2e.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU_V2.34924c403983.0.bin"
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_V3": {
-   "ozet": "b8980e97b64823512790887cf61269e32f456e5db774fbd5ef0080d542d1ac33",
-   "boyut": 41442,
+   "ozet": "570c19662f037adc1edc66f84d451fae13d166910d373d8a3f7f9e33c745897a",
+   "boyut": 46794,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU_V3.b8980e97b648.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU_V3.570c19662f03.0.bin"
    ]
   },
   "salatmasasi-belge-UST_MESELE_ONERILERI": {
@@ -2608,10 +2888,10 @@
    ]
   },
   "salatmasasi": {
-   "ozet": "69be277c8e4f275874a8f107cbf493061204ceaf61976bf35c9f22ea8ce63e45",
+   "ozet": "26ca92806b5b84f41bc486cc740e7d32d7a3ca3d49820e1aef866cce6a2ee464",
    "boyut": 46795,
    "parcalar": [
-    "veri/salatmasasi.69be277c8e4f.0.bin"
+    "veri/salatmasasi.26ca92806b5b.0.bin"
    ]
   },
   "aktarim-P_A": {
