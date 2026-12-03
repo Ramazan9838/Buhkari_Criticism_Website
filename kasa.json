@@ -1,6 +1,6 @@
 {
- "surum": "rahle-e18e355",
- "guncelleme": "2026-12-03T07:10:20+00:00",
+ "surum": "rahle-9e27356",
+ "guncelleme": "2026-12-03T08:05:52+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "e001890767f66ffc011a8d8555c886bac4690fea807c721cce9498e4dc74993c",
-   "boyut": 1861999,
+   "ozet": "b68e20114d9be3fe9c54bbd52180ea0249d481c01994b15160e600c078d200f8",
+   "boyut": 1890043,
    "parcalar": [
-    "veri/v3.e001890767f6.0.bin"
+    "veri/v3.b68e20114d9b.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -129,6 +129,69 @@
     "veri/v3-fis-taniklari.b263b7d218f8.0.bin"
    ]
   },
+  "v3-fis-yol-0": {
+   "ozet": "c9bad2464951d6f667a628ea8262f21e039f02d894e5eabdef2cde9f78b5335e",
+   "boyut": 142124,
+   "parcalar": [
+    "veri/v3-fis-yol-0.c9bad2464951.0.bin"
+   ]
+  },
+  "v3-fis-yol-1": {
+   "ozet": "f22d6d768c5e5aeaf072f930d8b85b4e33c67e68cf9bfeb8636dea27973620db",
+   "boyut": 127722,
+   "parcalar": [
+    "veri/v3-fis-yol-1.f22d6d768c5e.0.bin"
+   ]
+  },
+  "v3-fis-yol-2": {
+   "ozet": "3a24b284745f58e02e9f2a8488bc4d852c8dc6b3858da720e6b64c3cba2ed050",
+   "boyut": 131696,
+   "parcalar": [
+    "veri/v3-fis-yol-2.3a24b284745f.0.bin"
+   ]
+  },
+  "v3-fis-yol-3": {
+   "ozet": "85fe7bb700a9df509a15749ffb58a8e3dd948916b7e8294a6f8da649de1463c6",
+   "boyut": 129285,
+   "parcalar": [
+    "veri/v3-fis-yol-3.85fe7bb700a9.0.bin"
+   ]
+  },
+  "v3-fis-yol-4": {
+   "ozet": "af8abddc8d048d9f4aa3360b794ddcd2aebb695b5fe8be5de32775e45d3ab1c4",
+   "boyut": 143700,
+   "parcalar": [
+    "veri/v3-fis-yol-4.af8abddc8d04.0.bin"
+   ]
+  },
+  "v3-fis-yol-5": {
+   "ozet": "7a3f79717c7eb91f63b8c39f340bfc454dc477868607016aa4315618ca4e7b02",
+   "boyut": 143042,
+   "parcalar": [
+    "veri/v3-fis-yol-5.7a3f79717c7e.0.bin"
+   ]
+  },
+  "v3-fis-yol-6": {
+   "ozet": "e802541e337c62dfa1e2a594cef8cb19a4fa5f5b1c36017509a3b1541b114c44",
+   "boyut": 144381,
+   "parcalar": [
+    "veri/v3-fis-yol-6.e802541e337c.0.bin"
+   ]
+  },
+  "v3-fis-yol-7": {
+   "ozet": "bc7963227b13cdca6e6c4679aa62d1a07019f5b1ff199f6bfbc2bfdd904822da",
+   "boyut": 147918,
+   "parcalar": [
+    "veri/v3-fis-yol-7.bc7963227b13.0.bin"
+   ]
+  },
+  "v3-fis-yol-etiket": {
+   "ozet": "a31cf79582f5a301c2889bafdb39d28effe4220f4ca3f8e4aa31880049fe5117",
+   "boyut": 2226,
+   "parcalar": [
+    "veri/v3-fis-yol-etiket.a31cf79582f5.0.bin"
+   ]
+  },
   "v3-harita": {
    "ozet": "42eb9c78f639c2177a317b1d128a60f0f2ac7292f501ca05653da6f1bfd3dbf8",
    "boyut": 5090,
@@ -162,6 +225,27 @@
    "boyut": 326210,
    "parcalar": [
     "veri/v3-tablo16-lafizlar.6064665561dd.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-alukah-ayni": {
+   "ozet": "056b9dd9527904030040455b96eb8b6f1c3314e52a6ced37a164d0be71f6e464",
+   "boyut": 351510,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-alukah-ayni.056b9dd95279.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-alukah-birmavi": {
+   "ozet": "59b0a3559376d00d14b2fa65a9096e664194dac61df81dec14bfb3539cfbe089",
+   "boyut": 1352167,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-alukah-birmavi.59b0a3559376.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-alukah-fe393": {
+   "ozet": "6a175b54010418ed4cd2c9c1a2c9b04933e9007bf848b11765dbf562d8f565fa",
+   "boyut": 4972051,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-alukah-fe393.6a175b540104.0.bin"
    ]
   },
   "v3-tanik-sayfa-arsiv-irj-dahyan-kh401-p172-173": {
@@ -206,6 +290,13 @@
     "veri/v3-tanik-sayfa-gurani-tahkik.89f63cc40ffb.0.bin"
    ]
   },
+  "v3-tanik-sayfa-ibn-hacer-bakadir": {
+   "ozet": "54d967ec18463a9acdd77adf63ea2dd1898b5cd8997a39ac6df8a2ebe198b75c",
+   "boyut": 217890,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-ibn-hacer-bakadir.54d967ec1846.0.bin"
+   ]
+  },
   "v3-tanik-sayfa-islamweb-1476": {
    "ozet": "1931e69b1e8d535184e09bdc193713c4f9f995651ca1799d5b20c1b4b570fa09",
    "boyut": 2122652,
@@ -246,6 +337,69 @@
    "boyut": 1741630,
    "parcalar": [
     "veri/v3-tanik-sayfa-kesfus-setr.c37f7bfc5369.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-lisanul-mizan-cilt4": {
+   "ozet": "e2697c6ee1556c273b5ad9e68b2948fffc5724df2a9d9b0571131ddc5c571a6f",
+   "boyut": 240636,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-lisanul-mizan-cilt4.e2697c6ee155.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-nyu-ibn-kesir": {
+   "ozet": "558f3cafc88d394cd25fa87d1e2dafcb7623c6dd7d4a87a9b39f377be500de62",
+   "boyut": 373806,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-nyu-ibn-kesir.558f3cafc88d.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-nyu-kesmiri": {
+   "ozet": "d7fe309818e0161065df7db93d92beab4a36a7eb1843417e0856d8bbdd7bd95e",
+   "boyut": 3421630,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-nyu-kesmiri.d7fe309818e0.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-nyu-kirmani-hi": {
+   "ozet": "b2c7da75ab47f1c8a3aeacb507086485eb9d8fb6100150f2a08e4c4025fc4fb8",
+   "boyut": 1351834,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-nyu-kirmani-hi.b2c7da75ab47.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-nyu-kirmani-lo": {
+   "ozet": "8d7c113d77cc4fcc5498ce9b399a9ce5032b429bf3b4f8b19e8f01dea5295777",
+   "boyut": 3160837,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-nyu-kirmani-lo.8d7c113d77cc.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-samile-irsad-cilt3": {
+   "ozet": "4ce501e915e5c8a0d83d3709884e65e168541036da7f30e15271d252d4aa4e3d",
+   "boyut": 1180973,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-samile-irsad-cilt3.4ce501e915e5.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-sultaniyye-cilt1": {
+   "ozet": "ad3c75a47df51abe2321a6e62fcbf16d929c87096579a3ac86e67e8f120d406d",
+   "boyut": 2754182,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-sultaniyye-cilt1.ad3c75a47df5.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-tarih-kebir-cilt7": {
+   "ozet": "8aae8f9c6374eac6f458255257c10a2a04e78fc6e83e5ce0c9c3f26ff485d368",
+   "boyut": 166196,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-tarih-kebir-cilt7.8aae8f9c6374.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-zerur-tezi": {
+   "ozet": "868787d409a14ade62ad389c0cb370203378b04eb7c5d4076e64cf4a744e9c1f",
+   "boyut": 648005,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-zerur-tezi.868787d409a1.0.bin"
    ]
   },
   "v3-yontem": {
