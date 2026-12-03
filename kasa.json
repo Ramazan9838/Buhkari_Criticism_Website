@@ -1,6 +1,6 @@
 {
- "surum": "rahle-f581d3f",
- "guncelleme": "2026-12-02T12:15:08+00:00",
+ "surum": "rahle-24ef50a",
+ "guncelleme": "2026-12-03T06:21:34+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "692395bf6eb1f678eee3b36136646a7f17c31ef4b9803aa9f00b4277ccf265bb",
-   "boyut": 1843077,
+   "ozet": "9e5d9d6f456e329a8ba0aa9f568a7dbdf96627bf38bbcd374406b19d2f0946a9",
+   "boyut": 1847435,
    "parcalar": [
-    "veri/v3.692395bf6eb1.0.bin"
+    "veri/v3.9e5d9d6f456e.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -137,10 +137,10 @@
    ]
   },
   "v3-istat-ayrinti": {
-   "ozet": "7cd7cd93ced5dbbcc84370ebc9f3cea6e5282664a2532337b613e12cbdaa920c",
-   "boyut": 87846,
+   "ozet": "24cde1e5784af01d921b8522e874caca41c2965335b77c1a6397fe6a53802b08",
+   "boyut": 88867,
    "parcalar": [
-    "veri/v3-istat-ayrinti.7cd7cd93ced5.0.bin"
+    "veri/v3-istat-ayrinti.24cde1e5784a.0.bin"
    ]
   },
   "v3-kayit": {
@@ -155,6 +155,90 @@
    "boyut": 326205,
    "parcalar": [
     "veri/v3-tablo16-lafizlar.9a1d59641799.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-arsiv-irj-dahyan-kh401-p172-173": {
+   "ozet": "cbc62511d241a6cc9d78c61338d6c7076cab4f6496aeec110571376113f93f57",
+   "boyut": 318398,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-arsiv-irj-dahyan-kh401-p172-173.cbc62511d241.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-arsiv-krm-fp2482-c04-1401": {
+   "ozet": "01439ff95063d0fb66f24dd25717fd68f12e5e6f2639428f8afff9febfc8cfd0",
+   "boyut": 2599072,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-arsiv-krm-fp2482-c04-1401.01439ff95063.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-arsiv-krm-harem-1181-p109-110": {
+   "ozet": "b56ae251cb8331ddb257a6d05ad21059e236cb36504b0fce7cbfdfb0eb379947",
+   "boyut": 256393,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-arsiv-krm-harem-1181-p109-110.b56ae251cb83.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-arsiv-mgr-hamidiye300-p094": {
+   "ozet": "4015f0541dc9c3b0f775e774c7a30f4343bf52c603245955fabad333f94bcf42",
+   "boyut": 339472,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-arsiv-mgr-hamidiye300-p094.4015f0541dc9.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-arsiv-mgr-koprulu328-p089": {
+   "ozet": "722db2df1b72adbd732e11a0972792be786fe24ed11114202edfedfba5cc0e7f",
+   "boyut": 336625,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-arsiv-mgr-koprulu328-p089.722db2df1b72.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-gurani-tahkik": {
+   "ozet": "89f63cc40ffb93041ff2bb57b79244ffffcef986fec7d63c4e68904a0da1eea5",
+   "boyut": 123471,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-gurani-tahkik.89f63cc40ffb.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-islamweb-1476": {
+   "ozet": "1931e69b1e8d535184e09bdc193713c4f9f995651ca1799d5b20c1b4b570fa09",
+   "boyut": 2122652,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-islamweb-1476.1931e69b1e8d.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-islamweb-2315": {
+   "ozet": "6329730c777a9dae620b20f2933ba2e34d58635e66459f956b429c41885f6e2c",
+   "boyut": 231101,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-islamweb-2315.6329730c777a.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-islamweb-339": {
+   "ozet": "ba17ca92a13e7e40f13e3de2e35af0a7355526eb9c0835a32ce0ab779cb5d554",
+   "boyut": 5008806,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-islamweb-339.ba17ca92a13e.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-islamweb-3419": {
+   "ozet": "44d379fa9cb35ae80ccaf73f70bf67aee64af255f9f9be5fd8310d353be3d0b5",
+   "boyut": 2209108,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-islamweb-3419.44d379fa9cb3.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-islamweb-941": {
+   "ozet": "b2874e2bea246be026318abc6ecb7d694516616467f97ab470c2f6b9a8680a98",
+   "boyut": 2116787,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-islamweb-941.b2874e2bea24.0.bin"
+   ]
+  },
+  "v3-tanik-sayfa-kesfus-setr": {
+   "ozet": "c37f7bfc536928eb39dce4447bd6741c04d61556a60a7f5600c3e5ee6f576907",
+   "boyut": 1741630,
+   "parcalar": [
+    "veri/v3-tanik-sayfa-kesfus-setr.c37f7bfc5369.0.bin"
    ]
   },
   "v3-yontem": {
@@ -2279,10 +2363,10 @@
    ]
   },
   "salatmasasi-belge-TENKIT_LAFIZ_DOKUMU": {
-   "ozet": "fdf7bd475285634c561f2819c61218a07bb21f04ce979355ce528504c79adf30",
-   "boyut": 49986,
+   "ozet": "f2e4bba05c9386d44925351891354d2a3f598cf8892613e48a612f8a0892a70b",
+   "boyut": 60484,
    "parcalar": [
-    "veri/salatmasasi-belge-TENKIT_LAFIZ_DOKUMU.fdf7bd475285.0.bin"
+    "veri/salatmasasi-belge-TENKIT_LAFIZ_DOKUMU.f2e4bba05c93.0.bin"
    ]
   },
   "salatmasasi-belge-TEZ_MADDESI_ADAYLARI": {
@@ -2300,10 +2384,24 @@
    ]
   },
   "salatmasasi-belge-TIK_RAPORU": {
-   "ozet": "d320af675452f6aaf8ae681d5890eebb8cea5b7cb17cbbfa494bd7ab6fa163cf",
-   "boyut": 173119,
+   "ozet": "c5337f53e550bee4efe7d1ad644acb6f39d4192191643cb03289f5516ffe606f",
+   "boyut": 172795,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU.d320af675452.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU.c5337f53e550.0.bin"
+   ]
+  },
+  "salatmasasi-belge-TIK_RAPORU_V2": {
+   "ozet": "0faeed9c82f181956a6b5394031e8b1dae9c31862b48cf8c00320974c141021c",
+   "boyut": 41914,
+   "parcalar": [
+    "veri/salatmasasi-belge-TIK_RAPORU_V2.0faeed9c82f1.0.bin"
+   ]
+  },
+  "salatmasasi-belge-TIK_RAPORU_V3": {
+   "ozet": "301b60e5210d599b75b700be283362db744fc308670f060a1edcceed5f330b71",
+   "boyut": 39102,
+   "parcalar": [
+    "veri/salatmasasi-belge-TIK_RAPORU_V3.301b60e5210d.0.bin"
    ]
   },
   "salatmasasi-belge-UST_MESELE_ONERILERI": {
@@ -2335,10 +2433,10 @@
    ]
   },
   "salatmasasi": {
-   "ozet": "fb32878911de8acc755b19e28dc0136b2696454997042905c9f4988c73e5da84",
-   "boyut": 46303,
+   "ozet": "5754f9089a26171c7c9896aee49145f1b88003355ddcbc76da5a4869f6e5860d",
+   "boyut": 46795,
    "parcalar": [
-    "veri/salatmasasi.fb32878911de.0.bin"
+    "veri/salatmasasi.5754f9089a26.0.bin"
    ]
   },
   "aktarim-P_A": {
