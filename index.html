@@ -507,6 +507,13 @@ button:disabled { opacity: .6; cursor: progress; }
 
   // Bu sayfa yalnız şifre çözer ve siteyi açar; uygulama kodunun tamamı şifreli sitenin içindedir.
 
+  // Adresteki ?surum=v3 (ya da v2, v1) bu sekmede o sürümü açar (Word şerh dosyalarındaki fiş bağlantıları; 5 Aralık 2026).
+  // Parametre okununca adresten silinir; hash (açılacak rota) korunur.
+  (function () {
+    try { var q = new URLSearchParams(location.search).get('surum');
+      if (q === 'v1' || q === 'v2' || q === 'v3') { surumYaz(q); history.replaceState(null, '', location.pathname + location.hash); } } catch (e) {}
+  })();
+
   function siteAc() {
     // Sürüm: bu sekmede açık olan; yoksa açılış sürümü (ortak kayıt). v2 ve v3 yalnız kasada kendi dosyaları varsa açılır.
     durum('Site açılıyor…');
