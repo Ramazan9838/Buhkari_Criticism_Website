@@ -1,6 +1,6 @@
 {
- "surum": "rahle-cad363d",
- "guncelleme": "2026-12-09T04:53:50+00:00",
+ "surum": "rahle-b60e950",
+ "guncelleme": "2026-12-09T05:15:08+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -214,10 +214,10 @@
    ]
   },
   "v3-istat-ayrinti": {
-   "ozet": "0be0d4142021373e09b0cf312e514c4f5df6cd9da443967eada5922891ff1f77",
-   "boyut": 122190,
+   "ozet": "a3367a6563271e0fa1b44c750235995879cc865285c7e808f8cdd95656c9c476",
+   "boyut": 122292,
    "parcalar": [
-    "veri/v3-istat-ayrinti.0be0d4142021.0.bin"
+    "veri/v3-istat-ayrinti.a3367a656327.0.bin"
    ]
   },
   "v3-kayit": {
