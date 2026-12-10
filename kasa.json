@@ -1,6 +1,6 @@
 {
- "surum": "rahle-a563790",
- "guncelleme": "2026-12-10T09:28:00+00:00",
+ "surum": "rahle-90d0fc7",
+ "guncelleme": "2026-12-10T10:02:44+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "899d990edb872c3ed23530c9e1e466c2502e3d99fe1e2f3c8f1f182ce3668935",
-   "boyut": 2262844,
+   "ozet": "55de2a733303f8669deb267c4fae9c43c1e4378cbca4f52dc2a358c1e0574fba",
+   "boyut": 2265593,
    "parcalar": [
-    "veri/v3.899d990edb87.0.bin"
+    "veri/v3.55de2a733303.0.bin"
    ]
   },
   "v3-alan-dokum": {
@@ -340,10 +340,10 @@
    ]
   },
   "v3-tablo16-lafizlar": {
-   "ozet": "e84793ff42b973be236233db69cb6b41151aa0589c06803e959612aad39b4ce7",
-   "boyut": 344576,
+   "ozet": "aa8ab4a037428ffa2cb71d02cfaf33ca8ffffc3d13ba4d1a0f0b5de1b38a621b",
+   "boyut": 344754,
    "parcalar": [
-    "veri/v3-tablo16-lafizlar.e84793ff42b9.0.bin"
+    "veri/v3-tablo16-lafizlar.aa8ab4a03742.0.bin"
    ]
   },
   "v3-tanik-sayfa-alukah-ayni": {
