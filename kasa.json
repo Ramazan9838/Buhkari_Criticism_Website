@@ -1,6 +1,6 @@
 {
- "surum": "rahle-924a9db",
- "guncelleme": "2026-12-11T15:43:36+00:00",
+ "surum": "rahle-4cd00a7",
+ "guncelleme": "2026-12-11T16:32:07+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -319,10 +319,10 @@
    ]
   },
   "v3-kayit": {
-   "ozet": "100e76472ccdb87d88197ba169d36b77b13e764a69069c6e3325d2a339caf89d",
-   "boyut": 3774708,
+   "ozet": "19073084d809aa9d245d8d0db340b12e9f3401a6cf4e8b3b7cc573b4f0f83450",
+   "boyut": 3778768,
    "parcalar": [
-    "veri/v3-kayit.100e76472ccd.0.bin"
+    "veri/v3-kayit.19073084d809.0.bin"
    ]
   },
   "v3-kulliyat": {
@@ -543,10 +543,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "548a63fbe87d08c7d571cb495423a735979090bd5fe70272855013577bcb51ca",
+   "ozet": "25deb5a9b56a605b22aa9641a37e25f3beda2b94de2fa828d5724cc01439136c",
    "boyut": 34725,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.548a63fbe87d.0.bin"
+    "veri/v3-salat-inceleme-dizin.25deb5a9b56a.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -578,10 +578,10 @@
    ]
   },
   "v3-salat-inceleme-karar-sicili-md": {
-   "ozet": "f9b1f4b91869fd5a463a56c9d696c5cc5486964fc56eea915f3f34dd1955faf7",
-   "boyut": 152246,
+   "ozet": "fbd8ca82662e6656664ab2bb9e0f8f646f55c5ea87e34e70c43e9ad98ded0e8b",
+   "boyut": 154126,
    "parcalar": [
-    "veri/v3-salat-inceleme-karar-sicili-md.f9b1f4b91869.0.bin"
+    "veri/v3-salat-inceleme-karar-sicili-md.fbd8ca82662e.0.bin"
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
@@ -1775,10 +1775,10 @@
    ]
   },
   "salatmasasi-veri-kavram": {
-   "ozet": "248ba04b201b3eab5d8a64800f2b26cca762beb0b4430f1242a486c08e2e5396",
-   "boyut": 419219,
+   "ozet": "41a8fe5b04b92664ea1fe0c7569a7356983e8a08905ff25b517d2aada4a2913e",
+   "boyut": 419841,
    "parcalar": [
-    "veri/salatmasasi-veri-kavram.248ba04b201b.0.bin"
+    "veri/salatmasasi-veri-kavram.41a8fe5b04b9.0.bin"
    ]
   },
   "salatmasasi-veri-kisi": {
@@ -3161,10 +3161,10 @@
    ]
   },
   "salatmasasi": {
-   "ozet": "3f4735f59b1236a8718aabb43911d97b712f5cf25c95cdacd94b48e84302a39c",
+   "ozet": "b5f8512bf3dfa5d64e0b6c7aeaf6c25a8f8bc9d5284e5e4bcef45c9787eac185",
    "boyut": 47244,
    "parcalar": [
-    "veri/salatmasasi.3f4735f59b12.0.bin"
+    "veri/salatmasasi.b5f8512bf3df.0.bin"
    ]
   },
   "aktarim-P_A": {
