@@ -1,6 +1,6 @@
 {
- "surum": "rahle-57b11015",
- "guncelleme": "2026-12-16T22:08:40+00:00",
+ "surum": "rahle-a0d7e988",
+ "guncelleme": "2026-12-19T11:30:25+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,101 +25,101 @@
    ]
   },
   "v3": {
-   "ozet": "692d575b841d2ff479b8ce512d47e79114b885290ef0d98538a4c1c9ca4a635b",
-   "boyut": 2299614,
+   "ozet": "e66ec4e509273f7ed567963a5ec7c5313a3c2242373d90fe4ebc70e18c5e63cd",
+   "boyut": 2325007,
    "parcalar": [
-    "veri/v3.692d575b841d.0.bin"
+    "veri/v3.e66ec4e50927.0.bin"
    ]
   },
   "v3-alan-dokum": {
-   "ozet": "57693a002f9a5b73a83483de8170db8f8f56de2b8fc49fbb8ebd429ce0d3f8ad",
-   "boyut": 484710,
+   "ozet": "10c90da44a95c83fb0608f23bc08c41c1903a0d973bad360e9f4280feec5a0d0",
+   "boyut": 506005,
    "parcalar": [
-    "veri/v3-alan-dokum.57693a002f9a.0.bin"
+    "veri/v3-alan-dokum.10c90da44a95.0.bin"
    ]
   },
   "v3-arama-baslik": {
-   "ozet": "1c14a65c116df7e5723ddac5492a5bac061513642457a0b75609d3a67a045267",
-   "boyut": 467516,
+   "ozet": "8db932dac96b019123239c07c680953f9e1feb27a0521cb2b717eb60b9f9bf81",
+   "boyut": 468534,
    "parcalar": [
-    "veri/v3-arama-baslik.1c14a65c116d.0.bin"
+    "veri/v3-arama-baslik.8db932dac96b.0.bin"
    ]
   },
   "v3-arama-icerik-0": {
-   "ozet": "f778675741e09a3ed7f85489bd77cb97626b19c2d1c329a7792e848133d4c406",
+   "ozet": "b1516592df8466b9a45be9b48aa36eaa9bd42f581d408d3d4e6d7591e0bf144b",
    "boyut": 1163360,
    "parcalar": [
-    "veri/v3-arama-icerik-0.f778675741e0.0.bin"
+    "veri/v3-arama-icerik-0.b1516592df84.0.bin"
    ]
   },
   "v3-arama-icerik-1": {
-   "ozet": "2ab4a8cf8c490b2ac7e69158191efb71167e4206107d0a2a55f9e4aa7cc92a09",
-   "boyut": 1097512,
+   "ozet": "a96138fa963d635c1330a2f06d7f89b0b3d9bdcd832604ea181c2afe38312410",
+   "boyut": 1097477,
    "parcalar": [
-    "veri/v3-arama-icerik-1.2ab4a8cf8c49.0.bin"
+    "veri/v3-arama-icerik-1.a96138fa963d.0.bin"
    ]
   },
   "v3-arama-icerik-2": {
-   "ozet": "69e4b8157b549ba8c20efd597961927d196840a3519dfc87ce5a64c5f723932c",
-   "boyut": 1142405,
+   "ozet": "f22068f2405ee3b7cc4d1d7f8042b43f17a6f6d2a6972b6895b67204ac36c5b9",
+   "boyut": 1151553,
    "parcalar": [
-    "veri/v3-arama-icerik-2.69e4b8157b54.0.bin"
+    "veri/v3-arama-icerik-2.f22068f2405e.0.bin"
    ]
   },
   "v3-arama-icerik-3": {
-   "ozet": "ed184a5792119a22c8c76d987da52c2d618ae62dfa83f316296cc7555728251b",
-   "boyut": 1069081,
+   "ozet": "723ca90c0914adb71738b5aaa1eecefe6adc7807e191ba123d36a2fe4249d314",
+   "boyut": 1062908,
    "parcalar": [
-    "veri/v3-arama-icerik-3.ed184a579211.0.bin"
+    "veri/v3-arama-icerik-3.723ca90c0914.0.bin"
    ]
   },
   "v3-arama-icerik-4": {
-   "ozet": "ec137ffda790f41d26b310c8b42bd593c5a9241c99bdbd5c3f0c17ce4aac266e",
-   "boyut": 1162359,
+   "ozet": "af7c8b26d7eccb5b7a394ef2997c655e3449c6e7691e49fcd7212b8c130ed243",
+   "boyut": 1163743,
    "parcalar": [
-    "veri/v3-arama-icerik-4.ec137ffda790.0.bin"
+    "veri/v3-arama-icerik-4.af7c8b26d7ec.0.bin"
    ]
   },
   "v3-arama-icerik-5": {
-   "ozet": "2ada4713f719287c00c8081f1e580dc0e892407f22de12a68428addb78576d94",
-   "boyut": 1069853,
+   "ozet": "cc347ea7d8679431f3c60b5e365bcbb7466d9911c6306fb97a2c6efd84b6c4ae",
+   "boyut": 1068966,
    "parcalar": [
-    "veri/v3-arama-icerik-5.2ada4713f719.0.bin"
+    "veri/v3-arama-icerik-5.cc347ea7d867.0.bin"
    ]
   },
   "v3-arama-icerik-6": {
-   "ozet": "d1caa8ba2c2c54742fbc4a5e0704730a95195144f9c3d04c49a75bc252b532d7",
-   "boyut": 1010482,
+   "ozet": "fa7e03970d2d84d93cf764c6978a93a2918393e50438318b6da1624bb701de57",
+   "boyut": 1012931,
    "parcalar": [
-    "veri/v3-arama-icerik-6.d1caa8ba2c2c.0.bin"
+    "veri/v3-arama-icerik-6.fa7e03970d2d.0.bin"
    ]
   },
   "v3-arama-icerik-7": {
-   "ozet": "ae285224de57ac54c913c4505bd94aee230a5b2b1bc7c388470e5a6a8b1dd884",
-   "boyut": 1051119,
+   "ozet": "862a302e8b964cfd284f13513dedc8057a3ac37344f55a8c67057bdfac642c0d",
+   "boyut": 1043501,
    "parcalar": [
-    "veri/v3-arama-icerik-7.ae285224de57.0.bin"
+    "veri/v3-arama-icerik-7.862a302e8b96.0.bin"
    ]
   },
   "v3-arama-icerik-8": {
-   "ozet": "43180f91295f69164ce1c7d16db668c03244e3fb79cc763c144ba56a5c1f816d",
-   "boyut": 1297572,
+   "ozet": "e2bb5cbd140801f2cd345a0b78ffe41112330c8c4c40f3575027c40e906cd087",
+   "boyut": 1294341,
    "parcalar": [
-    "veri/v3-arama-icerik-8.43180f91295f.0.bin"
+    "veri/v3-arama-icerik-8.e2bb5cbd1408.0.bin"
    ]
   },
   "v3-arama-icerik-9": {
-   "ozet": "b9a64c12a4cd58ff2d6b3e5de113d3453e367ad7603540708b79d87ff504159f",
-   "boyut": 914778,
+   "ozet": "edc20acdc593e4fdf715925d8ba2698f8606dc9d3914e88b2564c3b66cd65335",
+   "boyut": 946798,
    "parcalar": [
-    "veri/v3-arama-icerik-9.b9a64c12a4cd.0.bin"
+    "veri/v3-arama-icerik-9.edc20acdc593.0.bin"
    ]
   },
   "v3-arastirma": {
-   "ozet": "db138a03bdeb4f03af702f8449d560d9f3c1b0d788da3d499761b3aa4d14782c",
-   "boyut": 20611,
+   "ozet": "892e457a87f935f9e60da001298db7f2ecf14b419eebb818cc8e0404194810cd",
+   "boyut": 20610,
    "parcalar": [
-    "veri/v3-arastirma.db138a03bdeb.0.bin"
+    "veri/v3-arastirma.892e457a87f9.0.bin"
    ]
   },
   "v3-dizin": {
@@ -221,59 +221,59 @@
    ]
   },
   "v3-fis-yol-0": {
-   "ozet": "9c2f8583c1081d08478297952fff855d81bdb6ea0f97bf987a1355695a229008",
-   "boyut": 156517,
+   "ozet": "67fd44971405a4e354a78c17ce65fd4a41beafbc778eb2c560c1c5c0efb1f2ab",
+   "boyut": 157556,
    "parcalar": [
-    "veri/v3-fis-yol-0.9c2f8583c108.0.bin"
+    "veri/v3-fis-yol-0.67fd44971405.0.bin"
    ]
   },
   "v3-fis-yol-1": {
-   "ozet": "fb1c1943e76ae06ca689863e771b789b350e12ede618cb740d5c24deba159541",
-   "boyut": 138700,
+   "ozet": "81925dfcd6cf8fce65e77f06ac429fbbfeaf7a47ec49f66e9f4a60da7d3009d1",
+   "boyut": 139001,
    "parcalar": [
-    "veri/v3-fis-yol-1.fb1c1943e76a.0.bin"
+    "veri/v3-fis-yol-1.81925dfcd6cf.0.bin"
    ]
   },
   "v3-fis-yol-2": {
-   "ozet": "d5757ba2cde191e17a8d8552898b7f24ee8a4c758553d531c2ef558a928abf36",
-   "boyut": 149441,
+   "ozet": "c29908d2b1550edf81a63a486d0de7c4731a416024aa2e2e3be7b054287d9321",
+   "boyut": 150209,
    "parcalar": [
-    "veri/v3-fis-yol-2.d5757ba2cde1.0.bin"
+    "veri/v3-fis-yol-2.c29908d2b155.0.bin"
    ]
   },
   "v3-fis-yol-3": {
-   "ozet": "99df2a5b497161a144d96950179ae6cd5584658b83331726a9e698fbee1d6e6f",
-   "boyut": 142707,
+   "ozet": "d6eb4fc3460a642e9556fac5e6ab0ad0f036945a585b4b68e27bcae8d90ac4c1",
+   "boyut": 143181,
    "parcalar": [
-    "veri/v3-fis-yol-3.99df2a5b4971.0.bin"
+    "veri/v3-fis-yol-3.d6eb4fc3460a.0.bin"
    ]
   },
   "v3-fis-yol-4": {
-   "ozet": "a7da5ca5cb04f02976441aaf69e54e3053c9ee2088ac70783310f4eb1615e2b8",
-   "boyut": 160722,
+   "ozet": "9ba72c5641aead7abe8e059357ea58e2743e8c3657effef0443a11649ae834fd",
+   "boyut": 161389,
    "parcalar": [
-    "veri/v3-fis-yol-4.a7da5ca5cb04.0.bin"
+    "veri/v3-fis-yol-4.9ba72c5641ae.0.bin"
    ]
   },
   "v3-fis-yol-5": {
-   "ozet": "34cde2c6bb57ae4361067dd18b24596c31c682cebde16751895734a043d522c7",
-   "boyut": 155373,
+   "ozet": "512ce88cba6ceb163018de2ffe07f8e34eb2dd64b19a84d5e006b027e72c9bbf",
+   "boyut": 156497,
    "parcalar": [
-    "veri/v3-fis-yol-5.34cde2c6bb57.0.bin"
+    "veri/v3-fis-yol-5.512ce88cba6c.0.bin"
    ]
   },
   "v3-fis-yol-6": {
-   "ozet": "65b95a6a5557e30d5132218667fe4f2ab752ed898006c0ae41c5d118dde4c757",
-   "boyut": 161469,
+   "ozet": "745fef5d7cd46c43443273987e415aaff041115187065f97f99e1ebeb63d064d",
+   "boyut": 162298,
    "parcalar": [
-    "veri/v3-fis-yol-6.65b95a6a5557.0.bin"
+    "veri/v3-fis-yol-6.745fef5d7cd4.0.bin"
    ]
   },
   "v3-fis-yol-7": {
-   "ozet": "1377c16f27a18ceecacfba609538e11417b8a53d047375750f58210049edafa5",
-   "boyut": 162324,
+   "ozet": "5bba1181a5004986198be130334aa2bed3d87e3efdea29d42a5846ab61ce1451",
+   "boyut": 163385,
    "parcalar": [
-    "veri/v3-fis-yol-7.1377c16f27a1.0.bin"
+    "veri/v3-fis-yol-7.5bba1181a500.0.bin"
    ]
   },
   "v3-fis-yol-etiket": {
@@ -284,10 +284,10 @@
    ]
   },
   "v3-harita": {
-   "ozet": "df57d76b78f6747486d6b54d1bdeaa612463a69106a69fef7f52c26d17b724d9",
-   "boyut": 9225,
+   "ozet": "00d0251ff7b14a24cb8fc95638d5c59e6c79e00fe4d93aac207f80b07bbcf155",
+   "boyut": 9222,
    "parcalar": [
-    "veri/v3-harita.df57d76b78f6.0.bin"
+    "veri/v3-harita.00d0251ff7b1.0.bin"
    ]
   },
   "v3-inceleme-taniklari": {
@@ -298,17 +298,17 @@
    ]
   },
   "v3-istat-ayrinti": {
-   "ozet": "e85e12db00f19369f47286b922ffa139fba71eea59dd75e783ab01e45c707f5e",
-   "boyut": 149287,
+   "ozet": "bff2a12b8be02f1df51a8c13adb8872e97cfcb4b6036255ab821f9412b935bb9",
+   "boyut": 151091,
    "parcalar": [
-    "veri/v3-istat-ayrinti.e85e12db00f1.0.bin"
+    "veri/v3-istat-ayrinti.bff2a12b8be0.0.bin"
    ]
   },
   "v3-karar-zinciri": {
-   "ozet": "2ea0f8fd792b51259696a398876c6851c1c8de4920af7d4739c33a20b42e81a8",
-   "boyut": 664186,
+   "ozet": "21c45d564b26f2f80ad4183c97ec04b78f0b75bd59f92f9bc7759421cb588774",
+   "boyut": 664939,
    "parcalar": [
-    "veri/v3-karar-zinciri.2ea0f8fd792b.0.bin"
+    "veri/v3-karar-zinciri.21c45d564b26.0.bin"
    ]
   },
   "v3-kartlar": {
@@ -319,10 +319,10 @@
    ]
   },
   "v3-kayit": {
-   "ozet": "d5b53b09af16b66ed4c5b16041d7bfc540b349644ba0eea4232abae445d7f061",
-   "boyut": 3835534,
+   "ozet": "7ea54e8c89ffacbb5b4787591654cbca86028386dab2757f9ae6f432b741f8df",
+   "boyut": 3835715,
    "parcalar": [
-    "veri/v3-kayit.d5b53b09af16.0.bin"
+    "veri/v3-kayit.7ea54e8c89ff.0.bin"
    ]
   },
   "v3-kulliyat": {
@@ -340,17 +340,17 @@
    ]
   },
   "v3-on-tespit": {
-   "ozet": "4a6f4081975e66d0c799e7837fe095e228b3a25200cb04a25399d2cfd3d64a5d",
-   "boyut": 8567,
+   "ozet": "52418fdb37ebde1b4e3927284e362b4b71635085ffed75fe73621f232ff940dd",
+   "boyut": 8584,
    "parcalar": [
-    "veri/v3-on-tespit.4a6f4081975e.0.bin"
+    "veri/v3-on-tespit.52418fdb37eb.0.bin"
    ]
   },
   "v3-tablo16-lafizlar": {
-   "ozet": "517d9c545109176b42bf97ab326c4d9b7afa90529acc926b2a5f1d2b62fb6968",
-   "boyut": 350447,
+   "ozet": "54796f77f1a9eea3882a43c57bf41adeca32ac3500366777ba225671bb344a83",
+   "boyut": 361945,
    "parcalar": [
-    "veri/v3-tablo16-lafizlar.517d9c545109.0.bin"
+    "veri/v3-tablo16-lafizlar.54796f77f1a9.0.bin"
    ]
   },
   "v3-tanik-sayfa-alukah-ayni": {
@@ -529,31 +529,31 @@
    ]
   },
   "v3-tenkit-agaci": {
-   "ozet": "809a8b795661943323eee58e0440ead0cf31504028bc17f566c41e44fb91f4c3",
-   "boyut": 72129,
+   "ozet": "93ddef0889809c9331dea5cb521b4f0bc831e4d477e8c4d95cb15c072cfba371",
+   "boyut": 80986,
    "parcalar": [
-    "veri/v3-tenkit-agaci.809a8b795661.0.bin"
+    "veri/v3-tenkit-agaci.93ddef088980.0.bin"
    ]
   },
   "v3-tenkit-yok": {
-   "ozet": "24684c6fb353e330ef515581fc4837901d7026120efcc9ce9aa66e7420d62f9b",
-   "boyut": 399846,
+   "ozet": "d70d4b18ac19595b768622abddec02000b35c0ba4133425d3a5508fd6e031b27",
+   "boyut": 392788,
    "parcalar": [
-    "veri/v3-tenkit-yok.24684c6fb353.0.bin"
+    "veri/v3-tenkit-yok.d70d4b18ac19.0.bin"
    ]
   },
   "v3-yontem": {
-   "ozet": "55b6af096a0f93a896929258f288ba0f8fd3747c11d68346d9eec5e7759c2fad",
+   "ozet": "72d196372a009a8432639e85bb1853859546bc75072da77c9f9f649e786375f8",
    "boyut": 164276,
    "parcalar": [
-    "veri/v3-yontem.55b6af096a0f.0.bin"
+    "veri/v3-yontem.72d196372a00.0.bin"
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "73e96690152c5ec2b0573452c6ec0245918881b338436c5542ee06bb8e7ea719",
-   "boyut": 35063,
+   "ozet": "0e9f47e7344ff898f816618622cfbecf015e428b3d26af491d0374f3657beca2",
+   "boyut": 35265,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.73e96690152c.0.bin"
+    "veri/v3-salat-inceleme-dizin.0e9f47e7344f.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -585,10 +585,10 @@
    ]
   },
   "v3-salat-inceleme-karar-sicili-md": {
-   "ozet": "c8ff68a3716afd8d04a857280f521af12ef624c563b2611d8ddf32ef5cb483b0",
-   "boyut": 228378,
+   "ozet": "0f78ee3380c63d605d42e94e0d9ea58ced0a2e5f95a570edde16dcda2847d006",
+   "boyut": 403902,
    "parcalar": [
-    "veri/v3-salat-inceleme-karar-sicili-md.c8ff68a3716a.0.bin"
+    "veri/v3-salat-inceleme-karar-sicili-md.0f78ee3380c6.0.bin"
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
@@ -1319,6 +1319,13 @@
     "veri/v3-salat-inceleme-salat-denetim-masasi-ek-kararlar-tsv.ebe6afd90264.0.bin"
    ]
   },
+  "v3-salat-inceleme-salat-denetim-masasi-kararlari-2026-12-16-tsv": {
+   "ozet": "c97014926eb0afdf5fb207fded7ec81e6fa8438a198b16740a267e8fc4df0897",
+   "boyut": 41954,
+   "parcalar": [
+    "veri/v3-salat-inceleme-salat-denetim-masasi-kararlari-2026-12-16-tsv.c97014926eb0.0.bin"
+   ]
+  },
   "v3-salat-inceleme-salat-denetim-masasi-kararlari-tsv": {
    "ozet": "9776b58412e36c2df4cc1ace5feb3a0be9599ed74d0689068773f16d973f267a",
    "boyut": 2853338,
@@ -1768,80 +1775,80 @@
    ]
   },
   "salatmasasi-veri-dizin": {
-   "ozet": "bd5efa0797a966721da5cc7e79f70fc6f7b20ea133e440e99e648aea928545d9",
-   "boyut": 447916,
+   "ozet": "0ee7de0e546023ea81f1237c647b3f29a0060159e1b040f464ee347cc0ac6c7f",
+   "boyut": 447301,
    "parcalar": [
-    "veri/salatmasasi-veri-dizin.bd5efa0797a9.0.bin"
+    "veri/salatmasasi-veri-dizin.0ee7de0e5460.0.bin"
    ]
   },
   "salatmasasi-veri-hadis": {
-   "ozet": "fd1c41990c037325b0b0ed165fff30b0f1849a9f584ceec2efa5837a8e3a26fb",
-   "boyut": 76184,
+   "ozet": "ca5b9d971287a221c2db74680fba75a1aba4d4f6059744cff834e642d781ab18",
+   "boyut": 76199,
    "parcalar": [
-    "veri/salatmasasi-veri-hadis.fd1c41990c03.0.bin"
+    "veri/salatmasasi-veri-hadis.ca5b9d971287.0.bin"
    ]
   },
   "salatmasasi-veri-istat": {
-   "ozet": "dfa5ba679d033c876180ca20e6e69f40f8a6c2e66321a4a810e74b72d8fd9d93",
-   "boyut": 729227,
+   "ozet": "9add61b9f2002702989ca7c4a33d9eb855f81f6c718ad0f2d6888c11f337699c",
+   "boyut": 736622,
    "parcalar": [
-    "veri/salatmasasi-veri-istat.dfa5ba679d03.0.bin"
+    "veri/salatmasasi-veri-istat.9add61b9f200.0.bin"
    ]
   },
   "salatmasasi-veri-istat_aday": {
-   "ozet": "f789006c7cd381c17cc76b8ee1fc855bbbacf954402b9145985fd8e161dcb835",
-   "boyut": 740819,
+   "ozet": "1d5c0efd4059536c2f05aab19887390822c17ca42193f866c0a23fcf1760958a",
+   "boyut": 749276,
    "parcalar": [
-    "veri/salatmasasi-veri-istat_aday.f789006c7cd3.0.bin"
+    "veri/salatmasasi-veri-istat_aday.1d5c0efd4059.0.bin"
    ]
   },
   "salatmasasi-veri-kavram": {
-   "ozet": "56efbd01f7ed941f695890aac888d0cb6c8e020ecf9afdcfcc4a519f7466179c",
-   "boyut": 449200,
+   "ozet": "65ae30604f62e6a58d49bbdee6f95005ae1621b2040c858c217f2579bf7a0e7d",
+   "boyut": 450067,
    "parcalar": [
-    "veri/salatmasasi-veri-kavram.56efbd01f7ed.0.bin"
+    "veri/salatmasasi-veri-kavram.65ae30604f62.0.bin"
    ]
   },
   "salatmasasi-veri-kisi": {
-   "ozet": "69ea56886053638ec819279a81586c46573aa6f406bf2f7dc45bf5d92b5a20df",
-   "boyut": 65315,
+   "ozet": "c667b4e953a3b1bcb39e705e0ed32504ee8bc9c4aa9379f4dc347d4b9c51371e",
+   "boyut": 66921,
    "parcalar": [
-    "veri/salatmasasi-veri-kisi.69ea56886053.0.bin"
+    "veri/salatmasasi-veri-kisi.c667b4e953a3.0.bin"
    ]
   },
   "salatmasasi-veri-odak": {
-   "ozet": "61b14b6eeb80c083f229e6f1d9d7c353529a2036b9142efd721ab4e1240d0e82",
-   "boyut": 1235340,
+   "ozet": "2df07ddce882ebb6328b1b92145353b33c8805a4ad7fb278aa0d82b34ced4948",
+   "boyut": 1235622,
    "parcalar": [
-    "veri/salatmasasi-veri-odak.61b14b6eeb80.0.bin"
+    "veri/salatmasasi-veri-odak.2df07ddce882.0.bin"
    ]
   },
   "salatmasasi-veri-p_000": {
-   "ozet": "9b5a83b331d934276177685b3970633a9e3fbc6752003d975e169d3943bfe670",
-   "boyut": 322656,
+   "ozet": "2abdd123468ac3f0b77eeeeb6542261e0ea3f0b4a1c8036df555227e34eccbee",
+   "boyut": 322896,
    "parcalar": [
-    "veri/salatmasasi-veri-p_000.9b5a83b331d9.0.bin"
+    "veri/salatmasasi-veri-p_000.2abdd123468a.0.bin"
    ]
   },
   "salatmasasi-veri-p_001": {
-   "ozet": "633ba3cdbb532761b9c9b0ac39d91d7bd4c95428037701f46eb6226c9fc652e8",
-   "boyut": 374138,
+   "ozet": "0ef627fc37b2ed6a83ec71917042f711e0221643935f206387375af4f4ba68ba",
+   "boyut": 375427,
    "parcalar": [
-    "veri/salatmasasi-veri-p_001.633ba3cdbb53.0.bin"
+    "veri/salatmasasi-veri-p_001.0ef627fc37b2.0.bin"
    ]
   },
   "salatmasasi-veri-p_002": {
-   "ozet": "0be665f3619e0a8ba9aa4cdbcc9f82bff01a9bce899c656311a28c994516d25b",
-   "boyut": 342470,
+   "ozet": "496b4f21c322f8ca1e806127a82a4bec79c9118f359b7cb7bc1bad35d9f4c68c",
+   "boyut": 343384,
    "parcalar": [
-    "veri/salatmasasi-veri-p_002.0be665f3619e.0.bin"
+    "veri/salatmasasi-veri-p_002.496b4f21c322.0.bin"
    ]
   },
   "salatmasasi-veri-p_003": {
-   "ozet": "e98cf08637a51cf0d3d390ff307fb314d064666bd98e607bd7db3410d731a13e",
-   "boyut": 313718,
+   "ozet": "bae0a7460189db41ab602d81271c78b80edb15205bf555d94e596d389803093e",
+   "boyut": 313752,
    "parcalar": [
-    "veri/salatmasasi-veri-p_003.e98cf08637a5.0.bin"
+    "veri/salatmasasi-veri-p_003.bae0a7460189.0.bin"
    ]
   },
   "salatmasasi-veri-p_004": {
@@ -1852,535 +1859,535 @@
    ]
   },
   "salatmasasi-veri-p_005": {
-   "ozet": "80750a73b3a3a6caedc5ccf43e97309389ba4e00db06ed5ed241b4743a4530fe",
-   "boyut": 295485,
+   "ozet": "0ba299ca54f00f0030b597c88ec6571f188c460f4691577655813b6ebd4e49f1",
+   "boyut": 295791,
    "parcalar": [
-    "veri/salatmasasi-veri-p_005.80750a73b3a3.0.bin"
+    "veri/salatmasasi-veri-p_005.0ba299ca54f0.0.bin"
    ]
   },
   "salatmasasi-veri-p_006": {
-   "ozet": "dd0eb19d9a2a15eb712036937607e5e1d6633896dbc587f34d64836a563cad1b",
-   "boyut": 306782,
+   "ozet": "85d3f2c0c56a7732c303f92473c31b320dcd16be5233bb55e8721280f9287f70",
+   "boyut": 307196,
    "parcalar": [
-    "veri/salatmasasi-veri-p_006.dd0eb19d9a2a.0.bin"
+    "veri/salatmasasi-veri-p_006.85d3f2c0c56a.0.bin"
    ]
   },
   "salatmasasi-veri-p_007": {
-   "ozet": "32d499f41d8188aae0d973e1a12604266dbc65397a560d00e71953fe68b7c9fe",
-   "boyut": 248221,
+   "ozet": "fd2024973be9951018e632a7d09ad132228c72c481b73f3619df88a36f0f9af9",
+   "boyut": 248959,
    "parcalar": [
-    "veri/salatmasasi-veri-p_007.32d499f41d81.0.bin"
+    "veri/salatmasasi-veri-p_007.fd2024973be9.0.bin"
    ]
   },
   "salatmasasi-veri-p_008": {
-   "ozet": "1a66103e744a82a97ac2a265828f3352540939f536e7de2a1961ef662e596a45",
-   "boyut": 241001,
+   "ozet": "487e25de334ce3203c1b001fe482d626ce13fcbde7be3109654df9e5bb9168d7",
+   "boyut": 239033,
    "parcalar": [
-    "veri/salatmasasi-veri-p_008.1a66103e744a.0.bin"
+    "veri/salatmasasi-veri-p_008.487e25de334c.0.bin"
    ]
   },
   "salatmasasi-veri-p_009": {
-   "ozet": "7d1534ab40b57d0649fcf41b20d4685bdd5cb55da962aa101fb5ad40f1dfc1bf",
-   "boyut": 260833,
+   "ozet": "ecb1a9f00ac34694a7b362aa07c6e180615a5d55f0c83a18da7ff28548870302",
+   "boyut": 259025,
    "parcalar": [
-    "veri/salatmasasi-veri-p_009.7d1534ab40b5.0.bin"
+    "veri/salatmasasi-veri-p_009.ecb1a9f00ac3.0.bin"
    ]
   },
   "salatmasasi-veri-p_010": {
-   "ozet": "512875c9b9aa97699b0ca278498ab8719fce9222346dbd859f41105f266a6ba3",
-   "boyut": 251731,
+   "ozet": "038b0acdd08c7a0b29b635074bdc845ce779bbdfd2935c4587a76d3396610119",
+   "boyut": 251423,
    "parcalar": [
-    "veri/salatmasasi-veri-p_010.512875c9b9aa.0.bin"
+    "veri/salatmasasi-veri-p_010.038b0acdd08c.0.bin"
    ]
   },
   "salatmasasi-veri-p_011": {
-   "ozet": "a1655940bebc1e381be4a2a4c0e5a6f32d2f1ada1f2edebde405a08588183c71",
-   "boyut": 253565,
+   "ozet": "590b74b20c204e4c0db6ca09167c7d72455fc670aa95928eac7b137e0d951622",
+   "boyut": 250648,
    "parcalar": [
-    "veri/salatmasasi-veri-p_011.a1655940bebc.0.bin"
+    "veri/salatmasasi-veri-p_011.590b74b20c20.0.bin"
    ]
   },
   "salatmasasi-veri-p_012": {
-   "ozet": "5d8bfc831168f3503e29d0e01e05a282c7095624e1ac0d403643c1f6b52e0b47",
-   "boyut": 250364,
+   "ozet": "b6050dd87fbeae94a2b08d9ce3f1caf689f46b0d704af1e78cb5b966a9d5320c",
+   "boyut": 250433,
    "parcalar": [
-    "veri/salatmasasi-veri-p_012.5d8bfc831168.0.bin"
+    "veri/salatmasasi-veri-p_012.b6050dd87fbe.0.bin"
    ]
   },
   "salatmasasi-veri-p_013": {
-   "ozet": "393be4b3620dab6a442f6d1ebfc3dd0f8f0c880dc768c62de255d579b0805ca4",
-   "boyut": 274198,
+   "ozet": "a17ae3a395bf3ab2e2c83d199c48d124f1af6c166d632f9e3194005779bb0e12",
+   "boyut": 273094,
    "parcalar": [
-    "veri/salatmasasi-veri-p_013.393be4b3620d.0.bin"
+    "veri/salatmasasi-veri-p_013.a17ae3a395bf.0.bin"
    ]
   },
   "salatmasasi-veri-p_014": {
-   "ozet": "b7c834844e3b17fa08e49b5a363a1a33645872e8b91c7b4ca13850abbc43453a",
-   "boyut": 271731,
+   "ozet": "e19d88931324281afb03b8a3367ba418737497e98e4c55d63a9911ebf3d130eb",
+   "boyut": 279069,
    "parcalar": [
-    "veri/salatmasasi-veri-p_014.b7c834844e3b.0.bin"
+    "veri/salatmasasi-veri-p_014.e19d88931324.0.bin"
    ]
   },
   "salatmasasi-veri-p_015": {
-   "ozet": "265c2b35206b40ea8e887513c7477fb370cd6d62f58385a8d997d9506d096122",
-   "boyut": 266471,
+   "ozet": "2106be3576e3b638120bc99aa8e32cc70a14404c624c883d82ddbae0ee1b4286",
+   "boyut": 262962,
    "parcalar": [
-    "veri/salatmasasi-veri-p_015.265c2b35206b.0.bin"
+    "veri/salatmasasi-veri-p_015.2106be3576e3.0.bin"
    ]
   },
   "salatmasasi-veri-p_016": {
-   "ozet": "fb15048e9dd09186d2bd6553a2afdd1902ca642d5fd19658146412a9b445c70f",
-   "boyut": 268799,
+   "ozet": "7247bec38afa435183c1b7909aa0423de747e351242bbc454c398cff1cb5c789",
+   "boyut": 271153,
    "parcalar": [
-    "veri/salatmasasi-veri-p_016.fb15048e9dd0.0.bin"
+    "veri/salatmasasi-veri-p_016.7247bec38afa.0.bin"
    ]
   },
   "salatmasasi-veri-p_017": {
-   "ozet": "2ead26dff83484bceb6a7b09325de1b983c20221f9027a04a7759d55890d9daa",
-   "boyut": 276049,
+   "ozet": "94fe8ee767c66ad606e09788917f73488b213213d3050241c0c3062e61761b53",
+   "boyut": 274311,
    "parcalar": [
-    "veri/salatmasasi-veri-p_017.2ead26dff834.0.bin"
+    "veri/salatmasasi-veri-p_017.94fe8ee767c6.0.bin"
    ]
   },
   "salatmasasi-veri-p_018": {
-   "ozet": "35272cfcf81a620e30c0b09a130fca5498f4953394fe62d5abd7296d97d53835",
-   "boyut": 278932,
+   "ozet": "00b099d2ab2ea8e2613111c10e09f75012ab2c326856b29f44db7ccd3a77671c",
+   "boyut": 276683,
    "parcalar": [
-    "veri/salatmasasi-veri-p_018.35272cfcf81a.0.bin"
+    "veri/salatmasasi-veri-p_018.00b099d2ab2e.0.bin"
    ]
   },
   "salatmasasi-veri-p_019": {
-   "ozet": "7a693928a2c8faea2c50c1f60a46a167983fabe64d73f9fc1713923791e42377",
-   "boyut": 268769,
+   "ozet": "2ad1a2fd28da6c71e016dd01ea9498add150e84f66c544a8c22d326188eb6540",
+   "boyut": 274805,
    "parcalar": [
-    "veri/salatmasasi-veri-p_019.7a693928a2c8.0.bin"
+    "veri/salatmasasi-veri-p_019.2ad1a2fd28da.0.bin"
    ]
   },
   "salatmasasi-veri-p_020": {
-   "ozet": "4ac832460c3acd82e67d98ac61c56f6ec17f7c9f522d6c98151a10ceff2bbdd9",
-   "boyut": 267378,
+   "ozet": "2ca76b968cfec84c0a90c7278dab67a1dd9be391e5c75bb231d153f922f1531b",
+   "boyut": 265518,
    "parcalar": [
-    "veri/salatmasasi-veri-p_020.4ac832460c3a.0.bin"
+    "veri/salatmasasi-veri-p_020.2ca76b968cfe.0.bin"
    ]
   },
   "salatmasasi-veri-p_021": {
-   "ozet": "6dc2162232f1f82dee821e28a216739dc7598e8ca24e895ccc296c405b49bd22",
-   "boyut": 275808,
+   "ozet": "2362e0b9dfd5bb1881a958f7a5d6ec303c974b06ef431d1d8f4718f869c9e95a",
+   "boyut": 283101,
    "parcalar": [
-    "veri/salatmasasi-veri-p_021.6dc2162232f1.0.bin"
+    "veri/salatmasasi-veri-p_021.2362e0b9dfd5.0.bin"
    ]
   },
   "salatmasasi-veri-p_022": {
-   "ozet": "b5af2a0e4e1306640e0bff92f27b8c5dbd9f7edbdad06c081653e06f76febc54",
-   "boyut": 276946,
+   "ozet": "55122d975576820a3be2787f0cc389e364768b2cb44d615f0d84782f261d3043",
+   "boyut": 277122,
    "parcalar": [
-    "veri/salatmasasi-veri-p_022.b5af2a0e4e13.0.bin"
+    "veri/salatmasasi-veri-p_022.55122d975576.0.bin"
    ]
   },
   "salatmasasi-veri-p_023": {
-   "ozet": "0732f6d644adafd5799d453c8e1645513b3d43b6dc06a71d5fe9ba62e0d4d992",
-   "boyut": 297198,
+   "ozet": "0e6a3966c9edcab2406069b67d1c377a0cfa12c7feca4895fb4df2bd54630f7e",
+   "boyut": 290521,
    "parcalar": [
-    "veri/salatmasasi-veri-p_023.0732f6d644ad.0.bin"
+    "veri/salatmasasi-veri-p_023.0e6a3966c9ed.0.bin"
    ]
   },
   "salatmasasi-veri-p_024": {
-   "ozet": "1158d844de66dca0610f3a896da68de06bac44936e07e091f44deb8a28809658",
-   "boyut": 266679,
+   "ozet": "60170019b9a001836dffc41d8133074a84d06c43e8106eb01403feddd5a90967",
+   "boyut": 272753,
    "parcalar": [
-    "veri/salatmasasi-veri-p_024.1158d844de66.0.bin"
+    "veri/salatmasasi-veri-p_024.60170019b9a0.0.bin"
    ]
   },
   "salatmasasi-veri-p_025": {
-   "ozet": "634df623b599cf3a2d148bdfb83a99f0a909254b53e63579a524f48628a22dc0",
-   "boyut": 269549,
+   "ozet": "13a19293b5a7823665ca6cab55ecac79f28aaef1c978051c22fc7c96d577aba6",
+   "boyut": 264990,
    "parcalar": [
-    "veri/salatmasasi-veri-p_025.634df623b599.0.bin"
+    "veri/salatmasasi-veri-p_025.13a19293b5a7.0.bin"
    ]
   },
   "salatmasasi-veri-p_026": {
-   "ozet": "8c44167ffaa4f2442afe5fe05a10451e8e9505cbdb2b00282d2c510d9da61e6b",
-   "boyut": 263411,
+   "ozet": "f66abc62523093445ec49e09024bef7e008127ceabfb58d82f12b2a8aee6b8f5",
+   "boyut": 260862,
    "parcalar": [
-    "veri/salatmasasi-veri-p_026.8c44167ffaa4.0.bin"
+    "veri/salatmasasi-veri-p_026.f66abc625230.0.bin"
    ]
   },
   "salatmasasi-veri-p_027": {
-   "ozet": "3fbca496e501666f5fb2c891fa81674501fe87b819c26f2644aa6b15ee3e5737",
-   "boyut": 270012,
+   "ozet": "745f5d9a09e6b032d37ff5615a873324c23e3c7dac79b6ef991dca00f9e17fa5",
+   "boyut": 265252,
    "parcalar": [
-    "veri/salatmasasi-veri-p_027.3fbca496e501.0.bin"
+    "veri/salatmasasi-veri-p_027.745f5d9a09e6.0.bin"
    ]
   },
   "salatmasasi-veri-p_028": {
-   "ozet": "2964bb661c7951624c6dbdee2e4d333d5616d25243e3cc3fbc9652c515c6f80a",
-   "boyut": 295188,
+   "ozet": "25a4259bc468d5b4607a0105169f9dc2812bdf2e2f2e076441f2a860f9a65f84",
+   "boyut": 289810,
    "parcalar": [
-    "veri/salatmasasi-veri-p_028.2964bb661c79.0.bin"
+    "veri/salatmasasi-veri-p_028.25a4259bc468.0.bin"
    ]
   },
   "salatmasasi-veri-p_029": {
-   "ozet": "2579204a6511c2a79ef736e154733a026c58e1e44e2f163fc0926efa8d175cc9",
-   "boyut": 306913,
+   "ozet": "7e5bed14ca0e6c09a2b9f26d0720fd65ae6b6a668f27ba22ca2b59d023a22384",
+   "boyut": 289664,
    "parcalar": [
-    "veri/salatmasasi-veri-p_029.2579204a6511.0.bin"
+    "veri/salatmasasi-veri-p_029.7e5bed14ca0e.0.bin"
    ]
   },
   "salatmasasi-veri-p_030": {
-   "ozet": "1b68aeadb0b69bd92ff90857727e2e1e84f85e63ae06a17a020ebd1df9798350",
-   "boyut": 295363,
+   "ozet": "1a0cad60dd4b316d98102690c6cb555f8c34d453ee7e1a54d1f9ddf64c957551",
+   "boyut": 294167,
    "parcalar": [
-    "veri/salatmasasi-veri-p_030.1b68aeadb0b6.0.bin"
+    "veri/salatmasasi-veri-p_030.1a0cad60dd4b.0.bin"
    ]
   },
   "salatmasasi-veri-p_031": {
-   "ozet": "b99fc69f444c17a814dd1dc189245b2bc90523efa7b9a40d6c23675141f95ea2",
-   "boyut": 260729,
+   "ozet": "7aae269cfdf1312a9ae91e77d2b4ef6a392ea0c7d40f566cae2d4cba79150ee1",
+   "boyut": 272249,
    "parcalar": [
-    "veri/salatmasasi-veri-p_031.b99fc69f444c.0.bin"
+    "veri/salatmasasi-veri-p_031.7aae269cfdf1.0.bin"
    ]
   },
   "salatmasasi-veri-p_032": {
-   "ozet": "c4401579b37634b439a57aaa31b27874b2fcab721cb8808bc55f8835c7b5a7da",
-   "boyut": 267083,
+   "ozet": "87809a9d23be97357f7a7e75d45e6260970dc50a45ec1201ee8a9335afb8fd2f",
+   "boyut": 263287,
    "parcalar": [
-    "veri/salatmasasi-veri-p_032.c4401579b376.0.bin"
+    "veri/salatmasasi-veri-p_032.87809a9d23be.0.bin"
    ]
   },
   "salatmasasi-veri-p_033": {
-   "ozet": "f5e4d745c5499f74a6d7e9ecc0422d95d6fb586eefaef7ddabe62ce2d4833b4c",
-   "boyut": 312184,
+   "ozet": "9967abe6b00989df78c87ffa33f352597c20262da51d7139e97e5f223ca55997",
+   "boyut": 303737,
    "parcalar": [
-    "veri/salatmasasi-veri-p_033.f5e4d745c549.0.bin"
+    "veri/salatmasasi-veri-p_033.9967abe6b009.0.bin"
    ]
   },
   "salatmasasi-veri-p_034": {
-   "ozet": "2dda4792afd43b3c0d9fb07c941ec9bd23aa642c526c4fc95e7ff859a0a31069",
-   "boyut": 295626,
+   "ozet": "0484d4d9eeeaa0568b8885a6fba1692bb8da588778aebcfa9e5f36bc7a112de7",
+   "boyut": 304991,
    "parcalar": [
-    "veri/salatmasasi-veri-p_034.2dda4792afd4.0.bin"
+    "veri/salatmasasi-veri-p_034.0484d4d9eeea.0.bin"
    ]
   },
   "salatmasasi-veri-p_035": {
-   "ozet": "086fc0db1e7f7aed0882eeb4ff7296e3804b3876ad0503f7b3d70a78bba101eb",
-   "boyut": 354159,
+   "ozet": "788a7614cf366a7d17f0fa22ed6bd48b9dc2dace3a99d69a202105226b3c48bd",
+   "boyut": 350373,
    "parcalar": [
-    "veri/salatmasasi-veri-p_035.086fc0db1e7f.0.bin"
+    "veri/salatmasasi-veri-p_035.788a7614cf36.0.bin"
    ]
   },
   "salatmasasi-veri-p_036": {
-   "ozet": "aa41f6e3bed2a3712e2fe16e3f9e28b1b3d86e614507b00007526c845161343b",
-   "boyut": 289150,
+   "ozet": "cb6faa31d843abddbde6d29788d1eb036aa169346f16388c11aadc85929a8f14",
+   "boyut": 300185,
    "parcalar": [
-    "veri/salatmasasi-veri-p_036.aa41f6e3bed2.0.bin"
+    "veri/salatmasasi-veri-p_036.cb6faa31d843.0.bin"
    ]
   },
   "salatmasasi-veri-p_037": {
-   "ozet": "461b1831705df5f9d6c518bd82270aa60a1bce7170a7fb1e5eb5f34beb242695",
-   "boyut": 286243,
+   "ozet": "7018a6123d3d8e14c1ed485f8d4bf1212ce0dcec3799f3d39b881ea48da05a07",
+   "boyut": 289118,
    "parcalar": [
-    "veri/salatmasasi-veri-p_037.461b1831705d.0.bin"
+    "veri/salatmasasi-veri-p_037.7018a6123d3d.0.bin"
    ]
   },
   "salatmasasi-veri-p_038": {
-   "ozet": "5c67429d69ee46ea165630342f67cb9cef0875464c25500147c3eaeb64a6d543",
-   "boyut": 288644,
+   "ozet": "835f86ba240ca2cac1d6cc58095f1bb60a6e3e5d909f56422761244a553e2db9",
+   "boyut": 285295,
    "parcalar": [
-    "veri/salatmasasi-veri-p_038.5c67429d69ee.0.bin"
+    "veri/salatmasasi-veri-p_038.835f86ba240c.0.bin"
    ]
   },
   "salatmasasi-veri-p_039": {
-   "ozet": "d7e869d6364adb32d0b978a90d133072914ea499abc5034a577a8b241940b0e4",
-   "boyut": 289826,
+   "ozet": "bacc1e41236b3c6e14f5c0fed2dea01db8228317f381ade39170d576eee80825",
+   "boyut": 286924,
    "parcalar": [
-    "veri/salatmasasi-veri-p_039.d7e869d6364a.0.bin"
+    "veri/salatmasasi-veri-p_039.bacc1e41236b.0.bin"
    ]
   },
   "salatmasasi-veri-p_040": {
-   "ozet": "d0e16dbab865e988b08a30ccfa2df46bc7044c919ff22edda78e1075983da0ba",
-   "boyut": 294138,
+   "ozet": "8b89c1ec27ebe9b6ed427ab2902490fd04b070901b3e957e32415021386b7a8a",
+   "boyut": 296793,
    "parcalar": [
-    "veri/salatmasasi-veri-p_040.d0e16dbab865.0.bin"
+    "veri/salatmasasi-veri-p_040.8b89c1ec27eb.0.bin"
    ]
   },
   "salatmasasi-veri-p_041": {
-   "ozet": "6014ca6c169145741df781a17da7104f70fce1432d70aae2686512e9e0ae58aa",
-   "boyut": 262224,
+   "ozet": "2de26c5ff3d5b11f157de32dca338d93d0415534fe39bc1757b42f904dbfc4fd",
+   "boyut": 254836,
    "parcalar": [
-    "veri/salatmasasi-veri-p_041.6014ca6c1691.0.bin"
+    "veri/salatmasasi-veri-p_041.2de26c5ff3d5.0.bin"
    ]
   },
   "salatmasasi-veri-p_042": {
-   "ozet": "9a68f28524cf56d758d68ffcd06ad51e11fec028b19af0232799a5f7c21d9113",
-   "boyut": 283903,
+   "ozet": "283baddf7850c1ecc8e8c93a15d1f60c06bc298b8003fef6e95d1e0e48c8927f",
+   "boyut": 284199,
    "parcalar": [
-    "veri/salatmasasi-veri-p_042.9a68f28524cf.0.bin"
+    "veri/salatmasasi-veri-p_042.283baddf7850.0.bin"
    ]
   },
   "salatmasasi-veri-p_043": {
-   "ozet": "7ccd08a770f8b4dbd0d6bb90c6444881f36e49849088aeb11ec935f11a4bd5c9",
-   "boyut": 306602,
+   "ozet": "117841b702842d37b534317e5e526f73e6bf5618d0c62ab08005e1b81e8f33dd",
+   "boyut": 296612,
    "parcalar": [
-    "veri/salatmasasi-veri-p_043.7ccd08a770f8.0.bin"
+    "veri/salatmasasi-veri-p_043.117841b70284.0.bin"
    ]
   },
   "salatmasasi-veri-p_044": {
-   "ozet": "5701bf50ebb731a4516608080bc1970ae39d02fbe4c622fb363172d2c796e298",
-   "boyut": 300734,
+   "ozet": "2b174fb738cba01fa4ce016a6eb7150a656c1914c2eebf1ebb1cb6143c31ea05",
+   "boyut": 296067,
    "parcalar": [
-    "veri/salatmasasi-veri-p_044.5701bf50ebb7.0.bin"
+    "veri/salatmasasi-veri-p_044.2b174fb738cb.0.bin"
    ]
   },
   "salatmasasi-veri-p_045": {
-   "ozet": "a9063e7bb78c971e325352b73f6146aed73cae51fa326b48e9203f1bfe46352e",
-   "boyut": 280385,
+   "ozet": "edf13d24259ae761d82d3e105b5e3e5d46db2427da48d75d7fee6e21033db90b",
+   "boyut": 293038,
    "parcalar": [
-    "veri/salatmasasi-veri-p_045.a9063e7bb78c.0.bin"
+    "veri/salatmasasi-veri-p_045.edf13d24259a.0.bin"
    ]
   },
   "salatmasasi-veri-p_046": {
-   "ozet": "c992ed326695b8f074d29bf27e595ba089c040b1901e551f94a43934590c3470",
-   "boyut": 297946,
+   "ozet": "afad4b4de87eda99f02281c3322ed831f20a9a2370d7c2ae99cacd439b6801e0",
+   "boyut": 286298,
    "parcalar": [
-    "veri/salatmasasi-veri-p_046.c992ed326695.0.bin"
+    "veri/salatmasasi-veri-p_046.afad4b4de87e.0.bin"
    ]
   },
   "salatmasasi-veri-p_047": {
-   "ozet": "7a4e9365e24f0107fcb9f0514d29afa1bcf3947ff02b15d1b1a6341db7d84911",
-   "boyut": 300999,
+   "ozet": "61365aa464252cf4f5fcf625e24b3b551ab4a45072080d8c73acd2588f73dec9",
+   "boyut": 303746,
    "parcalar": [
-    "veri/salatmasasi-veri-p_047.7a4e9365e24f.0.bin"
+    "veri/salatmasasi-veri-p_047.61365aa46425.0.bin"
    ]
   },
   "salatmasasi-veri-p_048": {
-   "ozet": "1fb19b8ef215cdbaa3c2d8bcbf496504c87f95dcb8ca3746918b90a0c260547a",
-   "boyut": 295546,
+   "ozet": "de98b76dc9d900d415eda56cb4e142c01193863a53c0002d37ddc62f0fe69b41",
+   "boyut": 287867,
    "parcalar": [
-    "veri/salatmasasi-veri-p_048.1fb19b8ef215.0.bin"
+    "veri/salatmasasi-veri-p_048.de98b76dc9d9.0.bin"
    ]
   },
   "salatmasasi-veri-p_049": {
-   "ozet": "3d496924a8fc3987a3cf77624369354e56a7c0c51fb7098ae2a6f9701112ec67",
-   "boyut": 290884,
+   "ozet": "7d031d9db1c4eb3345b61c529cc2293573bf4c7fc30cbf3b8fe5a224e369a05c",
+   "boyut": 307133,
    "parcalar": [
-    "veri/salatmasasi-veri-p_049.3d496924a8fc.0.bin"
+    "veri/salatmasasi-veri-p_049.7d031d9db1c4.0.bin"
    ]
   },
   "salatmasasi-veri-p_050": {
-   "ozet": "76d0222680531b1934f6e544c33abb3f3d289106599b0158e68585a20aa9c5d3",
-   "boyut": 300863,
+   "ozet": "a6ce0a0c064d123525682cdb629d03ed7cf50e237c2dc2b59e3ca325bd9dca46",
+   "boyut": 297849,
    "parcalar": [
-    "veri/salatmasasi-veri-p_050.76d022268053.0.bin"
+    "veri/salatmasasi-veri-p_050.a6ce0a0c064d.0.bin"
    ]
   },
   "salatmasasi-veri-p_051": {
-   "ozet": "3e3632b8539a0e23b0c774658e68ca8188a1150f703b01ecdaf0efcfabf51be4",
-   "boyut": 271551,
+   "ozet": "5a3ef66a3b0b62acad3f64c8e960034c805aa592560d8ac55a14009c22616bbf",
+   "boyut": 286930,
    "parcalar": [
-    "veri/salatmasasi-veri-p_051.3e3632b8539a.0.bin"
+    "veri/salatmasasi-veri-p_051.5a3ef66a3b0b.0.bin"
    ]
   },
   "salatmasasi-veri-p_052": {
-   "ozet": "b1f11f804e582cc0459a9fd1f0328ced0a52fa74b2ec3145b3c1b71355acdab4",
-   "boyut": 276696,
+   "ozet": "daf45b44614b07898fcbbcd717b4a08b92347b0e7bb370d8a5ee2c329b0e2aa9",
+   "boyut": 262299,
    "parcalar": [
-    "veri/salatmasasi-veri-p_052.b1f11f804e58.0.bin"
+    "veri/salatmasasi-veri-p_052.daf45b44614b.0.bin"
    ]
   },
   "salatmasasi-veri-p_053": {
-   "ozet": "a5a58166ef151b1cd470ee178b06da7a153feed55db6a20bb37b5afb88993e61",
-   "boyut": 292665,
+   "ozet": "6a2e9cd0eba4f527a9c2abc07699f02c0e1289cf5526134a40bf0eb6a630485c",
+   "boyut": 277215,
    "parcalar": [
-    "veri/salatmasasi-veri-p_053.a5a58166ef15.0.bin"
+    "veri/salatmasasi-veri-p_053.6a2e9cd0eba4.0.bin"
    ]
   },
   "salatmasasi-veri-p_054": {
-   "ozet": "28cc743f84d4b2eff5c20d1733921cac48d66d4322f99bc076b4dfe07188110c",
-   "boyut": 296637,
+   "ozet": "3fdc71a7ec5907d79616448176b30866ddfb973ab0c2d868bbeebb7f4ef262d2",
+   "boyut": 298684,
    "parcalar": [
-    "veri/salatmasasi-veri-p_054.28cc743f84d4.0.bin"
+    "veri/salatmasasi-veri-p_054.3fdc71a7ec59.0.bin"
    ]
   },
   "salatmasasi-veri-p_055": {
-   "ozet": "9e5592f9862fae718417609f441b3eda9c760b311e5a8cdee6bba443924a3d89",
-   "boyut": 305515,
+   "ozet": "77b7b095b8b71ed9a63810fb670dce9d836cdab66d67398f93974a4133231578",
+   "boyut": 303552,
    "parcalar": [
-    "veri/salatmasasi-veri-p_055.9e5592f9862f.0.bin"
+    "veri/salatmasasi-veri-p_055.77b7b095b8b7.0.bin"
    ]
   },
   "salatmasasi-veri-p_056": {
-   "ozet": "9b548bbbc8c03e42060c7ec9383e7bfb2a54c02c89398a9499156a05b913b72b",
-   "boyut": 299254,
+   "ozet": "550eae4298858a2aa391dade2b2a554ca229b6d2ec9e90828ae4fe6382d16c64",
+   "boyut": 312663,
    "parcalar": [
-    "veri/salatmasasi-veri-p_056.9b548bbbc8c0.0.bin"
+    "veri/salatmasasi-veri-p_056.550eae429885.0.bin"
    ]
   },
   "salatmasasi-veri-p_057": {
-   "ozet": "1b8cf477855093b260f053f6204353d4ab7d6e9ff6598da6c6bcdfc70b6ff81a",
-   "boyut": 289504,
+   "ozet": "3393d6f85831c90cd625c79662a1a50eadf6022791663e55477cc70adf35c7a8",
+   "boyut": 283781,
    "parcalar": [
-    "veri/salatmasasi-veri-p_057.1b8cf4778550.0.bin"
+    "veri/salatmasasi-veri-p_057.3393d6f85831.0.bin"
    ]
   },
   "salatmasasi-veri-p_058": {
-   "ozet": "514291c46d0a8c92f920a00985905de2eecf875c22129d8f3970b702d8616215",
-   "boyut": 272953,
+   "ozet": "84dc787c89c75da5a9be052c1cc0550c613b25b57124f3f5b359e8d45b202d12",
+   "boyut": 292156,
    "parcalar": [
-    "veri/salatmasasi-veri-p_058.514291c46d0a.0.bin"
+    "veri/salatmasasi-veri-p_058.84dc787c89c7.0.bin"
    ]
   },
   "salatmasasi-veri-p_059": {
-   "ozet": "0f8728d844d51c9b63f8b793dacce62363896d586812ccb776310c400cca65d3",
-   "boyut": 241833,
+   "ozet": "79bc8758440ec1fc0d6908a34067dd6b26ac8b9293bd90db7df9bc743836028b",
+   "boyut": 240227,
    "parcalar": [
-    "veri/salatmasasi-veri-p_059.0f8728d844d5.0.bin"
+    "veri/salatmasasi-veri-p_059.79bc8758440e.0.bin"
    ]
   },
   "salatmasasi-veri-p_060": {
-   "ozet": "31df8318f06a6ca98803c4167542d0c734fd7d2c401318f48b1440870a993a43",
-   "boyut": 252148,
+   "ozet": "4f10782134fb713c8934fc541e3120ddd2ac7228f8195b0c0101d645570cd104",
+   "boyut": 246712,
    "parcalar": [
-    "veri/salatmasasi-veri-p_060.31df8318f06a.0.bin"
+    "veri/salatmasasi-veri-p_060.4f10782134fb.0.bin"
    ]
   },
   "salatmasasi-veri-p_061": {
-   "ozet": "16b5f300c4c56b2a6906168600951d3ee65632b396713e37e499214b043b0d04",
-   "boyut": 265363,
+   "ozet": "b81c354f283ddb3578017b1cdf0a140f6f37db241f2d33d38d4b7169bd417142",
+   "boyut": 268144,
    "parcalar": [
-    "veri/salatmasasi-veri-p_061.16b5f300c4c5.0.bin"
+    "veri/salatmasasi-veri-p_061.b81c354f283d.0.bin"
    ]
   },
   "salatmasasi-veri-p_062": {
-   "ozet": "ce248539613926bdaf22ad88fdaf2d0eeaeab22c1b1cad0db057023aadafad40",
-   "boyut": 249775,
+   "ozet": "0af9f765714dc88d6a07d9adc3c4027df7fdb9e5de4ba1fe4d0b645ff5dcb988",
+   "boyut": 256714,
    "parcalar": [
-    "veri/salatmasasi-veri-p_062.ce2485396139.0.bin"
+    "veri/salatmasasi-veri-p_062.0af9f765714d.0.bin"
    ]
   },
   "salatmasasi-veri-p_063": {
-   "ozet": "27fd8bfc4d46f6adfcfeece5d337ef080d1dce046ea430d58e8530d15be56f63",
-   "boyut": 245866,
+   "ozet": "497d09a1129573bf200dad2501796a9067a1e0ae961735a85a3d2163e09c7f9f",
+   "boyut": 241824,
    "parcalar": [
-    "veri/salatmasasi-veri-p_063.27fd8bfc4d46.0.bin"
+    "veri/salatmasasi-veri-p_063.497d09a11295.0.bin"
    ]
   },
   "salatmasasi-veri-p_064": {
-   "ozet": "2e269fb0d2f9b5a40e762bc81b78dc299b43fcb8e1036e5f21d2c181bfbd6b6f",
-   "boyut": 249444,
+   "ozet": "c76f303a36cceb0ca984dab2696434718075afe5df04c1899fd72821ae3ffae1",
+   "boyut": 256086,
    "parcalar": [
-    "veri/salatmasasi-veri-p_064.2e269fb0d2f9.0.bin"
+    "veri/salatmasasi-veri-p_064.c76f303a36cc.0.bin"
    ]
   },
   "salatmasasi-veri-p_065": {
-   "ozet": "041e9a43ddeb76f5cffef3aa391e0f31377a2cce3bf89c40c603d78ee402546f",
-   "boyut": 261579,
+   "ozet": "006790f64bd86426993d0aede2804969cc86cafd0b50046214648e3601c5389c",
+   "boyut": 251624,
    "parcalar": [
-    "veri/salatmasasi-veri-p_065.041e9a43ddeb.0.bin"
+    "veri/salatmasasi-veri-p_065.006790f64bd8.0.bin"
    ]
   },
   "salatmasasi-veri-p_066": {
-   "ozet": "1c5f1aab8e707946f893e9bbacc9d5d4c0d116d6894e83d041ca445680caff29",
-   "boyut": 255907,
+   "ozet": "d2867bf0ffcb4911b7d7d50dbba660b32fbbe4adc4bae46a7e9e1146ef023f70",
+   "boyut": 258208,
    "parcalar": [
-    "veri/salatmasasi-veri-p_066.1c5f1aab8e70.0.bin"
+    "veri/salatmasasi-veri-p_066.d2867bf0ffcb.0.bin"
    ]
   },
   "salatmasasi-veri-p_067": {
-   "ozet": "3e1eefa3557760e8986a7c6f717c222be37aab3493ae1b48bc91cba786582c94",
-   "boyut": 267261,
+   "ozet": "3306cf00c85141bf914397bc602239f5690ecc446ff82ea833a4c09fdb695415",
+   "boyut": 268982,
    "parcalar": [
-    "veri/salatmasasi-veri-p_067.3e1eefa35577.0.bin"
+    "veri/salatmasasi-veri-p_067.3306cf00c851.0.bin"
    ]
   },
   "salatmasasi-veri-p_068": {
-   "ozet": "2968b8648ec1de46b775a6147d2842e97aa89abe2f7afd63c50bbc7390ed76df",
-   "boyut": 302013,
+   "ozet": "e1fc9631a56b85932282f6cd00307ae43541626c7810bccce578eb9a9cbb10b6",
+   "boyut": 287079,
    "parcalar": [
-    "veri/salatmasasi-veri-p_068.2968b8648ec1.0.bin"
+    "veri/salatmasasi-veri-p_068.e1fc9631a56b.0.bin"
    ]
   },
   "salatmasasi-veri-p_069": {
-   "ozet": "cf3f23e73f7e56607342e043dc0fa4a472d2c2153160cd67af15272445869663",
-   "boyut": 327201,
+   "ozet": "673ffab110a266ae6b6caca34b2830e2470f5b0d64671ea24b219754861af6fc",
+   "boyut": 338145,
    "parcalar": [
-    "veri/salatmasasi-veri-p_069.cf3f23e73f7e.0.bin"
+    "veri/salatmasasi-veri-p_069.673ffab110a2.0.bin"
    ]
   },
   "salatmasasi-veri-p_070": {
-   "ozet": "97a2e4cce4463dce3648d9891bf2fecd8e10f0391baee19cc49f5abaae0787d5",
-   "boyut": 291427,
+   "ozet": "65425e6ab74e5967e4fc0b409a9a88b10b57c61b487fea5fcb6180ac92771f93",
+   "boyut": 296315,
    "parcalar": [
-    "veri/salatmasasi-veri-p_070.97a2e4cce446.0.bin"
+    "veri/salatmasasi-veri-p_070.65425e6ab74e.0.bin"
    ]
   },
   "salatmasasi-veri-p_071": {
-   "ozet": "da5669b5966088eba810abc2b81c80ab5e2a23b1d7d4377b94dd86559d4ae45f",
-   "boyut": 241972,
+   "ozet": "fff35334e33f30435d67ff339c96b9002797572a2d1c8d17d9de946a4c9d075c",
+   "boyut": 247876,
    "parcalar": [
-    "veri/salatmasasi-veri-p_071.da5669b59660.0.bin"
+    "veri/salatmasasi-veri-p_071.fff35334e33f.0.bin"
    ]
   },
   "salatmasasi-veri-p_072": {
-   "ozet": "03d6951ccef0dc3c46bd036543fec53af3a1249a47d2b72cbcf458b7e1adacb1",
-   "boyut": 272795,
+   "ozet": "c3527a7a0a438046784c9b761dcaa866562f654bb77c662265925ca8a730c5cb",
+   "boyut": 267727,
    "parcalar": [
-    "veri/salatmasasi-veri-p_072.03d6951ccef0.0.bin"
+    "veri/salatmasasi-veri-p_072.c3527a7a0a43.0.bin"
    ]
   },
   "salatmasasi-veri-p_073": {
-   "ozet": "4e271fc5e37fce91542c7c60fbbbecc55e5877525c07596ea60c0dc2a3f29e69",
-   "boyut": 290729,
+   "ozet": "4c12096f6f284effdde12ac1cc4feeb9388d0e28675a9225d81d8baf736fc3b4",
+   "boyut": 290172,
    "parcalar": [
-    "veri/salatmasasi-veri-p_073.4e271fc5e37f.0.bin"
+    "veri/salatmasasi-veri-p_073.4c12096f6f28.0.bin"
    ]
   },
   "salatmasasi-veri-p_074": {
-   "ozet": "013f99df27f7b3a50ab32fa0368aecd880ef0787f309ec59d5e3e934c5da836a",
-   "boyut": 296483,
+   "ozet": "80dea50864f13394f7032174ab258a393924f21ce92a23d2509a1cdea5937685",
+   "boyut": 308278,
    "parcalar": [
-    "veri/salatmasasi-veri-p_074.013f99df27f7.0.bin"
+    "veri/salatmasasi-veri-p_074.80dea50864f1.0.bin"
    ]
   },
   "salatmasasi-veri-p_075": {
-   "ozet": "3b01d2bc419f3246b1304ada84b8c68772c10855400675145c783cc2ab6c26af",
-   "boyut": 322809,
+   "ozet": "f7bf4a333348c50db26eefe766024f739e0643d1950cdba4579acc545111ae11",
+   "boyut": 320817,
    "parcalar": [
-    "veri/salatmasasi-veri-p_075.3b01d2bc419f.0.bin"
+    "veri/salatmasasi-veri-p_075.f7bf4a333348.0.bin"
    ]
   },
   "salatmasasi-veri-p_076": {
-   "ozet": "2d54f780a5fae6f5f51f487072c3c11f9ac10b110455205ad658d790fdee5657",
-   "boyut": 224313,
+   "ozet": "733959a753b40a78191c03707825432dbb47c2705b831ecc942cd6855c941793",
+   "boyut": 247741,
    "parcalar": [
-    "veri/salatmasasi-veri-p_076.2d54f780a5fa.0.bin"
+    "veri/salatmasasi-veri-p_076.733959a753b4.0.bin"
    ]
   },
   "salatmasasi-veri-sarih": {
-   "ozet": "47f5c533db8e7c9996655a823228addd7f2ee7a2ad55b156886e76d8ba895929",
-   "boyut": 41133,
+   "ozet": "a37bfa4033a0dccda9645a4fe6b242cbcde20084a4adb751551cdffef7275da3",
+   "boyut": 41241,
    "parcalar": [
-    "veri/salatmasasi-veri-sarih.47f5c533db8e.0.bin"
+    "veri/salatmasasi-veri-sarih.a37bfa4033a0.0.bin"
    ]
   },
   "salatmasasi-veri-sdm": {
-   "ozet": "ab0b1a3f177c4fdc653f68951a07f3ecebd70df3566a9d3e83b661c0f22c4981",
-   "boyut": 1432950,
+   "ozet": "b52c77b44a9fabf5ac5ff75100cfd02f0b989fe11cbfb7247ff127f2a8b11ec0",
+   "boyut": 1432896,
    "parcalar": [
-    "veri/salatmasasi-veri-sdm.ab0b1a3f177c.0.bin"
+    "veri/salatmasasi-veri-sdm.b52c77b44a9f.0.bin"
    ]
   },
   "salatmasasi-veri-siniflama": {
-   "ozet": "18e5d68c8209e82ba8b60b933e74b48b126830cc3d5164835719c7fea5d18980",
-   "boyut": 746030,
+   "ozet": "da20c89c8992f8c46c85be15bb913d249a6a78e0018ffa8212b661f93db54e5f",
+   "boyut": 745884,
    "parcalar": [
-    "veri/salatmasasi-veri-siniflama.18e5d68c8209.0.bin"
+    "veri/salatmasasi-veri-siniflama.da20c89c8992.0.bin"
    ]
   },
   "salatmasasi-veri-sozluk": {
-   "ozet": "8126ea798755fe65cde1b978595104112d4efbcd63b959cc8f363789d98e279b",
-   "boyut": 10490,
+   "ozet": "8388997c5618f7a0a2fbfc88bb54d9dc6de014f7e5dea9de4f01ed573078ab7e",
+   "boyut": 10492,
    "parcalar": [
-    "veri/salatmasasi-veri-sozluk.8126ea798755.0.bin"
+    "veri/salatmasasi-veri-sozluk.8388997c5618.0.bin"
    ]
   },
   "salatmasasi-veri-td_349": {
@@ -2391,17 +2398,17 @@
    ]
   },
   "salatmasasi-veri-td_350": {
-   "ozet": "948d90f556b23b19f3f90a1e219d2a9ef10008d2407ea42a8db9d85ffbdc1079",
-   "boyut": 21027,
+   "ozet": "eb1ba6ba15c613e4a7450ff45b9c0871e79f502abddd84406cc6351510996976",
+   "boyut": 21028,
    "parcalar": [
-    "veri/salatmasasi-veri-td_350.948d90f556b2.0.bin"
+    "veri/salatmasasi-veri-td_350.eb1ba6ba15c6.0.bin"
    ]
   },
   "salatmasasi-veri-td_351": {
-   "ozet": "5b30c7598a8fb210bfb089d05b78be47a275dd7bd68609e06fecb4e1b2ca0622",
-   "boyut": 21595,
+   "ozet": "9bf0a5e06d4b4f419d5ba53c40544998b68c84a4e68bf0ad43c1f3dab934af58",
+   "boyut": 21613,
    "parcalar": [
-    "veri/salatmasasi-veri-td_351.5b30c7598a8f.0.bin"
+    "veri/salatmasasi-veri-td_351.9bf0a5e06d4b.0.bin"
    ]
   },
   "salatmasasi-veri-td_353": {
@@ -2482,10 +2489,10 @@
    ]
   },
   "salatmasasi-veri-td_376": {
-   "ozet": "d6ba571ec494e12cf4ea122fea06ce1cb45ccb235ae78266450f395754052817",
-   "boyut": 14225,
+   "ozet": "bd02f31598621d1b9417b3df3143d82e9a40b3e867484291ac3263af1530cb6c",
+   "boyut": 14208,
    "parcalar": [
-    "veri/salatmasasi-veri-td_376.d6ba571ec494.0.bin"
+    "veri/salatmasasi-veri-td_376.bd02f3159862.0.bin"
    ]
   },
   "salatmasasi-veri-td_377": {
@@ -2496,10 +2503,10 @@
    ]
   },
   "salatmasasi-veri-td_378": {
-   "ozet": "109027da707a8f80b7a379abf6b4c1f77069a9329fddf92d82d2f72c46284e44",
-   "boyut": 18783,
+   "ozet": "29ea91c660f3d61cedb2b136929cdccc78a589dfa847effcb1dce516d8d93b16",
+   "boyut": 18793,
    "parcalar": [
-    "veri/salatmasasi-veri-td_378.109027da707a.0.bin"
+    "veri/salatmasasi-veri-td_378.29ea91c660f3.0.bin"
    ]
   },
   "salatmasasi-veri-td_380": {
@@ -2559,17 +2566,17 @@
    ]
   },
   "salatmasasi-veri-td_401": {
-   "ozet": "3235c645c8a5e7eee8801a8d70dafebd6f299e35e0b0b43f8162262b5381947b",
-   "boyut": 20767,
+   "ozet": "7711f93b260114ab5251b10ddcc29850ab23614cc829faad101f62852f68fa08",
+   "boyut": 20803,
    "parcalar": [
-    "veri/salatmasasi-veri-td_401.3235c645c8a5.0.bin"
+    "veri/salatmasasi-veri-td_401.7711f93b2601.0.bin"
    ]
   },
   "salatmasasi-veri-td_402": {
-   "ozet": "d9aaa8e7ee962cf941be1a2571a4b18e6a58a6b326f774db0adc693494d4e0a3",
-   "boyut": 16308,
+   "ozet": "bf88f62526188dfbb7a42b2de4b69e873af829015852cead99388a2c96883c4f",
+   "boyut": 16320,
    "parcalar": [
-    "veri/salatmasasi-veri-td_402.d9aaa8e7ee96.0.bin"
+    "veri/salatmasasi-veri-td_402.bf88f6252618.0.bin"
    ]
   },
   "salatmasasi-veri-td_407": {
@@ -2650,10 +2657,10 @@
    ]
   },
   "salatmasasi-veri-td_433": {
-   "ozet": "23274de4e1e78949afe70d2664250c1864d64fffaccc7c1e76e2401639cf0a2a",
-   "boyut": 20513,
+   "ozet": "a1160f2ec322551bb9775d7fbee4b59d43bb2b6c41c078679df80b795fcf54b5",
+   "boyut": 20541,
    "parcalar": [
-    "veri/salatmasasi-veri-td_433.23274de4e1e7.0.bin"
+    "veri/salatmasasi-veri-td_433.a1160f2ec322.0.bin"
    ]
   },
   "salatmasasi-veri-td_439": {
@@ -2692,17 +2699,17 @@
    ]
   },
   "salatmasasi-veri-td_450": {
-   "ozet": "ad196bdb17a5b838d1e07a0b133689beaca640909925dc864d45e38e8e8a1e1f",
-   "boyut": 21149,
+   "ozet": "f26411bfa65b0e2c5b05ef51a1155be9e000a1645d5450ab93390bd8cceb4669",
+   "boyut": 21166,
    "parcalar": [
-    "veri/salatmasasi-veri-td_450.ad196bdb17a5.0.bin"
+    "veri/salatmasasi-veri-td_450.f26411bfa65b.0.bin"
    ]
   },
   "salatmasasi-veri-td_456": {
-   "ozet": "39c83df520a3cf09105fefb58c8a894ef48855ac647fa3cd2c007bec8a54ecf7",
-   "boyut": 21607,
+   "ozet": "0915ff22a20f5da036e8433614d3a1706556d94dc7d1825405c80b03732cf4bb",
+   "boyut": 21644,
    "parcalar": [
-    "veri/salatmasasi-veri-td_456.39c83df520a3.0.bin"
+    "veri/salatmasasi-veri-td_456.0915ff22a20f.0.bin"
    ]
   },
   "salatmasasi-veri-td_458": {
@@ -2755,10 +2762,10 @@
    ]
   },
   "salatmasasi-veri-td_474": {
-   "ozet": "42eacd5e942654e1dd5779da2cd1bfaf71e836ff841954f13668a8fc5d63421d",
-   "boyut": 18432,
+   "ozet": "59756a86fa0f258c77d82aaf335e4e04cadcb9d0ce833f828d31d5fa48b28a23",
+   "boyut": 18452,
    "parcalar": [
-    "veri/salatmasasi-veri-td_474.42eacd5e9426.0.bin"
+    "veri/salatmasasi-veri-td_474.59756a86fa0f.0.bin"
    ]
   },
   "salatmasasi-veri-td_475": {
@@ -2853,10 +2860,10 @@
    ]
   },
   "salatmasasi-veri-td_516": {
-   "ozet": "72c2d6950c2196bc7eb6605da7d70153bb38f076c32f068900ebd13c8c4fcdde",
-   "boyut": 23262,
+   "ozet": "0ea140c902c21c488eaa7839c682c14d781d0c20ef502453ac43d9fc1e7564d1",
+   "boyut": 23285,
    "parcalar": [
-    "veri/salatmasasi-veri-td_516.72c2d6950c21.0.bin"
+    "veri/salatmasasi-veri-td_516.0ea140c902c2.0.bin"
    ]
   },
   "salatmasasi-veri-td_518": {
@@ -3063,10 +3070,10 @@
    ]
   },
   "salatmasasi-belge-MUHATAP_DOKUMU": {
-   "ozet": "b087bc9499091067ebb1378dc262f30e15d9b6423644b6c35080bc71a7a0e599",
-   "boyut": 77956,
+   "ozet": "d6d5d16de26fc96901cbdd6b9e3101d5da1159f73c712c3641d56c993fe6b544",
+   "boyut": 78098,
    "parcalar": [
-    "veri/salatmasasi-belge-MUHATAP_DOKUMU.b087bc949909.0.bin"
+    "veri/salatmasasi-belge-MUHATAP_DOKUMU.d6d5d16de26f.0.bin"
    ]
   },
   "salatmasasi-belge-ODAK_ISLENMEYEN": {
@@ -3105,24 +3112,24 @@
    ]
   },
   "salatmasasi-belge-PROFILLER": {
-   "ozet": "4e485c1872d3c57d8ce83eb12c5bb87b1e7d4bc8409c177f8aba301cf5090596",
-   "boyut": 63825,
+   "ozet": "83d3d8d5c284356811bea0d6c0d2506f26aa14db6e3b07d674a0aee3297a3a5a",
+   "boyut": 63863,
    "parcalar": [
-    "veri/salatmasasi-belge-PROFILLER.4e485c1872d3.0.bin"
+    "veri/salatmasasi-belge-PROFILLER.83d3d8d5c284.0.bin"
    ]
   },
   "salatmasasi-belge-RAPOR_MH": {
-   "ozet": "06eb0f4e24cfa269d2c0715034f8c2227899026864207a3c41a9e3b47d1c3eca",
-   "boyut": 20754,
+   "ozet": "85dbf4fea39fc553d4668a05cfa85c0f850a072e9683341393ee65ab4f2eb89a",
+   "boyut": 20703,
    "parcalar": [
-    "veri/salatmasasi-belge-RAPOR_MH.06eb0f4e24cf.0.bin"
+    "veri/salatmasasi-belge-RAPOR_MH.85dbf4fea39f.0.bin"
    ]
   },
   "salatmasasi-belge-RAPOR_TS": {
-   "ozet": "845a631df6f75f2dc098e811ccd3d7ccd4609297db62935a89a18a66b7601b4a",
-   "boyut": 19591,
+   "ozet": "4d2f12763d6cb9c2fe5a1bf36e5ee2f92b4f852b65a6420bfc71a22706d833ca",
+   "boyut": 19620,
    "parcalar": [
-    "veri/salatmasasi-belge-RAPOR_TS.845a631df6f7.0.bin"
+    "veri/salatmasasi-belge-RAPOR_TS.4d2f12763d6c.0.bin"
    ]
   },
   "salatmasasi-belge-SAYFA_DENETIMI": {
@@ -3147,17 +3154,17 @@
    ]
   },
   "salatmasasi-belge-TENKIT_KONU_DOKUMU": {
-   "ozet": "d42b23803b391f821571f2902d95f63a31fe195881897d6f17611eb5d3c41821",
-   "boyut": 20666,
+   "ozet": "c7e7f37312cff269fbb14b896cd0bc29153bedabb04636207dbb4b7bdc8bb27c",
+   "boyut": 20329,
    "parcalar": [
-    "veri/salatmasasi-belge-TENKIT_KONU_DOKUMU.d42b23803b39.0.bin"
+    "veri/salatmasasi-belge-TENKIT_KONU_DOKUMU.c7e7f37312cf.0.bin"
    ]
   },
   "salatmasasi-belge-TENKIT_LAFIZ_DOKUMU": {
-   "ozet": "b76b3eee9c05e765f9fc7fe3503b52a8e6bb4b777c6c87f2ec350b06aa39d6f6",
-   "boyut": 60514,
+   "ozet": "d9f601719e5ab1abd054100e741c66724f4eb54e637a088b990a933b56cd17ab",
+   "boyut": 60340,
    "parcalar": [
-    "veri/salatmasasi-belge-TENKIT_LAFIZ_DOKUMU.b76b3eee9c05.0.bin"
+    "veri/salatmasasi-belge-TENKIT_LAFIZ_DOKUMU.d9f601719e5a.0.bin"
    ]
   },
   "salatmasasi-belge-TEZ_MADDESI_ADAYLARI": {
@@ -3175,31 +3182,31 @@
    ]
   },
   "salatmasasi-belge-TIK_RAPORU": {
-   "ozet": "3dbf7483566fdd70be68df9225102e53ae0ac1b4c60bf3d5bf3dc17d399a8297",
-   "boyut": 244442,
+   "ozet": "5c494c69687c7b5a389d3e3196173138c5c95929d5bb80c23625ac707d7628f4",
+   "boyut": 255178,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU.3dbf7483566f.0.bin"
-   ]
-  },
-  "salatmasasi-belge-TIK_RAPORU_NIHAI": {
-   "ozet": "b184603b3ab0efaa0bb6755948b6dd79d99896b4b36defd2fd76bdf96ce754dd",
-   "boyut": 39264,
-   "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU_NIHAI.b184603b3ab0.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU.5c494c69687c.0.bin"
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_V2": {
-   "ozet": "0b9ba7267e798876f8cd08e85794d360cf17863adffa15e4234b5d688f3f0d78",
-   "boyut": 60115,
+   "ozet": "992c8f7e8e197831fe2a16d398ab0b2e82d28b8aa3bf8acb3d7eb61319fbc878",
+   "boyut": 70452,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU_V2.0b9ba7267e79.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU_V2.992c8f7e8e19.0.bin"
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_V3": {
-   "ozet": "99024cd92a15021ae8d76ceb76e7cb3e131a7a91c8492a608631ffee4e906f2e",
-   "boyut": 100583,
+   "ozet": "9093224b5e6280a65521546d046730c0b6883f46946bdfa62d82c3a114d3b933",
+   "boyut": 113547,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU_V3.99024cd92a15.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU_V3.9093224b5e62.0.bin"
+   ]
+  },
+  "salatmasasi-belge-TIK_RAPORU_NIHAI": {
+   "ozet": "6f7d69fef05bd1478593619dc3f7904a2a82ef969f74c32753ade7935ff49d56",
+   "boyut": 46766,
+   "parcalar": [
+    "veri/salatmasasi-belge-TIK_RAPORU_NIHAI.6f7d69fef05b.0.bin"
    ]
   },
   "salatmasasi-belge-UST_MESELE_ONERILERI": {
@@ -3231,10 +3238,10 @@
    ]
   },
   "salatmasasi": {
-   "ozet": "1cfc79175ae05e60407225ed5bc714cf233b69eb55ddf6baf19ed39505be9b9f",
-   "boyut": 48838,
+   "ozet": "9270ab476349cbd4dc990b07776345af40865902ae9820399a11ffb456e56312",
+   "boyut": 48839,
    "parcalar": [
-    "veri/salatmasasi.1cfc79175ae0.0.bin"
+    "veri/salatmasasi.9270ab476349.0.bin"
    ]
   },
   "aktarim-P_A": {
