@@ -1,6 +1,6 @@
 {
- "surum": "rahle-4ac6787b",
- "guncelleme": "2026-12-20T18:59:26+00:00",
+ "surum": "rahle-c2535627",
+ "guncelleme": "2026-12-20T22:07:55+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -60,10 +60,10 @@
    ]
   },
   "v3-arama-icerik-2": {
-   "ozet": "1dc1cdb880f5f9daece2d21ba766c92f16101d3b4b193fbd9f60b00df06252d0",
-   "boyut": 1153756,
+   "ozet": "8cce93c949ddda4a1b7cd605f259bd52efb155adfad5a18f86a90c4bc86baef9",
+   "boyut": 1153774,
    "parcalar": [
-    "veri/v3-arama-icerik-2.1dc1cdb880f5.0.bin"
+    "veri/v3-arama-icerik-2.8cce93c949dd.0.bin"
    ]
   },
   "v3-arama-icerik-3": {
@@ -550,10 +550,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "ff58a3e708367d253545a9452656f65b05dcec2984f4eeff12143b0e1eb9a741",
+   "ozet": "a53c2cf2973937020e0333c9191823de3e8aed06610a3554106d7e9e0a8531bf",
    "boyut": 35265,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.ff58a3e70836.0.bin"
+    "veri/v3-salat-inceleme-dizin.a53c2cf29739.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -585,10 +585,10 @@
    ]
   },
   "v3-salat-inceleme-karar-sicili-md": {
-   "ozet": "ae34673465b081adffac90f88c638a616e0f84d4da4338836d914b782792ffce",
-   "boyut": 416438,
+   "ozet": "f0792ae7db075538a1d34e9b3d823fe8d62abbf38a30e39d18cd57f7758019d5",
+   "boyut": 418678,
    "parcalar": [
-    "veri/v3-salat-inceleme-karar-sicili-md.ae34673465b0.0.bin"
+    "veri/v3-salat-inceleme-karar-sicili-md.f0792ae7db07.0.bin"
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
@@ -3182,10 +3182,10 @@
    ]
   },
   "salatmasasi-belge-TIK_RAPORU": {
-   "ozet": "54e26605e1a81a4c72554143057c07be44c6cf3be63c91f66da5ddb019dcdc8b",
-   "boyut": 255686,
+   "ozet": "672124bcb60c45f75503d3cc0c4623bc7ab8db76bc0720d1ec0f33c64b377568",
+   "boyut": 255741,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU.54e26605e1a8.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU.672124bcb60c.0.bin"
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_V2": {
@@ -3196,10 +3196,10 @@
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_V3": {
-   "ozet": "d90decbbb01f94d7ef75b187649d7ab68a0c029e29558744dd0f6a2fb44f83b1",
-   "boyut": 113613,
+   "ozet": "2d4eb640315f19e63619ae7ede7d7660e8d5cf4f628b7fb5fa4e547601d92145",
+   "boyut": 113615,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU_V3.d90decbbb01f.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU_V3.2d4eb640315f.0.bin"
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_NIHAI": {
@@ -3238,10 +3238,10 @@
    ]
   },
   "salatmasasi": {
-   "ozet": "6caa7851ab1c37193078d6e22812d7d64e23eb7ef8234a6960c63cdaafb07240",
+   "ozet": "8b037edb284c3a09211eb19d5e842db7ef3065d86e2caecf82c57f3793d8f180",
    "boyut": 48839,
    "parcalar": [
-    "veri/salatmasasi.6caa7851ab1c.0.bin"
+    "veri/salatmasasi.8b037edb284c.0.bin"
    ]
   },
   "aktarim-P_A": {
