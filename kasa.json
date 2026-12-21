@@ -1,6 +1,6 @@
 {
- "surum": "rahle-825d2163",
- "guncelleme": "2026-12-21T10:42:05+00:00",
+ "surum": "rahle-e76f3a7b",
+ "guncelleme": "2026-12-21T11:25:08+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -242,10 +242,10 @@
    ]
   },
   "v3-fis-yol-3": {
-   "ozet": "00381afddd9b1cff29448b2c21008cc7af423e893168c53950b1879dfed37c4b",
-   "boyut": 143430,
+   "ozet": "c98f0626719a42f196e230ec3d28b6f578f817f8e34220f9daa944d2ca99311e",
+   "boyut": 143837,
    "parcalar": [
-    "veri/v3-fis-yol-3.00381afddd9b.0.bin"
+    "veri/v3-fis-yol-3.c98f0626719a.0.bin"
    ]
   },
   "v3-fis-yol-4": {
@@ -550,10 +550,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "ed2863484348ea8c4d1687dbcc7ea6e3e463c83d31a80afcf76980aebe18cf38",
+   "ozet": "900b9cad39fe9d34d6e872bb2f540f34a31257c235f9ffd721d43f9cbdce6859",
    "boyut": 35265,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.ed2863484348.0.bin"
+    "veri/v3-salat-inceleme-dizin.900b9cad39fe.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -585,10 +585,10 @@
    ]
   },
   "v3-salat-inceleme-karar-sicili-md": {
-   "ozet": "62bcd39b5b53b1031e2ea8fe715e7d1e45768e76b2e526a95c1d7261d987b7f4",
-   "boyut": 433694,
+   "ozet": "0a8549551c2a5dab2294026320518a83edf0451de7ae6e99092ea8cc1a2eae7f",
+   "boyut": 434922,
    "parcalar": [
-    "veri/v3-salat-inceleme-karar-sicili-md.62bcd39b5b53.0.bin"
+    "veri/v3-salat-inceleme-karar-sicili-md.0a8549551c2a.0.bin"
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
