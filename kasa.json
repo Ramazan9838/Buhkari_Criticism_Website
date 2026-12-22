@@ -1,6 +1,6 @@
 {
- "surum": "rahle-c6eaa880",
- "guncelleme": "2026-12-22T07:35:00+00:00",
+ "surum": "rahle-5581df79",
+ "guncelleme": "2026-12-22T08:11:43+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -60,10 +60,10 @@
    ]
   },
   "v3-arama-icerik-2": {
-   "ozet": "ba8b7294ae30bcd0a6cc2685372150432cd95f5230abd6f94c441ccea21ca39f",
-   "boyut": 1154191,
+   "ozet": "c79ff0e1e8a885f3e70c874875fc675b5b25c16b9d64d822c6810d59d532e518",
+   "boyut": 1154240,
    "parcalar": [
-    "veri/v3-arama-icerik-2.ba8b7294ae30.0.bin"
+    "veri/v3-arama-icerik-2.c79ff0e1e8a8.0.bin"
    ]
   },
   "v3-arama-icerik-3": {
@@ -550,10 +550,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "9306b7318c1cfa0d5fc24e9ae7c90718c7325db34ffdcf5008b60f71a329f510",
+   "ozet": "7413f866e225ee82c4a23eeb425c1627606d5c47669e116555cee91da5d9db6d",
    "boyut": 35265,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.9306b7318c1c.0.bin"
+    "veri/v3-salat-inceleme-dizin.7413f866e225.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -585,10 +585,10 @@
    ]
   },
   "v3-salat-inceleme-karar-sicili-md": {
-   "ozet": "1c876831bc10267712a6aabfcc547ff9fbe671bf4d68b0838d720934cb69459b",
-   "boyut": 458710,
+   "ozet": "18fe9a6e7e887dcfb63a82dc4ed32fab4d53ed76d9866ce3b9cda3326aa5c340",
+   "boyut": 459202,
    "parcalar": [
-    "veri/v3-salat-inceleme-karar-sicili-md.1c876831bc10.0.bin"
+    "veri/v3-salat-inceleme-karar-sicili-md.18fe9a6e7e88.0.bin"
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
@@ -3189,24 +3189,24 @@
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_NIHAI": {
-   "ozet": "c3f266d51cf2a7e00b152481848ea08b93d756cf0d8fcbb7baa99bd6e42e6d0c",
-   "boyut": 46099,
+   "ozet": "5f8406318e5ffb9777b728dc34b824cce189f2cfef49d97a30e26c44f00c21dc",
+   "boyut": 46154,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU_NIHAI.c3f266d51cf2.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU_NIHAI.5f8406318e5f.0.bin"
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_V2": {
-   "ozet": "36c21613e0bea532ab5e231ad71ce9b33753adc2e4731d732d8622e20f673dc5",
-   "boyut": 70433,
+   "ozet": "7dd41c982b6c6b528c2e798da7a48df0b2d23be28a200b2b442f752c36b734d8",
+   "boyut": 70445,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU_V2.36c21613e0be.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU_V2.7dd41c982b6c.0.bin"
    ]
   },
   "salatmasasi-belge-TIK_RAPORU_V3": {
-   "ozet": "037161397ea55f10137c0dc396990a2c97e3c53360f4b2bb34c0f5cef17fd3fd",
-   "boyut": 113516,
+   "ozet": "039717cdb3763342e4729a859098c7b30c3881948a5fc22c0d080b6ed2adf328",
+   "boyut": 113540,
    "parcalar": [
-    "veri/salatmasasi-belge-TIK_RAPORU_V3.037161397ea5.0.bin"
+    "veri/salatmasasi-belge-TIK_RAPORU_V3.039717cdb376.0.bin"
    ]
   },
   "salatmasasi-belge-UST_MESELE_ONERILERI": {
@@ -3238,10 +3238,10 @@
    ]
   },
   "salatmasasi": {
-   "ozet": "5cc40f01e9330ee3bf75b9456a19750121ab72f79535d012422495961a90da14",
+   "ozet": "14e9ff10227f6b2b3e992fbc62fc6e5d1005960b691aa38314ff9fca2461f80f",
    "boyut": 48839,
    "parcalar": [
-    "veri/salatmasasi.5cc40f01e933.0.bin"
+    "veri/salatmasasi.14e9ff10227f.0.bin"
    ]
   },
   "aktarim-P_A": {
