@@ -449,10 +449,10 @@
       r.toplam += n; r.kayit += sil; r.anahtarToplam++; if (sil === n) r.anahtar++;
       if (sil && r.ornek.length < 12) r.ornek.push(k + ' (' + sil + ')');
     });
-    r.toplu = r.kayit > 0 && (r.kayit / r.toplam > TOPLU_SILME || r.anahtar / r.anahtarToplam > TOPLU_SILME);
+    r.toplu = r.kayit >= TOPLU_SILME_ALT && (r.kayit / r.toplam > TOPLU_SILME || r.anahtar / r.anahtarToplam > TOPLU_SILME);
     return r;
   }
-  var TOPLU_SILME = 0.2;
+  var TOPLU_SILME = 0.2, TOPLU_SILME_ALT = 2;   // tek kayıt silmek toplu silme değildir (E9, 23 Aralık 2026)
   // onaysız toplu silme: depodaki (U) kayıtlar birleşime geri konur (silme gönderilmez)
   function silmeleriGeriKoy(M, U) {
     var out = Object.assign({}, M);
