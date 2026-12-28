@@ -1,6 +1,6 @@
 {
- "surum": "rahle-b38211d7",
- "guncelleme": "2026-12-28T11:51:37+00:00",
+ "surum": "rahle-dab3ad60",
+ "guncelleme": "2026-12-28T12:24:08+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "2abe727a2e18616f84d236dd0e80ec9724d9a131613ff041fa1833e7061b4b7a",
-   "boyut": 2343811,
+   "ozet": "6a2d55fba3631d453fe52672e744d2f8b16163c78d9cc6437335e9fc266c871e",
+   "boyut": 2344777,
    "parcalar": [
-    "veri/v3.2abe727a2e18.0.bin"
+    "veri/v3.6a2d55fba363.0.bin"
    ]
   },
   "v3-alan-dokum": {
@@ -221,59 +221,59 @@
    ]
   },
   "v3-fis-yol-0": {
-   "ozet": "4b9ff0118dc091d51952b31f36d48c4839ba6cd6352b34ba7ffc4decad65ddfa",
-   "boyut": 163103,
+   "ozet": "5a5896122eabc1d993739e150ec3f763a6f5917bf28d3aea96e78e99dc888a0b",
+   "boyut": 164422,
    "parcalar": [
-    "veri/v3-fis-yol-0.4b9ff0118dc0.0.bin"
+    "veri/v3-fis-yol-0.5a5896122eab.0.bin"
    ]
   },
   "v3-fis-yol-1": {
-   "ozet": "e00feafb677e9ac1b9b8fa2a12a2dbcc86d921a27febf957d796e029118aacca",
-   "boyut": 144059,
+   "ozet": "f97061598476cbbbf5059927248b9159a41659deb2a48fb41c3b4f4944261eb1",
+   "boyut": 145239,
    "parcalar": [
-    "veri/v3-fis-yol-1.e00feafb677e.0.bin"
+    "veri/v3-fis-yol-1.f97061598476.0.bin"
    ]
   },
   "v3-fis-yol-2": {
-   "ozet": "a44d3dc527d46cd1d473f777353f3c030fdbb3cd78e240bdc7efabb6b66daf9b",
-   "boyut": 154372,
+   "ozet": "5f6a0777f0e52c27ec7a67f32c305841222a78522b3fbd7f67d0fc3a8d516688",
+   "boyut": 155527,
    "parcalar": [
-    "veri/v3-fis-yol-2.a44d3dc527d4.0.bin"
+    "veri/v3-fis-yol-2.5f6a0777f0e5.0.bin"
    ]
   },
   "v3-fis-yol-3": {
-   "ozet": "36204e18796c45f90db7fb598693d009f7d2c6b67cc73def8b818e3b152f2856",
-   "boyut": 148089,
+   "ozet": "c94df6116764bc5ef17adb1da48c7fddacb0156c687fee6d3e08d7951863656c",
+   "boyut": 149444,
    "parcalar": [
-    "veri/v3-fis-yol-3.36204e18796c.0.bin"
+    "veri/v3-fis-yol-3.c94df6116764.0.bin"
    ]
   },
   "v3-fis-yol-4": {
-   "ozet": "a81cbc6d5c37ae0d8ebf1eff6f0b50a41be7f852b72c8b03c019b577baa4e418",
-   "boyut": 167255,
+   "ozet": "52f819b1d6544a4f45c6a89e25ca36a642e27e6f87ecafa86cbf7fd957f861ce",
+   "boyut": 168666,
    "parcalar": [
-    "veri/v3-fis-yol-4.a81cbc6d5c37.0.bin"
+    "veri/v3-fis-yol-4.52f819b1d654.0.bin"
    ]
   },
   "v3-fis-yol-5": {
-   "ozet": "47fc3d7a80957f7ddaeaafe1a7b7b615b4fd82cb86d3d7b3782209f4c4c8d3fc",
-   "boyut": 162240,
+   "ozet": "cb42c982698bdcbff533e4eebf3f797d82e44819d0bc1eaca122f92eac872df5",
+   "boyut": 163515,
    "parcalar": [
-    "veri/v3-fis-yol-5.47fc3d7a8095.0.bin"
+    "veri/v3-fis-yol-5.cb42c982698b.0.bin"
    ]
   },
   "v3-fis-yol-6": {
-   "ozet": "561586eccf5fe2c8e35e1905781fd18057f802822af4a113ca13038344cb293d",
-   "boyut": 168334,
+   "ozet": "5a89665e4ff2bfd8a8cdefe78017ab1e489a96bd87d01c0932ccf8f4846669c5",
+   "boyut": 169817,
    "parcalar": [
-    "veri/v3-fis-yol-6.561586eccf5f.0.bin"
+    "veri/v3-fis-yol-6.5a89665e4ff2.0.bin"
    ]
   },
   "v3-fis-yol-7": {
-   "ozet": "b6e867d4e00316dd25197db33750e7e073f9145831a94aab9bbbeba7a301b901",
-   "boyut": 167761,
+   "ozet": "8d8abf27a84f0b013878c546ae325e5ab98300562589a5b0b260394b1f1de193",
+   "boyut": 169177,
    "parcalar": [
-    "veri/v3-fis-yol-7.b6e867d4e003.0.bin"
+    "veri/v3-fis-yol-7.8d8abf27a84f.0.bin"
    ]
   },
   "v3-fis-yol-etiket": {
@@ -347,10 +347,10 @@
    ]
   },
   "v3-tablo16-lafizlar": {
-   "ozet": "724d15cdb4a2fd5c7def60bfc7ecd757d1d4a10a905fbe6af1245f24904a3bb8",
-   "boyut": 370815,
+   "ozet": "efbadd953e8e195a255ac10d0df7f7f76919b84f4916fe4ddfb110ce9cf62791",
+   "boyut": 374992,
    "parcalar": [
-    "veri/v3-tablo16-lafizlar.724d15cdb4a2.0.bin"
+    "veri/v3-tablo16-lafizlar.efbadd953e8e.0.bin"
    ]
   },
   "v3-tanik-sayfa-alukah-ayni": {
@@ -550,10 +550,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "45993308e8dbd511dcf274ba885516e5ca9014c52401afca76dba905bed7ba5e",
+   "ozet": "8cf05611c89e8bdceba766abc86bc0c6d485f9a8a188db5005d58f543eb48e20",
    "boyut": 35265,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.45993308e8db.0.bin"
+    "veri/v3-salat-inceleme-dizin.8cf05611c89e.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -585,10 +585,10 @@
    ]
   },
   "v3-salat-inceleme-karar-sicili-md": {
-   "ozet": "b9c2b20df15033c367da2f80be21031af45a658c817dd8bae830aff8b9269442",
-   "boyut": 488950,
+   "ozet": "9b9b429a9f1937f763af2ce75294e48b7f78a32295f34c3dd247314aa10b7458",
+   "boyut": 490046,
    "parcalar": [
-    "veri/v3-salat-inceleme-karar-sicili-md.b9c2b20df150.0.bin"
+    "veri/v3-salat-inceleme-karar-sicili-md.9b9b429a9f19.0.bin"
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
