@@ -1,6 +1,6 @@
 {
- "surum": "rahle-dab3ad60",
- "guncelleme": "2026-12-28T12:24:08+00:00",
+ "surum": "rahle-0869546",
+ "guncelleme": "2026-12-29T14:42:13+00:00",
  "yuvalar": [
   {
    "kullanici": "Admin",
@@ -25,10 +25,10 @@
    ]
   },
   "v3": {
-   "ozet": "6a2d55fba3631d453fe52672e744d2f8b16163c78d9cc6437335e9fc266c871e",
-   "boyut": 2344777,
+   "ozet": "822ab567dc1c7d15f61987d82988758914d06bbe281d8cb9a608cc02834c85fa",
+   "boyut": 2346289,
    "parcalar": [
-    "veri/v3.6a2d55fba363.0.bin"
+    "veri/v3.822ab567dc1c.0.bin"
    ]
   },
   "v3-alan-dokum": {
@@ -39,80 +39,80 @@
    ]
   },
   "v3-arama-baslik": {
-   "ozet": "57423f3852603943431b9f814abcec2cb7b06bc18830eba3e382501f05669781",
-   "boyut": 470845,
+   "ozet": "997778b6e39699736d7cd093336e644ac6881f07eb7fb4515e65a7d9ab3dbb8f",
+   "boyut": 471283,
    "parcalar": [
-    "veri/v3-arama-baslik.57423f385260.0.bin"
+    "veri/v3-arama-baslik.997778b6e396.0.bin"
    ]
   },
   "v3-arama-icerik-0": {
-   "ozet": "4ac48ff867590c079e60dfaedc3719012b2c7e995970d7e63ae72a25d9407d90",
+   "ozet": "4e52668a10b32a98963984563615e5a39a148f016e7d64e55f8aeb21df8163df",
    "boyut": 1164093,
    "parcalar": [
-    "veri/v3-arama-icerik-0.4ac48ff86759.0.bin"
+    "veri/v3-arama-icerik-0.4e52668a10b3.0.bin"
    ]
   },
   "v3-arama-icerik-1": {
-   "ozet": "fd74a8cecd60bbc675efd43eba215c67f4496c956b65894c49e260e4e8389aab",
+   "ozet": "65a996b3249ea2aadf0bda6ed71155443dded2740442d7f50da873b1f8cc0044",
    "boyut": 1098981,
    "parcalar": [
-    "veri/v3-arama-icerik-1.fd74a8cecd60.0.bin"
+    "veri/v3-arama-icerik-1.65a996b3249e.0.bin"
    ]
   },
   "v3-arama-icerik-2": {
-   "ozet": "06f383d7b3d10c1629ebff3347297497a67c2ede7d27932915e06e1d9efa4915",
-   "boyut": 1157243,
+   "ozet": "81024d0f538fe912b1e309c2e4e3655982e798a6811af75cd7e0031a63735e08",
+   "boyut": 1161098,
    "parcalar": [
-    "veri/v3-arama-icerik-2.06f383d7b3d1.0.bin"
+    "veri/v3-arama-icerik-2.81024d0f538f.0.bin"
    ]
   },
   "v3-arama-icerik-3": {
-   "ozet": "3329b060e9cbc1a64e9d6616126fdf69378a9433a397b734dc4e41c1fc02df78",
-   "boyut": 1070229,
+   "ozet": "966a80cf0e04d0ec59b48070e18a4cc3a7eb8aeb92692067899cb3db1f1109c9",
+   "boyut": 1072758,
    "parcalar": [
-    "veri/v3-arama-icerik-3.3329b060e9cb.0.bin"
+    "veri/v3-arama-icerik-3.966a80cf0e04.0.bin"
    ]
   },
   "v3-arama-icerik-4": {
-   "ozet": "5b923cbc2e6d9f24fcdc1b8069bf5d681e1431564e2f330cf15ec5f6f8dec53e",
-   "boyut": 1152996,
+   "ozet": "3b4623c867c04f637c213b2f120007e89be5959fed280757cf75dbb57d57f5d9",
+   "boyut": 1149231,
    "parcalar": [
-    "veri/v3-arama-icerik-4.5b923cbc2e6d.0.bin"
+    "veri/v3-arama-icerik-4.3b4623c867c0.0.bin"
    ]
   },
   "v3-arama-icerik-5": {
-   "ozet": "304bcfb0bd198b5c299a4ff9d4dc284d4dfa90ac1f555933f3e9a7935b7565e2",
-   "boyut": 1068795,
+   "ozet": "c27cf4612b172720615255434eab4c5987fb14f249e5123a748a2db1146a9b52",
+   "boyut": 1068385,
    "parcalar": [
-    "veri/v3-arama-icerik-5.304bcfb0bd19.0.bin"
+    "veri/v3-arama-icerik-5.c27cf4612b17.0.bin"
    ]
   },
   "v3-arama-icerik-6": {
-   "ozet": "b441afd4e1991f8d10eacd9032b3f0c80537177b608aeddae0de45d9a36b6d5b",
-   "boyut": 1014627,
+   "ozet": "86ece770e2d658f8e05a12379994484db8ee549fc4924a2b094f5a92b9bbec34",
+   "boyut": 1016335,
    "parcalar": [
-    "veri/v3-arama-icerik-6.b441afd4e199.0.bin"
+    "veri/v3-arama-icerik-6.86ece770e2d6.0.bin"
    ]
   },
   "v3-arama-icerik-7": {
-   "ozet": "4e7922fad2d583c7fbfee494ffbb0bb14169aa50060336640b7ae4871d55a0dc",
-   "boyut": 1033555,
+   "ozet": "57a71180d670ff4d45d5050555dac21369f351288d4453bdbaaf016f3b686876",
+   "boyut": 1030146,
    "parcalar": [
-    "veri/v3-arama-icerik-7.4e7922fad2d5.0.bin"
+    "veri/v3-arama-icerik-7.57a71180d670.0.bin"
    ]
   },
   "v3-arama-icerik-8": {
-   "ozet": "f4c26b9d3151858389fe11459a3064bc91deb4efdc231c2f40afc9e5625c0c58",
-   "boyut": 1296359,
+   "ozet": "9d766b5372b10d04689b3ce916c81e226d40b01bdb9f852dccb0bfbe6fe28f7f",
+   "boyut": 1296640,
    "parcalar": [
-    "veri/v3-arama-icerik-8.f4c26b9d3151.0.bin"
+    "veri/v3-arama-icerik-8.9d766b5372b1.0.bin"
    ]
   },
   "v3-arama-icerik-9": {
-   "ozet": "2021fac647062ba7248c297a4e4e9ed5e4a68be4ff1936147f49d80b77939a44",
-   "boyut": 974665,
+   "ozet": "3b21c4ee931b87254124a9b70d6f3e4fdc6594f9c86dbe7e394a169b91894552",
+   "boyut": 985677,
    "parcalar": [
-    "veri/v3-arama-icerik-9.2021fac64706.0.bin"
+    "veri/v3-arama-icerik-9.3b21c4ee931b.0.bin"
    ]
   },
   "v3-arastirma": {
@@ -326,10 +326,10 @@
    ]
   },
   "v3-kulliyat": {
-   "ozet": "24efee26a9c2c9be23600d2666e2bca791169da957c3acabafd472df08d78e72",
-   "boyut": 213454,
+   "ozet": "49669e60aa9128687769a9f32e98a79b3f2fdffb3f4f9265d81812e523d7204d",
+   "boyut": 226989,
    "parcalar": [
-    "veri/v3-kulliyat.24efee26a9c2.0.bin"
+    "veri/v3-kulliyat.49669e60aa91.0.bin"
    ]
   },
   "v3-mesele-tam": {
@@ -550,10 +550,10 @@
    ]
   },
   "v3-salat-inceleme-dizin": {
-   "ozet": "8cf05611c89e8bdceba766abc86bc0c6d485f9a8a188db5005d58f543eb48e20",
+   "ozet": "99ae7304ecb24a8a5d7393f0e4363f199022abc4bccf88ddf2c6aeaa99c98466",
    "boyut": 35265,
    "parcalar": [
-    "veri/v3-salat-inceleme-dizin.8cf05611c89e.0.bin"
+    "veri/v3-salat-inceleme-dizin.99ae7304ecb2.0.bin"
    ]
   },
   "v3-salat-inceleme-akademik-kart-incelemesi-sonrasi-acik-kalan-fisler-md": {
@@ -585,10 +585,10 @@
    ]
   },
   "v3-salat-inceleme-karar-sicili-md": {
-   "ozet": "9b9b429a9f1937f763af2ce75294e48b7f78a32295f34c3dd247314aa10b7458",
-   "boyut": 490046,
+   "ozet": "f4cb96cd1d365ff5b3c4ee7b52b0236b1e5f83505dbfe488eee5b07d22bc9d73",
+   "boyut": 492410,
    "parcalar": [
-    "veri/v3-salat-inceleme-karar-sicili-md.9b9b429a9f19.0.bin"
+    "veri/v3-salat-inceleme-karar-sicili-md.f4cb96cd1d36.0.bin"
    ]
   },
   "v3-salat-inceleme-kaynak-ve-inceleme-sicili-md": {
